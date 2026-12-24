@@ -1,0 +1,908 @@
+## Lila'nın yönlendirme ve övgü cümleleri
+hos: Selamün aleyküm! Ben Lila. Süslenmeyi de okumayı da çok seviyorum. Benimle okur musun?
+yine: Hoş geldin! Kaldığımız yerden devam edelim.
+bism: Bismillahirrahmanirrahim.
+basla: Bismillah, haydi başlayalım!
+harf: Yeni bir harf geldi! Bak ve dinle.
+boya: Parmağınla harfi simle boya.
+balon: Sesi dinle. O harfin balonlarını patlat.
+bas: Bu sesle başlayan resim hangisi?
+heceduy: Duyduğun heceyi bul.
+boncuk: Boncukları sırayla diz, kelimeyi yaz.
+okubul: Kelimeyi oku, resmini bul.
+resimad: Bu resmin adı hangisi? Oku ve bul.
+hecekur: Heceleri sırayla birleştir.
+cumle: Cümleyi oku, anlattığı resmi bul.
+soru: Cümleyi oku, sonra soruyu cevapla.
+hafiza: Kelimeleri resimleriyle eşleştir.
+flas: Dikkat! Kelime bir an görünüp kaybolacak.
+duy: Dinle ve doğru yazılanı bul.
+bosluk: Boşluğa hangi kelime gelir?
+sirala: Kelimeleri sıraya diz, cümleyi kur.
+dy: Resme bak. Bu cümle doğru mu, yanlış mı?
+emir: Kartta ne yazıyorsa onu yap.
+bilmece: Bilmeceyi oku, cevabını bul.
+istek: İstek kartımı oku, doğru olanı seç.
+sen: Sıra sende! Adını oku, beğendiğini bana giydir.
+tara: Saçım karışmış! Fırçayı saçımda gezdir.
+sayfa: Sayfayı kendin oku. Bitince düğmeye dokun.
+olay: Olayları sırasına diz.
+sesli: Şimdi yüksek sesle oku. Okuduğun her kelimeye dokun.
+final: Son sınav! Perdenin açılması için hepsini doğru bil.
+isinma: Önce eski kelimelerimizi hatırlayalım.
+o_sac: Önce saçımı yapalım.
+o_elb: Şimdi elbisemi giyelim.
+o_ort: Dışarı çıkıyoruz. Başörtümü takalım.
+o_bas: Başımı süsleyelim.
+o_goz: Gözlüğümü takalım.
+o_omz: Omzuma ne taksam?
+o_el: Elime ne alsam?
+o_hay: Yanıma bir arkadaş seçelim.
+d1: Aferin sana!
+d2: Harika okudun!
+d3: Maşallah!
+d4: Çok güzel!
+d5: İşte bu!
+d6: Süpersin!
+d7: Doğru okudun!
+d8: Ne güzel okuyorsun!
+d9: Bravo!
+d10: Tam isabet!
+d11: Maşallah, çok iyi gidiyorsun!
+d12: Seninle okumak çok güzel!
+y1: Olmadı. Birlikte heceleyelim.
+y2: Bir daha bakalım. Yavaş yavaş oku.
+y3: Yaklaştın! Harflere tek tek bak.
+y4: Acele etme, sonuna kadar oku.
+y5: Bu başka bir kelime. Yeniden oku.
+y6: Hata yaparak öğreniriz. Bir daha dene.
+hizli: Çok hızlı dokundun! Önce oku, sonra dokun.
+goster: Doğrusu buydu. Dinle.
+hecele: Hecelere sırayla dokun.
+g1: Çok yakıştı!
+g2: Aynada kendimi çok beğendim!
+g3: Ne güzel oldu!
+g4: Teşekkür ederim!
+g5: Tam istediğim gibi!
+ort1: Başörtüm bana ne kadar yakıştı!
+ort2: Örtümü çok seviyorum!
+ort3: Örtünmek ne güzel!
+hazir: Hazırım! Haydi gidelim!
+bitti: Bir bölümü daha bitirdin. Seninle gurur duyuyorum!
+elham: Elhamdülillah, çok güzel bir gündü!
+inci: Yeni bir süs kazandın!
+dinlen: Gözlerin yorulduysa biraz dinlen. Ben seni beklerim.
+kilit: Önce açık olan bölümü bitirelim.
+dolap: Burası benim dolabım. Adını oku, beğendiğini giydir.
+bekle: Haydi, seni bekliyorum.
+yildiz: Tebrikler! Artık sen bir okuma yıldızısın!
+nerede: Okumayı biliyor musun? Büyüğünle birlikte seç.
+ses: Dinle.
+tekrar: Bir daha oku.
+sayfada: Cevap bu sayfada. Bir daha oku.
+hediye: Kutudan ne çıktı? Adını oku!
+test: Bakalım neler okuyabiliyorsun?
+gun: Yeni gün, yeni inciler! Önce eski kelimeleri hatırlayalım.
+foto: Gülümse, fotoğraf çekiyoruz!
+album: Bunlar benim güzel anılarım.
+
+## Harf tanıtım kelimeleri
+a: arı, n: nane, e: elma, t: top, i: inek, l: limon, o: otobüs, k: kedi, u: uçak, r: robot, ı: ıspanak, m: mum, ü: üzüm, s: saat, ö: ördek, y: yıldız, d: davul, z: zebra, ç: çilek, b: balon, g: gemi, c: cami, ş: şemsiye, p: pasta, h: havuç, v: vapur, ğ: dağ, f: fil, j: jöle
+
+## Kelime çakışma grupları (aynı soruda birlikte çıkmaz)
+çiçek / gül / lale / papatya
+kuş / kartal / penguen / ördek / tavuk / horoz / kaz / civciv / baykuş / hindi / flamingo
+kuş
+ağaç / orman / yaprak / fidan
+ev / bina / okul / kale / kule / cami
+nene / nine
+Ela / Nil / Lila / kız
+bebek / kız
+dede / baba
+ay / yıldız
+top / voleybol
+böcek / arı / karınca / sinek / örümcek / kelebek / tırtıl
+bot / ayakkabı / terlik / çorap
+su / deniz / buz / yağmur / plaj / ada
+çorba / kase / yoğurt / salata / pilav
+araba / otobüs / motosiklet / bisiklet / ambulans / itfaiye / traktör
+balık / balina / yunus / ahtapot
+köpek / kurt / tilki / rakun
+kedi / kaplan / aslan
+at / geyik / inek / boğa / keçi / koyun / kuzu / deve / ceylan / zebra
+mum / ateş / fener
+nota / gitar / piyano / davul / radyo / kulaklık
+gemi / vapur / tekne
+uçak / helikopter / roket
+kek / pasta / kurabiye / çikolata / şeker / dondurma / jöle / baklava
+kestane / ceviz / fıstık / fındık
+marul / ıspanak / yaprak / nane / brokoli
+limon / portakal
+kar / kızak / kardan
+kol / el / parmak
+göz / gözlük
+kutu / hediye / paket / sandık
+kapı / dolap / kitaplık
+kitap / defter
+elbise / pijama / etek / ceket / yelek
+taç / şapka / bere
+saat
+resim / boya / ayna
+et / hamburger
+kurbağa
+ekmek / simit
+sandalye / koltuk / yatak
+anne / kadın / öğretmen / doktor / aşçı
+zarf / mektup
+kule / kale
+tarak / fırça
+
+## BÖLÜM 1 – Annenin Kahvaltısı (kat 1)
+Giriş: Bugün annemle kahvaltı hazırlayacağız. Önce beni süsle, sonra sofraya oturalım!
+Harfler: a n e
+Heceler: an en na ne
+Kelimeler: anne, nane, nene, ana, an, en, ne
+
+## BÖLÜM 2 – Lale Bahçesi (kat 1)
+Giriş: Nil bizi lale bahçesine çağırdı. Hadi hazırlanalım!
+Harfler: t i l
+Heceler: at et it ta te ti al el il la le li ni in
+Kelimeler: at, et, lale, el, anten, alet, Lila, Ela, Nil, tane, ile, al, atla, elli, ata, tel, inat
+CÜMLE: Lila, lale al.  => resim: lale | yanlış resim: nane
+CÜMLE: Ela, et al.  => resim: et | yanlış resim: at
+CÜMLE: Nil, nane al.  => resim: nane | yanlış resim: lale
+CÜMLE: Ali, alet al.  => resim: alet | yanlış resim: anten
+CÜMLE: Nene, anten al.  => resim: anten | yanlış resim: alet
+
+## BÖLÜM 3 – Okul Yolu (kat 1)
+Giriş: Bugün okula gidiyoruz. Okul kıyafetimi bulalım mı?
+Harfler: o k u
+Heceler: ok ko ku ke ka ki ak ek ik to tu lo lu ol un on
+Kelimeler: ok, okul, kutu, kek, kale, inek, tilki, koltuk, kilit, nota, kanat, iki, kule, kol, kulak, toka, etek, on, oku, kat, not, nokta, kukla, tok
+CÜMLE: Ela, kek al.  => resim: kek | yanlış resim: et
+CÜMLE: Nil, kilit tak.  => resim: kilit | yanlış resim: kutu
+CÜMLE: Lila, nota oku.  => resim: nota | yanlış resim: ok
+CÜMLE: Kutu koltukta.  => resim: kutu>koltuk:üst | yanlış resim: kek>koltuk:üst
+CÜMLE: Tilki koltukta.  => resim: tilki>koltuk:üst | yanlış resim: inek>koltuk:üst
+CÜMLE: İki kutu al.  => resim: kutu*2 | yanlış resim: kutu*1, kek*2
+CÜMLE: Ela, etek al.  => resim: etek | yanlış resim: et
+
+## BÖLÜM 4 – Arı Ormanı (kat 1)
+Giriş: Ormanda arılar bizi bekliyor. Yeşillere bürünelim!
+Harfler: r ı m
+Heceler: ar er ır ir or ra re rı ri ro ru am em ım ma me mı mi mu kır lar
+Kelimeler: arı, elma, limon, kar, tren, kalem, roket, mantar, armut, marul, mum, tırtıl, kartal, kurt, orman, mor, tarak, kulaklık, altı, terlik, rakun, krem, nar, ırmak, kır, renk
+CÜMLE: Annem limon alır.  => resim: limon | yanlış resim: elma
+CÜMLE: Elma al, armut alma.  => resim: elma | yanlış resim: armut
+CÜMLE: Kremi al, mumu alma.  => resim: krem | yanlış resim: mum
+CÜMLE: Altı elma al.  => resim: elma*6 | yanlış resim: elma*2, armut*6
+CÜMLE: Rakun koltukta.  => resim: rakun>koltuk:üst | yanlış resim: kurt>koltuk:üst
+CÜMLE: Lila terlik alır.  => resim: terlik | yanlış resim: tarak
+CÜMLE: İki armut al.  => resim: armut*2 | yanlış resim: armut*6, elma*2
+CÜMLE: Treni al, roketi alma.  => resim: tren | yanlış resim: roket
+
+## BÖLÜM 5 – Resim Sergisi (kat 1)
+Giriş: Okulda resim sergimiz var. Rengârenk olalım!
+Harfler: ü s ö
+Heceler: as es us sa se sı si so su sü üs sö kü tü mü ör üt sol ser
+Kelimeler: süt, su, saat, aslan, masa, resim, makas, sarımsak, salata, maske, kestane, mısır, ananas, örtü, sarı, simit, salatalık, motosiklet, sinek, asker, tost, süs, ütü, türkü, sal, sıra, misk
+CÜMLE: Lila süt ister.  => resim: süt | yanlış resim: su
+CÜMLE: Nil su ister.  => resim: su | yanlış resim: süt
+CÜMLE: Ela maske takar.  => resim: maske | yanlış resim: makas
+CÜMLE: Makası al, kalemi alma.  => resim: makas | yanlış resim: kalem
+CÜMLE: Annem süslü örtü alır.  => resim: örtü | yanlış resim: terlik
+CÜMLE: Aslan koltukta.  => resim: aslan>koltuk:üst | yanlış resim: aslan>masa:üst
+CÜMLE: Simit al, mısır alma.  => resim: simit | yanlış resim: mısır
+CÜMLE: Lila salata ister.  => resim: salata | yanlış resim: simit
+
+## BÖLÜM 6 – Deniz Kenarı (kat 1)
+Giriş: Denize gidiyoruz! Yıldızlı kabuklar toplayacağız.
+Harfler: y d z
+Heceler: ay ey oy ya ye yi yo yu yü da de dı di do du dü az ez iz za ze zi zu uz yıl
+Kelimeler: ay, ayı, ayna, yıldız, dondurma, ördek, yumurta, zil, kaz, kiraz, üzüm, muz, domates, kedi, kuzu, ada, deniz, maymun, radyo, yüzük, kolye, tuz, yedi, dört, kırmızı, kızak, yunus, dede, oda, yol, yaz, sandık, dolu, düz, süslü
+CÜMLE: Kedi masanın üstünde.  => resim: kedi>masa:üst | yanlış resim: kedi>masa:alt
+CÜMLE: Kedi masanın altında.  => resim: kedi>masa:alt | yanlış resim: kedi>masa:üst
+CÜMLE: Kuzu süt ister. SORU: Süt isteyen kim? => resim: kuzu | yanlış resim: süt
+CÜMLE: Ayı ormanda uyur. SORU: Ormanda uyuyan kim? => resim: ayı | yanlış resim: orman
+CÜMLE: Dört kiraz al.  => resim: kiraz*4 | yanlış resim: kiraz*2, üzüm*4
+CÜMLE: Yumurta kutunun yanında.  => resim: yumurta>kutu:yan | yanlış resim: yumurta>kutu:üst
+CÜMLE: Yedi yıldız saydım.  => resim: yıldız*7 | yanlış resim: yıldız*4, ay*7
+CÜMLE: Kaz masanın altında, ördek masanın üstünde.  => resim: ördek>masa:üst&kaz:alt | yanlış resim: kaz>masa:üst&ördek:alt
+
+## BÖLÜM 7 – Doğum Günü (kat 1)
+Giriş: Ela'nın doğum günü var! Hediyemizi alıp gidelim.
+Harfler: ç b g
+Heceler: ça çe çı çi ço çu aç iç üç ba be bı bi bo bu ga ge gi go gö gü bal çan
+Kelimeler: çanta, çilek, çiçek, balon, bebek, balık, bulut, gözlük, gül, gemi, araba, biber, bal, balina, kelebek, robot, çorba, göz, bot, uçak, uçurtma, gitar, kanguru, geyik, bisiklet, otobüs, tabak, taç, çekiç, buz, bina, boya, elbise, saç, bilezik, bardak, güzel, üç, bir
+CÜMLE: Balon masanın üstünde.  => resim: balon>masa:üst | yanlış resim: balon>masa:alt
+CÜMLE: Kelebek gülün üstünde.  => resim: kelebek>gül:üst | yanlış resim: arı>gül:üst
+CÜMLE: Bebek balonu istedi. SORU: Bebek ne istedi? => resim: balon | yanlış resim: bebek
+CÜMLE: Balina denizde yüzdü. SORU: Denizde yüzen kim? => resim: balina | yanlış resim: deniz
+CÜMLE: Lila çilek aldı, biber almadı. SORU: Lila ne aldı? => resim: çilek | yanlış resim: biber
+CÜMLE: Robot arabanın yanında.  => resim: robot>araba:yan | yanlış resim: robot>araba:üst
+CÜMLE: Üç balon uçtu.  => resim: balon*3 | yanlış resim: balon*1, balon*5
+CÜMLE: Kedi arabanın altında.  => resim: kedi>araba:alt | yanlış resim: kedi>araba:üst
+
+## BÖLÜM 8 – Pasta Şenliği (kat 1)
+Giriş: Bugün pasta yapacağız. Aşçı olmaya hazır mısın?
+Harfler: c ş p
+Heceler: ca ce cı ci cu şa şe şi şu aş iş eş pa pe pi po pu ip can şan
+Kelimeler: şapka, şemsiye, güneş, pasta, kapı, kitap, top, çorap, kuş, peynir, şeker, patates, patlıcan, papatya, ceket, cüzdan, örümcek, ateş, karpuz, yaprak, köpek, köprü, kaplan, penguen, piyano, kaşık, sincap, karınca, sepet, taş, diş, beş, cami, turuncu, yeşil, dolap, salıncak, kitaplık, sandalye, pembe, beyaz, baş, kış, cep, gece, ışık, paket
+CÜMLE: Köpek kapının yanında.  => resim: köpek>kapı:yan | yanlış resim: kedi>kapı:yan
+CÜMLE: Kuş şapkanın üstünde.  => resim: kuş>şapka:üst | yanlış resim: kuş>şapka:yan
+CÜMLE: Pasta masanın üstünde, şeker masanın altında.  => resim: pasta>masa:üst&şeker:alt | yanlış resim: şeker>masa:üst&pasta:alt
+CÜMLE: Karınca şeker taşıdı. SORU: Karınca ne taşıdı? => resim: şeker | yanlış resim: karınca
+CÜMLE: Beş papatya topladım.  => resim: papatya*5 | yanlış resim: papatya*2, gül*5
+CÜMLE: Örümcek sandalyenin altında.  => resim: örümcek>sandalye:alt | yanlış resim: örümcek>sandalye:üst
+CÜMLE: Sincap yaprak topladı, karınca şeker topladı. SORU: Sincap ne topladı? => resim: yaprak | yanlış resim: şeker
+CÜMLE: Kedi dolapta, köpek kapıda. SORU: Dolapta kim saklandı? => resim: kedi | yanlış resim: köpek
+
+## BÖLÜM 9 – Yağmurlu Gün (kat 1)
+Giriş: Dışarıda yağmur yağıyor. Islanmadan dolaşalım!
+Harfler: h v ğ
+Heceler: ha he hi ho hu va ve vi vu ev av dağ ağ yağ hal var
+Kelimeler: hediye, havuç, ev, kahve, ağaç, yağmur, dağ, kurbağa, kaplumbağa, tavşan, tavuk, horoz, helikopter, harita, mavi, vapur, voleybol, eldiven, ahtapot, hamburger, anahtar, deve, ağız, vazo, havlu, ceviz, hurma, halı, baklava, kahverengi, cetvel, salyangoz, yuva, siyah, yelek, yatak, yağ, doğum, soğan, kova
+CÜMLE: Tavşan havuç yedi. SORU: Tavşan ne yedi? => resim: havuç | yanlış resim: tavşan
+CÜMLE: Kurbağa ağacın altında.  => resim: kurbağa>ağaç:alt | yanlış resim: kurbağa>ağaç:yan
+CÜMLE: Hediye yatağın üstünde.  => resim: hediye>yatak:üst | yanlış resim: hediye>yatak:alt
+CÜMLE: Anahtar halının üstünde.  => resim: anahtar>halı:üst | yanlış resim: anahtar>masa:üst
+CÜMLE: Horoz öttü, tavşan uyandı. SORU: Kim uyandı? => resim: tavşan | yanlış resim: horoz
+CÜMLE: Ahtapotun sekiz kolu var. SORU: Sekiz kolu olan kim? => resim: ahtapot | yanlış resim: balık
+CÜMLE: Yağmur yağıyor, şemsiyeni al. SORU: Ne alayım? => resim: şemsiye | yanlış resim: yağmur
+CÜMLE: Kaplumbağa evin yanında, horoz evin üstünde.  => resim: horoz>ev:üst&kaplumbağa:yan | yanlış resim: kaplumbağa>ev:üst&horoz:yan
+
+## BÖLÜM 10 – Fener Gecesi (kat 1)
+Giriş: Ramazan gecesi fenerler yandı. Bütün harfleri bitiriyoruz!
+Harfler: f j
+Heceler: fa fe fi fo fu fü af ef ja je ju of fil jöl
+Kelimeler: fil, zürafa, fare, fener, telefon, fırça, jimnastik, flamingo, zarf, fıstık, jöle, plaj, defter, çiftçi, kafes, fındık, sınıf, tarif, iftar, sofra, pilav, pijama, fidan, seccade, kaydırak, fırın
+CÜMLE: Fare filin yanında.  => resim: fare>fil:yan | yanlış resim: fare>fil:üst
+CÜMLE: Zürafa ağacın yanında.  => resim: zürafa>ağaç:yan | yanlış resim: fil>ağaç:yan
+CÜMLE: Çiftçi fidan dikti. SORU: Çiftçi ne dikti? => resim: fidan | yanlış resim: çiftçi
+CÜMLE: Fener masanın üstünde, defter masanın altında.  => resim: fener>masa:üst&defter:alt | yanlış resim: defter>masa:üst&fener:alt
+CÜMLE: Fil fıstık yedi, fare peynir yedi. SORU: Fare ne yedi? => resim: peynir | yanlış resim: fıstık
+CÜMLE: İftar sofrasında hurma ve su var. SORU: Sofrada su ile ne var? => resim: hurma | yanlış resim: jöle
+CÜMLE: Flamingo tek ayak üstünde uyudu. SORU: Tek ayakla uyuyan kim? => resim: flamingo | yanlış resim: fil
+CÜMLE: Telefon çaldı, defterim düştü. SORU: Düşen ne? => resim: defter | yanlış resim: telefon
+
+## BÖLÜM 11 – Okuma Bayramı (kat 2)
+Giriş: Bütün harfleri öğrendin! Kırmızı kurdeleni hak ettin. Haydi, okuma bayramına!
+Resme bak adını bul (doğru | yanlışlar): taç | taş, tas, saç ; top | tok, tıp, kap ; kol | kul, kal, yol ; kar | kır, kor, kart ; göz | güz, söz, köz ; diş | dış, düş, dil ; balon | salon, balo, kalın ; kuş | kış, koş, kaş ; ev | ek, eş, av ; gül | göl, gel, kül ; at | ad, et, ot ; bal | bel, dal, bol ; kedi | yedi, kendi, kadın ; buz | boz, muz, bez ; taş | taç, tas, yaş
+Dinle, doğru yazılanı bul takımları: kar/kır/kor/kur ; iş/iç/üç/uç ; süt/set/sat ; kal/kel/kıl/kol ; baş/beş/boş ; taş/taç/tas ; yaz/yüz/yüzük ; dar/dur/der ; sağ/sol/sal/sel ; ben/sen/yen
+CÜMLE: Kırmızı kurdele göğsümde. SORU: Göğsümde ne var? => resim: n_kurdele | yanlış resim: üç balon, yıldızlı kitap
+CÜMLE: Öğretmen Lila'ya kitap verdi. SORU: Öğretmen ne verdi? => resim: kitap | yanlış resim: öğretmen
+CÜMLE: Can şiir okudu, Ela alkışladı. SORU: Şiiri kim okudu? => resim: Can | yanlış resim: Ela
+CÜMLE: Kitap sandalyenin üstünde, çanta sandalyenin altında.  => resim: kitap>sandalye:üst&çanta:alt | yanlış resim: çanta>sandalye:üst&kitap:alt
+BOŞLUK: Bütün ___ öğrendim. => harfleri | yanlış: halıları, havluları
+BOŞLUK: Kitap ___ çok güzeldir. => okumak | yanlış: okutmak, okşamak
+BOŞLUK: Annem beni ___ öptü. => yanağımdan | yanlış: yaprağımdan, yatağımdan
+
+## BÖLÜM 12 – Kar Günü (kat 2)
+Giriş: Her yer bembeyaz oldu! Sıkı giyinelim, kardan adam yapacağız.
+Resme bak adını bul (doğru | yanlışlar): bere | dere, kere, beri ; dil | bil, del, dal ; kaşık | kayık, açık, kazık ; çorap | çorak, çorba, torba ; çorba | torba, çorap, zorba ; şeker | çeker, seker, asker ; çilek | dilek, bilek, çelik ; köpek | köprü, kepek, ipek ; kuzu | kutu, kuru, kuyu ; kızak | kazak, tuzak, kısık ; ördek | örnek, ödev, erkek ; güneş | güreş, gümüş, geniş ; mum | kum, çam, nem ; tarak | tabak, toprak, durak ; tavuk | tabut, havuz, kabuk
+Dinle, doğru yazılanı bul takımları: dal/bal/sal ; kazak/kızak/tuzak ; ılık/ilik/ilk ; su/şu/bu ; ana/ona/öne ; kış/kuş/kaş/koş ; sis/şiş/süs ; cam/çam/dam ; gün/dün/ün ; pas/bas/kas/yas
+CÜMLE: Kardan adamın burnu havuç. SORU: Kardan adamın burnu ne? => resim: havuç | yanlış resim: kardan adam
+CÜMLE: Lila bere taktı, eldiven takmadı. SORU: Lila ne taktı? => resim: bere | yanlış resim: eldiven
+CÜMLE: Kızak ağacın yanında.  => resim: kızak>ağaç:yan | yanlış resim: kızak>ev:yan
+CÜMLE: Penguen üşümez ama deve üşür. SORU: Hangisi üşümez? => resim: penguen | yanlış resim: deve
+BOŞLUK: Hava çok ___, atkını tak. => soğuk | yanlış: sokak, konuk
+BOŞLUK: Kar ___ yağıyor. => lapa lapa | yanlış: lafa lafa, kapı kapı
+BOŞLUK: Üşüyen kediye ___ verdik. => süt | yanlış: set, sat
+
+## BÖLÜM 13 – Çiftlikte Bir Gün (kat 2)
+Giriş: Dedemin çiftliğine gidiyoruz. Hayvanları birlikte doyuralım!
+Kelimeler: inek, keçi, koyun, kuzu, tavuk, horoz, ördek, kaz, hindi, köpek, traktör, yumurta, civciv, kelebek, papatya, kurbağa, karınca, örümcek, salyangoz, tavşan, sincap, uğur böceği
+Dinle, doğru yazılanı bul takımları: inek/ipek/sinek ; keçi/geçti/seçti ; koyun/oyun/boyun ; tavuk/kabuk/kavuk ; yumurta/yumuşak/yumruk ; kuzu/kuzum/kuzular ; tavşan/tavan/taşan
+CÜMLE: İnek ot yedi, kuzu süt içti. SORU: Süt içen kim? => resim: kuzu | yanlış resim: inek
+CÜMLE: Tavuk altı tane yumurtladı.  => resim: yumurta*6 | yanlış resim: yumurta*3, tavuk*6
+CÜMLE: Çiftçi traktöre bindi. SORU: Çiftçi neye bindi? => resim: traktör | yanlış resim: bisiklet
+CÜMLE: Civciv sepetin yanında, kedi sepetin üstünde.  => resim: kedi>sepet:üst&civciv:yan | yanlış resim: civciv>sepet:üst&kedi:yan
+CÜMLE: Keçi çitten atladı, koyun atlayamadı. SORU: Çitten atlayan kim? => resim: keçi | yanlış resim: koyun
+CÜMLE: Horoz sabah erkenden öttü. SORU: Sabah öten kim? => resim: horoz | yanlış resim: güneş
+BOŞLUK: Dedem ineği ___ sağdı. => sabah | yanlış: sabun, saban
+BOŞLUK: Tavuklar ___ yedi. => yem | yanlış: yün, yer
+BOŞLUK: Hayvanlara ___ davranmalıyız. => iyi | yanlış: iki, ilik
+
+## BÖLÜM 14 – Lunapark (kat 2)
+Giriş: Dönme dolap ışıl ışıl! Uzun kelimeler seni korkutmasın, hecele hecele oku.
+Kelimeler: kaplumbağa, helikopter, dönme dolap, atlıkarınca, pamuk şeker, dondurma, motosiklet, salatalık, televizyon, bilgisayar, ayakkabı, gökkuşağı, kütüphane, merdiven, pencere, portakal, itfaiyeci, öğretmen, çikolata, kurabiye, patlıcan, salıncak, kaydırak, diş fırçası
+Dinle, doğru yazılanı bul takımları: karınca/atlıkarınca/karıncalar ; dondurma/durdurma/doldurma ; salıncak/sallanacak/salacak ; bilgisayar/bilgi/bilgili ; kaydırak/kaydıran/kaydı ; merdiven/eldiven
+CÜMLE: Lila atlıkarıncaya bindi, Can dönme dolaba bindi. SORU: Can neye bindi? => resim: dönme dolap | yanlış resim: atlıkarınca
+CÜMLE: Pamuk şeker pembe bir buluta benziyordu. SORU: Buluta benzeyen ne? => resim: pamuk şeker | yanlış resim: bulut
+CÜMLE: Dondurmam eridi ama balonum uçmadı. SORU: Eriyen ne? => resim: dondurma | yanlış resim: balon
+CÜMLE: Üç balon, bir kedi gördüm.  => resim: balon*3&kedi | yanlış resim: balon*1&kedi, balon*3&köpek
+CÜMLE: Kaydırağın yanında bir bisiklet var.  => resim: bisiklet>kaydırak:yan | yanlış resim: bisiklet>salıncak:yan
+BOŞLUK: Sırada ___ bekledik. => sabırla | yanlış: sabunla, sarıyla
+BOŞLUK: Dönme dolap ___ döndü. => yavaş yavaş | yanlış: yaşlı yaşlı, yağlı yağlı
+BOŞLUK: Çok ___, teşekkür ettik. => eğlendik | yanlış: eğildik, eklendik
+
+## BÖLÜM 15 – Pazar Yeri (kat 2)
+Giriş: Annemle pazara çıkıyoruz. Alışveriş listesini sen okuyacaksın!
+Kelimeler: portakal, şeftali, kavun, karpuz, domates, patates, soğan, ıspanak, brokoli, zeytin, ekmek, üzüm, kiraz, çilek, limon, salatalık, patlıcan, biber, havuç, yoğurt, peynir, bal
+Dinle, doğru yazılanı bul takımları: kırk/kürk/kork ; üst/alt/ilk/dört ; genç/denk/renk ; sert/kart/yurt/kurt ; park/fark/ark ; tren/fren/krem ; kral/krem/kare ; Türk/türkü/türlü
+CÜMLE: Üç kilo domates, iki kilo patates aldık. SORU: İki kilo ne aldık? => resim: patates | yanlış resim: domates
+CÜMLE: Nine kavun seçti, dede karpuz taşıdı. SORU: Dede ne taşıdı? => resim: karpuz | yanlış resim: kavun
+CÜMLE: Kiraz tatlıydı ama limon ekşiydi. SORU: Ekşi olan hangisi? => resim: limon | yanlış resim: kiraz
+CÜMLE: Ekmek sepetin üstünde, soğan sepetin altında.  => resim: ekmek>sepet:üst&soğan:alt | yanlış resim: soğan>sepet:üst&ekmek:alt
+CÜMLE: Satıcı bize bir avuç fındık ikram etti. SORU: Satıcı ne ikram etti? => resim: fındık | yanlış resim: zeytin
+CÜMLE: Altı portakal, bir ekmek lazım.  => resim: portakal*6&ekmek | yanlış resim: portakal*3&ekmek, portakal*6&peynir
+BOŞLUK: Satıcıya selam verdik ve ___ dedik. => hayırlı işler | yanlış: hayali işler, hayırsız işler
+BOŞLUK: Terazi doğru ___. => tartmalı | yanlış: taramalı, tatlımsı
+BOŞLUK: Yaşlı teyzenin ___ taşıdım. => poşetini | yanlış: postanı, pusetini
+
+## BÖLÜM 16 – Spor Günü (kat 2)
+Giriş: Isınma hareketleri başlasın! Bakalım kim ne yapıyor?
+Eylemler: koşuyor, uyuyor, ağlıyor, gülüyor, yazıyor, bisiklete biniyor, takla atıyor, tırmanıyor, dua ediyor, yürüyor, el kaldırıyor, top atıyor, sarılıyor, düşünüyor, üşüyor, terliyor, balık tutuyor, kızıyor, korkuyor, hapşırıyor, susun diyor
+Dinle, doğru yazılanı bul takımları: koştu/koşuyor/koşacak/koşma ; geldi/gelme/gelecek/geliyor ; atla/atladı/atlama/atlıyor ; al/aldı/alma/almadı ; okudu/okuyor/okuma/okudum ; yedim/yedin/yedi/yedik ; attı/atıyor/atacak/atma
+CÜMLE: Lila koştu, Ela yürüdü. SORU: Koşan kim? => resim: Lila | yanlış resim: Ela
+CÜMLE: Can topu attı ama Nil tutamadı. SORU: Topu atan kim? => resim: Can | yanlış resim: Nil
+CÜMLE: Top kutunun yanında, düdük kutunun üstünde.  => resim: düdük>kutu:üst&top:yan | yanlış resim: top>kutu:üst&düdük:yan
+CÜMLE: Yarışı kaplumbağa kazandı, tavşan uyuyakaldı. SORU: Yarışı kazanan kim? => resim: kaplumbağa | yanlış resim: tavşan
+CÜMLE: Dede hakem oldu, nine su dağıttı. SORU: Su dağıtan kim? => resim: nine | yanlış resim: dede
+BOŞLUK: Yarıştan önce iyice ___. => ısındık | yanlış: ısırdık, ıslandık
+BOŞLUK: Kaybeden arkadaşımı ___ ettim. => teselli | yanlış: tembel, temelli
+BOŞLUK: Düdük çalınca hepimiz ___. => koştuk | yanlış: koltuk, kustuk
+
+## BÖLÜM 17 – Kına Gecesi (kat 2)
+Giriş: Ablamızın kına gecesi! Bu gece yalnız hanımlar var, saçımızı da gösterebiliriz.
+Dinle, doğru yazılanı bul takımları: gelin/gelen/galip ; kına/kıta/kısa ; tepsi/tepe/terzi ; şerbet/şeker/şeref ; halay/hala/halat
+Eşya adları: mavi örtü, sarı örtü, kırmızı örtü, yeşil örtü, mor örtü, beyaz örtü, turuncu örtü, pembe örtü, çiçekli örtü, yıldızlı örtü, mor kadife elbise, güllü krem elbise, bordo bindallı, gökkuşağı renkli elbise, papatyalı sarı elbise, yıldızlı mavi elbise, altın taç, gümüş taç, papatya tacı, güllü taç, pembe çanta, mor şemsiye, ışıklı fener, kalpli gözlük
+CÜMLE: Gelin kırmızı örtü taktı. SORU: Gelin ne taktı? => resim: kırmızı örtü | yanlış resim: mavi örtü, sarı örtü
+CÜMLE: Nine kına yaktı, anne şerbet dağıttı. SORU: Kına yakan kim? => resim: nine | yanlış resim: anne
+CÜMLE: Mum tepsinin üstünde ışıl ışıl yandı. SORU: Işıl ışıl yanan ne? => resim: mum | yanlış resim: yıldız
+CÜMLE: Lila mor elbise istedi, bordo giymedi. SORU: Lila hangi elbiseyi istedi? => resim: mor kadife elbise | yanlış resim: bordo bindallı, yıldızlı mavi elbise
+BOŞLUK: Avucuma ___ yaktılar. => kına | yanlış: kıta, kısa
+BOŞLUK: Geline mutluluklar ___. => diledik | yanlış: dilimledik, dinledik
+BOŞLUK: Tepsideki mumlar ___ parladı. => ışıl ışıl | yanlış: ıslak ıslak, ılık ılık
+
+## BÖLÜM 18 – Bayram Sabahı (kat 2)
+Giriş: Bayramımız mübarek olsun! Büyüklerimizin elini öpmeye gidiyoruz.
+Dinle, doğru yazılanı bul takımları: ev/eve/evde/evden ; okul/okula/okulda/okuldan ; masa/masaya/masada/masadan ; şeker/şekeri/şekerli/şekerci ; göz/gözlük/gözlükçü ; kitap/kitabı/kitapçı/kitaplık ; çiçek/çiçekler/çiçekli/çiçekçi ; dede/dedem/dedeme/dedemin ; ben/bana/benim/beni ; el/elim/elini/eller ; tatlı/tatsız/tatlıcı ; su/suyu/suda/susuz
+CÜMLE: Lila ninesinin elini öptü. SORU: Lila kimin elini öptü? => resim: nine | yanlış resim: dede
+CÜMLE: Dede Can'a şeker, Lila'ya kitap verdi. SORU: Lila'ya ne verdi? => resim: kitap | yanlış resim: şeker
+CÜMLE: Baklava masanın üstünde, kedi masanın altında.  => resim: baklava>masa:üst&kedi:alt | yanlış resim: kedi>masa:üst&baklava:alt
+CÜMLE: Kapıyı çalan komşumuzdu, elinde çiçek vardı. SORU: Komşunun elinde ne vardı? => resim: çiçek | yanlış resim: kapı
+CÜMLE: Beş şeker aldım, birini kardeşime verdim. SORU: Bende kaç şeker kaldı? => resim: şeker*4 | yanlış resim: şeker*5, şeker*1
+BOŞLUK: Bayram sabahı ___ gittik. => dedeme | yanlış: dedemde, dedemden
+BOŞLUK: Kedi korktu ve ___ indi. => ağaçtan | yanlış: ağaçta, ağaca
+BOŞLUK: Şekerleri ___ koydum. => kaseye | yanlış: kaseden, kasede
+BOŞLUK: Bayramda büyüklerin ___ öperiz. => elini | yanlış: eline, elinde
+BOŞLUK: Yeni ___ çok sevdim. => elbisemi | yanlış: elbisemde, elbisemden
+BOŞLUK: Babam ___ erken döndü. => camiden | yanlış: camiyi, camide
+
+## BÖLÜM 19 – Sessiz Kütüphane (kat 3)
+Giriş: Kütüphanede fısıldayarak konuşulur. Bugün istek kartlarımı kendin okuyacaksın.
+CÜMLE: Kitap masanın üstünde, gözlük kitabın yanında.  => resim: kitap>masa:üst&gözlük:yan | yanlış resim: gözlük>masa:üst&kitap:alt
+CÜMLE: Baykuş kitaplığın üstüne kondu.  => resim: baykuş>kitaplık:üst | yanlış resim: baykuş>kitaplık:yan
+CÜMLE: Üç kitap ve bir defter aldım.  => resim: kitap*3&defter | yanlış resim: kitap*1&defter, kitap*3&kalem
+CÜMLE: Merdiven kitaplığın yanında duruyor.  => resim: merdiven>kitaplık:yan | yanlış resim: sandalye>kitaplık:yan
+BOŞLUK: Kütüphanede ___ konuşuruz. => sessizce | yanlış: bağırarak, koşarak
+BOŞLUK: Kitabın sayfasını ___ çevirdim. => yavaşça | yanlış: yırtarak, buruşturup
+BOŞLUK: Okuduğum kitabı ___ koydum. => rafa | yanlış: fırına, havuza
+BOŞLUK: Bu masalın sonunu çok ___ ettim. => merak | yanlış: mercek, merdiven
+SIRALA: Lila kitabını çantasına koydu.
+SIRALA: Ela sessizce masaya oturdu.
+SIRALA: Biz her gün kitap okuruz.
+SIRALA: Can kalın bir kitap seçti.
+SORU: Ela kitabını evde unuttu. Lila kendi kitabını onunla paylaştı. / Kitabını kim unuttu? => Ela | yanlış: Lila, Can
+SORU: Kütüphaneci bize masal kitaplarının yerini gösterdi. / Kütüphaneci ne gösterdi? => Kitapların yerini | yanlış: Kapının yerini, Kendi masasını
+SORU: Can sessizce oturdu ve iki saat kitap okudu. / Can kaç saat okudu? => İki saat | yanlış: Bir saat, Üç saat
+SORU: Lila kitabı çok sevdi. Bu yüzden bir daha okudu. / Lila kitabı neden yine okudu? => Çok sevdiği için | yanlış: Anlamadığı için, Kaybettiği için
+DOĞRU-YANLIŞ resim [kitap>sandalye:üst&çanta:alt]: doğru: Kitap sandalyenin üstünde. ; Çanta sandalyenin altında. | yanlış: Çanta sandalyenin üstünde. ; Kitap sandalyenin altında.
+DOĞRU-YANLIŞ resim [kalem*4]: doğru: Burada dört kalem var. | yanlış: Burada iki kalem var. ; Burada dört kitap var.
+DOĞRU-YANLIŞ resim [Ela]: doğru: Ela gözlük takıyor. ; Ela'nın örtüsü sarı. | yanlış: Ela'nın örtüsü mavi. ; Ela şapka takıyor.
+BİLMECE: Yaprağı var, ağaç değil. Dikişi var, gömlek değil. Bu ne? => kitap | yanlış: ağaç, ceket
+BİLMECE: Gece uyumaz, gözleri kocaman. Bu kim? => baykuş | yanlış: tavuk, kedi
+YAP: Önce kitaba, sonra gözlüğe dokun. => sırayla ['kitap', 'gözlük'] + sırasız [] | ekrandaki resimler: kitap, gözlük, kalem, saat, makas, mum
+YAP: Kaleme dokunma, deftere dokun. => sırayla ['defter'] + sırasız [] | ekrandaki resimler: kalem, defter, kitap, makas
+YAP: Mumu bırak, saate iki kere dokun. => sırayla ['saat', 'saat'] + sırasız [] | ekrandaki resimler: mum, saat, resim, ayna
+YAP: Yalnız hayvanlara dokun. => sırayla [] + sırasız ['kedi', 'baykuş', 'fare'] | ekrandaki resimler: kedi, baykuş, fare, kitap, masa, kalem
+İSTEK KARTI: Saçım toplu olsun istiyorum. Tepemde tek topuz yap. => tek topuz | yanlış: iki topuz, uzun dalgalı saç
+İSTEK KARTI: Kitap okurken rahat edeyim. Mor kadife elbisemi ver. => mor kadife elbise | yanlış: yıldızlı mavi elbise, dantelli kırmızı elbise
+İSTEK KARTI: Elbisemin rengine yakın olsun. Dantelli lila şalımı istiyorum. => dantelli lila şal | yanlış: sarı örtü, yeşil örtü
+İSTEK KARTI: Yazıları iyi göreyim. Yuvarlak, sarı gözlüğümü tak. => yuvarlak sarı gözlük | yanlış: kalpli gözlük
+İSTEK KARTI: Kapağında yıldız olan mavi kitabı alayım. => yıldızlı kitap | yanlış: pembe çanta, hediye kutusu
+
+## BÖLÜM 20 – Uçurtma Şenliği (kat 3)
+Giriş: Rüzgâr esiyor, uçurtmalar göğe yükseldi! Kartlarımı dikkatli oku.
+CÜMLE: Uçurtma ağacın üstünde kaldı.  => resim: uçurtma>ağaç:üst | yanlış resim: uçurtma>ağaç:yan
+CÜMLE: Kuş bulutun üstünde, uçurtma bulutun altında.  => resim: kuş>bulut:üst&uçurtma:alt | yanlış resim: uçurtma>bulut:üst&kuş:alt
+CÜMLE: İki uçurtma ve üç balon uçuyor.  => resim: uçurtma*2&balon*3 | yanlış resim: uçurtma*3&balon*2, uçurtma*1&balon*3
+CÜMLE: Köpek çadırın yanında bekliyor.  => resim: köpek>çadır:yan | yanlış resim: köpek>çadır:üst
+BOŞLUK: Uçurtmam gökyüzünde ___ uçtu. => süzülerek | yanlış: yüzülerek, üzülerek
+BOŞLUK: Rüzgâr ___ uçurtma uçmaz. => esmezse | yanlış: ezmezse, etmezse
+BOŞLUK: Ağaca takılan uçurtmayı babam ___. => kurtardı | yanlış: kurttu, kuruttu
+BOŞLUK: Uçurtmamın ___ renkli kurdele var. => kuyruğunda | yanlış: kulağında, kuyusunda
+SIRALA: Can uçurtmayı tepeye çıkardı.
+SIRALA: Rüzgâr uçurtmayı yukarı kaldırdı.
+SIRALA: Ela ipi yavaşça bıraktı.
+SIRALA: Hepimiz tepede piknik yaptık.
+SORU: Rüzgâr çok sert esti. Nil'in uçurtmasının ipi koptu. / İp neden koptu? => Rüzgâr sert estiği için | yanlış: Yağmur yağdığı için, Nil ipi kestiği için
+SORU: Can uçurtmasını kırmızıya, Ela sarıya boyadı. / Sarı uçurtma kimin? => Ela'nın | yanlış: Can'ın, Nil'in
+SORU: Uçurtmam önce yükseldi, sonra ağaca takıldı. / Sonunda uçurtmaya ne oldu? => Ağaca takıldı | yanlış: Denize düştü, Eve döndü
+SORU: Lila ipi bırakmadı, sıkıca tuttu. / Lila ipi ne yaptı? => Sıkıca tuttu | yanlış: Yere bıraktı, İkiye kesti
+DOĞRU-YANLIŞ resim [kuş>ağaç:üst&kedi:yan]: doğru: Kuş ağacın üstünde. ; Kedi ağacın yanında. | yanlış: Kedi ağacın üstünde. ; Ağacın yanında köpek var.
+DOĞRU-YANLIŞ resim [uçurtma*2]: doğru: Burada iki uçurtma var. | yanlış: Burada üç uçurtma var. ; Burada iki balon var.
+DOĞRU-YANLIŞ resim [Can]: doğru: Çocuğun kazağı yeşil. ; Çocuk gülümsüyor. | yanlış: Çocuğun kazağı kırmızı. ; Çocuk ağlıyor.
+BİLMECE: Kuyruğu var, kedi değil. Uçar gider, kuş değil. Bu ne? => uçurtma | yanlış: kedi, kuş
+BİLMECE: Pamuk gibi bembeyaz, gökte gezer, yere yağmur bırakır. Bu ne? => bulut | yanlış: güneş, koyun
+YAP: Önce uçurtmaya, en son güneşe dokun. => sırayla ['uçurtma', 'güneş'] + sırasız [] | ekrandaki resimler: uçurtma, güneş, bulut, top, ağaç, kuş
+YAP: Yalnız uçan şeylere dokun. => sırayla [] + sırasız ['kuş', 'uçak', 'kelebek'] | ekrandaki resimler: kuş, uçak, kelebek, masa, taş, araba
+YAP: Balona üç kere dokun. => sırayla ['balon', 'balon', 'balon'] + sırasız [] | ekrandaki resimler: balon, top, uçurtma, şapka
+YAP: Kuşa dokunma, buluta dokun. => sırayla ['bulut'] + sırasız [] | ekrandaki resimler: kuş, bulut, güneş, yıldız
+İSTEK KARTI: Rüzgâr saçımı dağıtmasın. Saçımı iki örgü yap. => iki örgü | yanlış: kıvırcık saç, uzun dalgalı saç
+İSTEK KARTI: Eteğinde beyaz papatyalar olan sarı elbisemi giydir. => papatyalı sarı elbise | yanlış: güllü krem elbise, turuncu güz elbisesi
+İSTEK KARTI: Gökyüzü gibi mavi bir örtü tak. => mavi örtü | yanlış: kırmızı örtü, beyaz örtü
+İSTEK KARTI: Örtümün üstüne papatyalı tacı koy. => papatya tacı | yanlış: güllü taç, altın taç
+İSTEK KARTI: Elime ipli ve renkli bir uçurtma ver. => renkli uçurtma | yanlış: mor şemsiye, üç balon
+
+## BÖLÜM 21 – Cami Avlusu (kat 3)
+Giriş: Selamün aleyküm! Bugün dedemle camiye gidiyoruz. Güvercinlere yem de vereceğiz.
+CÜMLE: Seccade halının üstünde.  => resim: seccade>halı:üst | yanlış resim: seccade>masa:üst
+CÜMLE: Kedi caminin yanında uyuyor.  => resim: kedi>cami:yan | yanlış resim: kedi>cami:üst
+CÜMLE: Dede tespihini masanın üstüne bıraktı.  => resim: tespih>masa:üst | yanlış resim: tespih>masa:alt
+CÜMLE: Beş kuş yan yana kondu.  => resim: kuş*5 | yanlış resim: kuş*2, kuş*1
+BOŞLUK: Camiye girerken ___ okuruz. => dua | yanlış: duvar, duman
+BOŞLUK: Caminin ___ çok yüksek. => minaresi | yanlış: miniği, mimarı
+BOŞLUK: Dedem “Allah kabul ___” dedi. => etsin | yanlış: ekin, eksik
+BOŞLUK: Halıya basarken ayaklarımız ___ olmalı. => temiz | yanlış: terzi, deniz
+SIRALA: Dedem beni camiye götürdü.
+SIRALA: Güvercinler avluda yem yedi.
+SIRALA: Lila ellerini açıp dua etti.
+SIRALA: Biz herkese selam veririz.
+SORU: Lila camiye girerken ayakkabılarını çıkardı. / Lila neyi çıkardı? => Ayakkabılarını | yanlış: Örtüsünü, Çantasını
+SORU: Dede şadırvanda abdest aldı, sonra namaza durdu. / Dede önce ne yaptı? => Abdest aldı | yanlış: Namaz kıldı, Yemek yedi
+SORU: Lila güvercinlere buğday attı. Kuşlar hemen yanına geldi. / Kuşlar neden geldi? => Buğday için | yanlış: Su için, Oyun için
+SORU: Yaşlı bir amca Lila'ya selam verdi. Lila da “Aleyküm selam” dedi. / Selamı önce kim verdi? => Yaşlı amca | yanlış: Lila, Dede
+DOĞRU-YANLIŞ resim [kuş*3]: doğru: Burada üç kuş var. | yanlış: Burada beş kuş var. ; Burada üç kedi var.
+DOĞRU-YANLIŞ resim [tespih>masa:üst&terlik:alt]: doğru: Tespih masanın üstünde. ; Terlik masanın altında. | yanlış: Terlik masanın üstünde. ; Masanın altında tespih var.
+DOĞRU-YANLIŞ resim [dede]: doğru: Dedenin sakalı beyaz. ; Dede takke takıyor. | yanlış: Dedenin sakalı siyah. ; Dede gözlük takıyor.
+BİLMECE: Otuz üç tane inci, bir ipe dizili. Dedemin elinde döner durur. Bu ne? => tespih | yanlış: kolye, saat
+BİLMECE: Minaresi göğe uzanır, içinde namaz kılınır. Burası neresi? => cami | yanlış: okul, kale
+YAP: Önce camiye, sonra tespihe dokun. => sırayla ['cami', 'tespih'] + sırasız [] | ekrandaki resimler: cami, tespih, ev, kale, halı, mum
+YAP: Kuşa iki kere, halıya bir kere dokun. => sırayla ['kuş', 'kuş', 'halı'] + sırasız [] | ekrandaki resimler: kuş, halı, kedi, çiçek, ağaç
+YAP: Terliğe dokunma, seccadeye dokun. => sırayla ['seccade'] + sırasız [] | ekrandaki resimler: terlik, seccade, kitap, saat
+YAP: Yalnız yenen şeylere dokun. => sırayla [] + sırasız ['hurma', 'ekmek', 'elma'] | ekrandaki resimler: hurma, ekmek, elma, cami, halı, anahtar
+İSTEK KARTI: Önce saçımı güzelce tara. Saçıma papatyalı örgü yap. => papatyalı örgü | yanlış: iki topuz, kısa saç
+İSTEK KARTI: Üzerinde aylar ve fenerler olan lacivert elbisemi istiyorum. => fenerli gece elbisesi | yanlış: lacivert okul elbisesi, yıldızlı mavi elbise
+İSTEK KARTI: Camiye giderken tertemiz, bembeyaz bir örtü takayım. => beyaz örtü | yanlış: mor örtü, turuncu örtü
+İSTEK KARTI: Bugün sade olayım. Yalnız beyaz inci taç tak. => inci taç | yanlış: altın taç, hasır şapka
+İSTEK KARTI: Güvercinlere yem götüreyim. Piknik sepetimi ver. => piknik sepeti | yanlış: üç balon, kalpli şeker
+
+## BÖLÜM 22 – Geçmiş Olsun (kat 3)
+Giriş: Can hastalanmış. Hasta ziyareti güzel bir iştir, haydi onu sevindirelim!
+CÜMLE: Ayıcık yatağın üstünde, terlik yatağın altında.  => resim: ayıcık>yatak:üst&terlik:alt | yanlış resim: terlik>yatak:üst&ayıcık:alt
+CÜMLE: Çiçek vazonun yanında duruyor.  => resim: çiçek>vazo:yan | yanlış resim: çiçek>kutu:yan
+CÜMLE: Bir çorba ve iki portakal getirdik.  => resim: çorba&portakal*2 | yanlış resim: çorba&portakal*5, süt&portakal*2
+CÜMLE: Doktor kapının yanında bekliyor.  => resim: doktor>kapı:yan | yanlış resim: öğretmen>kapı:yan
+BOŞLUK: Hastaya “___ olsun” deriz. => Geçmiş | yanlış: Geçit, Geniş
+BOŞLUK: Doktor Can'ın ___ ölçtü. => ateşini | yanlış: atkısını, askısını
+BOŞLUK: Can iyileşince hepimiz ___. => sevindik | yanlış: sevimli, serindi
+BOŞLUK: İlaçları ___ içmek gerekir. => zamanında | yanlış: zıplayarak, zeytinle
+SIRALA: Lila hasta arkadaşına çorba götürdü.
+SIRALA: Doktor bize gülümseyerek baktı.
+SIRALA: Can yatağında kitap okudu.
+SIRALA: Biz ona geçmiş olsun dedik.
+SORU: Can'ın ateşi vardı. Doktor ona ilaç verdi. / Can'a neden ilaç verildi? => Ateşi olduğu için | yanlış: Karnı acıktığı için, Uykusu geldiği için
+SORU: Lila sessizce konuştu, çünkü hastalar dinleniyordu. / Lila neden sessiz konuştu? => Hastalar dinleniyordu | yanlış: Sesi kısılmıştı, Can'a küsmüştü
+SORU: Ziyaret kısa sürdü. Can yorulmasın diye erken kalktık. / Neden erken kalktık? => Can yorulmasın diye | yanlış: Yağmur yağdığı için, Okula geç kaldık diye
+SORU: Can portakalı yedi ama ilacı içmek istemedi. / Can neyi istemedi? => İlacı | yanlış: Portakalı, Çorbayı
+DOĞRU-YANLIŞ resim [ayıcık>yatak:üst&çanta:yan]: doğru: Ayıcık yatağın üstünde. ; Çanta yatağın yanında. | yanlış: Ayıcık yatağın altında. ; Çanta yatağın üstünde.
+DOĞRU-YANLIŞ resim [portakal*4]: doğru: Burada dört portakal var. | yanlış: Burada altı portakal var. ; Burada dört elma var.
+DOĞRU-YANLIŞ resim [doktor]: doğru: Bu kişi doktor. | yanlış: Bu kişi aşçı. ; Bu kişi itfaiyeci.
+BİLMECE: Ne eli var ne kolu, hastaya verir yolu. Kırmızı ışığı döner, sesi uzaktan duyulur. Bu ne? => ambulans | yanlış: otobüs, traktör
+BİLMECE: Beyaz önlük giyer, hastaları iyileştirir. Bu kim? => doktor | yanlış: öğretmen, çiftçi
+YAP: Önce çorbaya, sonra portakala dokun. => sırayla ['çorba', 'portakal'] + sırasız [] | ekrandaki resimler: çorba, portakal, süt, yatak, ayıcık, çiçek
+YAP: Ayıcığa dokunma, çiçeğe dokun. => sırayla ['çiçek'] + sırasız [] | ekrandaki resimler: ayıcık, çiçek, kitap, balon
+YAP: Doktora bir kere, ambulansa iki kere dokun. => sırayla ['doktor', 'ambulans', 'ambulans'] + sırasız [] | ekrandaki resimler: doktor, ambulans, yatak, otobüs, aşçı
+YAP: Yalnız meyvelere dokun. => sırayla [] + sırasız ['elma', 'üzüm', 'muz'] | ekrandaki resimler: elma, üzüm, muz, çorba, yatak, kitap
+İSTEK KARTI: Saçım yüzüme gelmesin. Kısa ve kâküllü saç istiyorum. => kısa saç | yanlış: kıvırcık saç, iki kuyruk
+İSTEK KARTI: Bugün küçük bir doktor olayım. Beyaz önlüğümü giydir. => beyaz doktor önlüğü | yanlış: pembe önlüklü aşçı kıyafeti, beyaz kar elbisesi
+İSTEK KARTI: Can'a neşe versin diye üzerinde çiçekler olan örtümü tak. => çiçekli örtü | yanlış: beyaz örtü, yıldızlı örtü
+İSTEK KARTI: Can'ı güldürmek için kalpli gözlüğümü tak. => kalpli gözlük | yanlış: yuvarlak sarı gözlük
+İSTEK KARTI: Can'a yumuşacık bir oyuncak götürelim. Pembe fiyonklu ayıcığı ver. => oyuncak ayı | yanlış: gümüş düdük, yıldızlı kitap
+
+## BÖLÜM 23 – Gemi Gezisi (kat 3)
+Giriş: Yelkenler açıldı! Kaptanın talimatlarını sırasıyla yapmalıyız.
+CÜMLE: Kedi sandığın üstünde, pusula sandığın yanında.  => resim: kedi>sandık:üst&pusula:yan | yanlış resim: pusula>sandık:üst&kedi:yan
+CÜMLE: Yunus geminin yanında yüzüyor.  => resim: yunus>gemi:yan | yanlış resim: balina>gemi:yan
+CÜMLE: Harita masanın üstünde, dürbün masanın altında.  => resim: harita>masa:üst&dürbün:alt | yanlış resim: dürbün>masa:üst&harita:alt
+CÜMLE: Dört balık ve bir yengeç gördük.  => resim: balık*4&yengeç | yanlış resim: balık*2&yengeç, balık*4&ahtapot
+BOŞLUK: Kaptan ___ ile uzaklara baktı. => dürbün | yanlış: düdük, düğme
+BOŞLUK: Gemi dalgaların üstünde ___. => sallandı | yanlış: saklandı, sıralandı
+BOŞLUK: Denize çöp ___. => atmayız | yanlış: satmayız, tatmayız
+BOŞLUK: Fenerin ışığı bize ___ gösterdi. => yolu | yanlış: yünü, yılı
+SIRALA: Kaptan gemiyi adaya yanaştırdı.
+SIRALA: Yunuslar geminin yanında zıpladı.
+SIRALA: Lila haritayı dikkatle okudu.
+SIRALA: Rüzgâr beyaz yelkenleri şişirdi.
+SORU: Kaptan önce haritaya baktı, sonra dümeni çevirdi. / Kaptan önce ne yaptı? => Haritaya baktı | yanlış: Dümeni çevirdi, Demir attı
+SORU: Dalgalar büyüyünce herkes can yeleğini giydi. / Yelekler ne zaman giyildi? => Dalgalar büyüyünce | yanlış: Güneş doğunca, Gemi durunca
+SORU: Nil denizi çok sevdi ama biraz midesi bulandı. / Nil'in nesi vardı? => Midesi bulandı | yanlış: Dişi ağrıdı, Kolu kırıldı
+SORU: Adaya varınca demir attık ve kıyıya küçük kayıkla çıktık. / Kıyıya ne ile çıktık? => Kayıkla | yanlış: Uçakla, Yüzerek
+DOĞRU-YANLIŞ resim [yunus*2&gemi]: doğru: İki yunus var. ; Resimde gemi var. | yanlış: Üç yunus var. ; Resimde uçak var.
+DOĞRU-YANLIŞ resim [harita>sandık:üst&anahtar:yan]: doğru: Harita sandığın üstünde. ; Anahtar sandığın yanında. | yanlış: Anahtar sandığın üstünde. ; Harita sandığın altında.
+DOĞRU-YANLIŞ resim [balık*5]: doğru: Burada beş balık var. | yanlış: Burada bir balık var. ; Burada beş kuş var.
+BİLMECE: Denizde yaşar, balık değil. Sekiz kolu var, örümcek değil. Bu kim? => ahtapot | yanlış: örümcek, balık
+BİLMECE: İçi dolu altın, ağzı kilitli. Korsanlar onu arar. Bu ne? => sandık | yanlış: kutu, dolap
+YAP: Önce haritaya, sonra pusulaya, en son sandığa dokun. => sırayla ['harita', 'pusula', 'sandık'] + sırasız [] | ekrandaki resimler: harita, pusula, sandık, yunus, gemi, anahtar
+YAP: Yalnız denizde yaşayanlara dokun. => sırayla [] + sırasız ['balık', 'ahtapot', 'yunus'] | ekrandaki resimler: balık, ahtapot, yunus, kedi, inek, ağaç
+YAP: Gemiye dokunma, balinaya dokun. => sırayla ['balina'] + sırasız [] | ekrandaki resimler: gemi, balina, ada, güneş
+YAP: Anahtara iki kere, sandığa bir kere dokun. => sırayla ['anahtar', 'anahtar', 'sandık'] + sırasız [] | ekrandaki resimler: anahtar, sandık, harita, balık
+İSTEK KARTI: Deniz rüzgârlı. Saçımı iki yandan topla, uçları sallansın. => iki kuyruk | yanlış: tek topuz, uzun dalgalı saç
+İSTEK KARTI: Deniz gibi mavi ve yıldızlı elbisemi istiyorum. => yıldızlı mavi elbise | yanlış: fenerli gece elbisesi, mor kadife elbise
+İSTEK KARTI: Üşütmesin, süslü de olmasın. Düz krem rengi örtü yeter. => krem örtü | yanlış: yıldızlı örtü, çiçekli örtü
+İSTEK KARTI: Kaptan gibi görüneyim. Kırmızı pelerinimi tak. => kırmızı pelerin | yanlış: kelebek kanatları, beyaz kanatlar
+İSTEK KARTI: Kaptan uzağı görsün ama ben küçük şeyleri büyütmek istiyorum. => kırmızı büyüteç | yanlış: ışıklı fener, yıldızlı kitap
+
+## BÖLÜM 24 – Pasta Yarışması (kat 3)
+Giriş: Ellerimizi yıkadık, Bismillah dedik. Şimdi tarifi adım adım oku!
+CÜMLE: Yumurta sepetin üstünde, süt sepetin yanında.  => resim: yumurta>sepet:üst&süt:yan | yanlış resim: süt>sepet:üst&yumurta:yan
+CÜMLE: Üç yumurta ve bir süt lazım.  => resim: yumurta*3&süt | yanlış resim: yumurta*5&süt, yumurta*3&bal
+CÜMLE: Kek fırından çıktı, masanın üstünde soğuyor.  => resim: kek>masa:üst | yanlış resim: kek>masa:alt
+CÜMLE: Çilekler kekin yanında duruyor.  => resim: çilek>kek:yan | yanlış resim: kiraz>kek:yan
+BOŞLUK: Hamuru güzelce ___. => yoğurduk | yanlış: yorulduk, uyurduk
+BOŞLUK: Kek fırında yarım saat ___. => pişti | yanlış: düştü, koştu
+BOŞLUK: Ellerimizi sabunla ___. => yıkadık | yanlış: yıktık, yaktık
+BOŞLUK: Sofraya oturunca “___” deriz. => Bismillah | yanlış: Güle güle, İyi geceler
+SIRALA: Lila yumurtaları kaseye kırdı.
+SIRALA: Annem keki fırından çıkardı.
+SIRALA: Ela pastayı çileklerle süsledi.
+SIRALA: Biz mutfağı birlikte temizledik.
+SORU: Önce unu eledik. Sonra yumurtayı kırdık. En son sütü ekledik. / En son ne ekledik? => Süt | yanlış: Un, Yumurta
+SORU: Lila fırına yaklaşmadı, çünkü fırın çok sıcaktı. / Lila neden yaklaşmadı? => Fırın sıcak olduğu için | yanlış: Kek yandığı için, Oyun oynadığı için
+SORU: Ela şeker yerine yanlışlıkla tuz koydu. Kek tuzlu oldu. / Kek neden tuzlu oldu? => Şeker yerine tuz kondu | yanlış: Kekte peynir vardı, Süt bozulmuştu
+SORU: Yarışmayı kaybettik ama pastamızı komşularla paylaştık. / Pastayı ne yaptık? => Komşularla paylaştık | yanlış: Çöpe attık, Dolapta sakladık
+DOĞRU-YANLIŞ resim [yumurta*3]: doğru: Burada üç yumurta var. | yanlış: Burada altı yumurta var. ; Burada üç limon var.
+DOĞRU-YANLIŞ resim [kek>masa:üst&kedi:alt]: doğru: Kek masanın üstünde. ; Kedi masanın altında. | yanlış: Kedi masanın üstünde. ; Kek masanın altında.
+DOĞRU-YANLIŞ resim [aşçı]: doğru: Bu kişi yemek yapar. | yanlış: Bu kişi yangın söndürür. ; Bu kişi ders anlatır.
+BİLMECE: Tavuk yapar, biz yeriz. Kabuğu var, ceviz değil. Bu ne? => yumurta | yanlış: ceviz, ekmek
+BİLMECE: Arı yapar, kaşıkla yenir. Tatlıdır, sarıdır. Bu ne? => bal | yanlış: limon, peynir
+YAP: Önce yumurtaya, sonra süte, en son çileğe dokun. => sırayla ['yumurta', 'süt', 'çilek'] + sırasız [] | ekrandaki resimler: yumurta, süt, çilek, kaşık, tabak, bal
+YAP: Kaşığa dokunma, tabağa iki kere dokun. => sırayla ['tabak', 'tabak'] + sırasız [] | ekrandaki resimler: kaşık, tabak, kek, süt
+YAP: Yalnız tatlı yiyeceklere dokun. => sırayla [] + sırasız ['bal', 'dondurma', 'çikolata'] | ekrandaki resimler: bal, dondurma, çikolata, limon, soğan, sarımsak
+YAP: Pastaya dokunmadan önce sabuna dokun. => sırayla ['sabun', 'pasta'] + sırasız [] | ekrandaki resimler: sabun, pasta, kaşık, ekmek
+İSTEK KARTI: Yemeğe saç düşmesin. Saçımı iki küçük topuz yap. => iki topuz | yanlış: uzun dalgalı saç, kıvırcık saç
+İSTEK KARTI: Pasta yaparken üstüm kirlenmesin. Önlüklü kıyafetimi ver. => pembe önlüklü aşçı kıyafeti | yanlış: pembe tüllü elbise, incili altın elbise
+İSTEK KARTI: Önlüğümün rengiyle aynı olsun. Pembe örtümü tak. => pembe örtü | yanlış: yeşil örtü, mavi örtü
+İSTEK KARTI: Yarışmaya götüreceğim tatlıyı elime ver. Üstünde çilek var. => çilekli kek | yanlış: kalpli şeker, piknik sepeti
+
+## BÖLÜM 25 – Uzay Yolu (kat 3)
+Giriş: Üç, iki, bir, ateş! Uzayda kaybolmamak için cümleleri doğru kurmalısın.
+CÜMLE: Roket ayın yanında duruyor.  => resim: roket>ay:yan | yanlış resim: uzay gemisi>ay:yan
+CÜMLE: Robot kutunun üstünde, yıldız kutunun altında.  => resim: robot>kutu:üst&yıldız:alt | yanlış resim: yıldız>kutu:üst&robot:alt
+CÜMLE: Yedi yıldız ve bir ay gördüm.  => resim: yıldız*7&ay | yanlış resim: yıldız*3&ay, yıldız*7&güneş
+CÜMLE: Astronot dünyanın yanında uçuyor.  => resim: astronot>dünya:yan | yanlış resim: astronot>ay:yan
+BOŞLUK: Gökyüzünde binlerce ___ var. => yıldız | yanlış: yaldız, yılan
+BOŞLUK: Roketimiz aya yumuşakça ___. => indi | yanlış: indirim, içti
+BOŞLUK: Uzayda her şey havada ___. => süzülür | yanlış: süpürür, sürünür
+BOŞLUK: Allah bu kâinatı ne güzel ___! => yaratmış | yanlış: yıkanmış, yarışmış
+SIRALA: Roket gökyüzüne doğru yükseldi.
+SIRALA: Lila ayda bir taş buldu.
+SIRALA: Astronot kaskını dikkatle taktı.
+SIRALA: Dünya uzaktan mavi bir top gibiydi.
+SORU: Uzayda hava yoktur. Astronotlar bu yüzden özel kıyafet giyer. / Astronotlar neden özel kıyafet giyer? => Uzayda hava olmadığı için | yanlış: Uzay çok renkli olduğu için, Kıyafetler ucuz olduğu için
+SORU: Ay kendi ışığını yapmaz. Güneşin ışığını yansıtır. / Ay ışığını nereden alır? => Güneşten | yanlış: Denizden, Fenerden
+SORU: Roket önce gürledi, sonra yavaşça yükseldi. / Roket yükselmeden önce ne yaptı? => Gürledi | yanlış: Düştü, Durdu
+SORU: Dünyamız uzaydan mavi görünür, çünkü çok denizi vardır. / Dünya neden mavi görünür? => Denizi çok olduğu için | yanlış: Gece olduğu için, Boyandığı için
+DOĞRU-YANLIŞ resim [robot>roket:yan]: doğru: Robot roketin yanında. | yanlış: Robot roketin üstünde. ; Roketin yanında kedi var.
+DOĞRU-YANLIŞ resim [yıldız*6]: doğru: Burada altı yıldız var. | yanlış: Burada dokuz yıldız var. ; Burada altı ay var.
+DOĞRU-YANLIŞ resim [astronot]: doğru: Bu kişi uzaya gider. | yanlış: Bu kişi inek sağar. ; Bu kişi ekmek yapar.
+BİLMECE: Gündüz kaybolur, gece görünür. Bazen top gibi, bazen dilim gibi. Bu ne? => ay | yanlış: güneş, yıldız
+BİLMECE: Ateş püskürtür, ejderha değil. Göğe uçar, kuş değil. Bu ne? => roket | yanlış: ateş, kuş
+YAP: Önce dünyaya, sonra aya, en son yıldıza dokun. => sırayla ['dünya', 'ay', 'yıldız'] + sırasız [] | ekrandaki resimler: dünya, ay, yıldız, roket, robot, güneş
+YAP: Robota üç kere dokun, rokete dokunma. => sırayla ['robot', 'robot', 'robot'] + sırasız [] | ekrandaki resimler: robot, roket, ay, astronot
+YAP: Yalnız gökte görünenlere dokun. => sırayla [] + sırasız ['ay', 'yıldız', 'güneş'] | ekrandaki resimler: ay, yıldız, güneş, balık, masa, kitap
+YAP: Rokete dokunmadan önce astronota dokun. => sırayla ['astronot', 'roket'] + sırasız [] | ekrandaki resimler: astronot, roket, dünya, robot
+İSTEK KARTI: Kaskım rahat otursun. Saçımı tek örgü yap, yanına papatya tak. => papatyalı örgü | yanlış: tek topuz, kıvırcık saç
+İSTEK KARTI: Uzayda hava yok. Beni koruyacak kıyafeti giydir. => uzay kıyafeti | yanlış: yeşil spor kıyafeti, aylı mavi pijama
+İSTEK KARTI: Gece gibi lacivert, yıldızlı örtümü istiyorum. => yıldızlı örtü | yanlış: beyaz örtü, sarı örtü
+İSTEK KARTI: Bir kelebek gibi uçayım. Pembe kanatlarımı tak. => kelebek kanatları | yanlış: beyaz kanatlar, kırmızı pelerin
+İSTEK KARTI: Uzay karanlık. Bana ışık veren bir şey ver. => ışıklı fener | yanlış: mor şemsiye, sulama kabı
+
+## BÖLÜM 26 – Orman Pikniği (kat 3)
+Giriş: Piknik sepeti hazır mı? Bugün bilmece günü, gözünü dört aç!
+CÜMLE: Sincap ağacın üstünde, kirpi ağacın yanında.  => resim: sincap>ağaç:üst&kirpi:yan | yanlış resim: kirpi>ağaç:üst&sincap:yan
+CÜMLE: Karınca ekmeğin üstüne çıktı.  => resim: karınca>ekmek:üst | yanlış resim: karınca>ekmek:yan
+CÜMLE: İki elma, dört ceviz yedik.  => resim: elma*2&ceviz*4 | yanlış resim: elma*4&ceviz*2, elma*2&ceviz*1
+CÜMLE: Ceylan mantarın yanında durdu.  => resim: ceylan>mantar:yan | yanlış resim: ayı>mantar:yan
+BOŞLUK: Arılar çiçeklerden ___ toplar. => bal özü | yanlış: bal kabağı, balık ağı
+BOŞLUK: Sofrada kalan ekmeği kuşlara ___. => verdik | yanlış: yerdik, serdik
+BOŞLUK: Ormanda ateş ___. => yakmayız | yanlış: yıkmayız, takmayız
+BOŞLUK: Karıncalar çok ___ hayvanlardır. => çalışkan | yanlış: çakıl, çamurlu
+SIRALA: Sincap cevizi ağaca taşıdı.
+SIRALA: Biz sofrayı çimenlere kurduk.
+SIRALA: Ela karıncalara dikkatle baktı.
+SIRALA: Kelebek Lila'nın omzuna kondu.
+SORU: Piknikten sonra çöplerimizi topladık, ormanı temiz bıraktık. / Piknikten sonra ne yaptık? => Çöpleri topladık | yanlış: Ateş yaktık, Ağaç kestik
+SORU: Kirpi korkunca top gibi yuvarlandı. / Kirpi neden yuvarlandı? => Korktuğu için | yanlış: Uyuduğu için, Oynadığı için
+SORU: Can sallanmak istedi. Lila sırasını ona verdi. / Lila nasıl davrandı? => Sırasını verdi | yanlış: Can'ı itti, Oyunu bozdu
+SORU: Yağmur başlayınca büyük ağacın altında değil, kulübede bekledik. / Nerede bekledik? => Kulübede | yanlış: Ağacın altında, Derenin içinde
+DOĞRU-YANLIŞ resim [sincap>ağaç:üst&kirpi:yan]: doğru: Sincap ağacın üstünde. ; Kirpi ağacın yanında. | yanlış: Kirpi ağacın üstünde. ; Ağacın yanında tavşan var.
+DOĞRU-YANLIŞ resim [mantar*3]: doğru: Burada üç mantar var. | yanlış: Burada bir mantar var. ; Burada üç elma var.
+DOĞRU-YANLIŞ resim [kelebek>papatya:üst]: doğru: Kelebek papatyanın üstünde. | yanlış: Arı papatyanın üstünde. ; Kelebek papatyanın altında.
+BİLMECE: Sırtında evi, yolu yavaş yavaş gider. Kabuğu sert, kalbi yumuşak. Bu kim? => kaplumbağa | yanlış: tavşan, kirpi
+BİLMECE: Kırmızı şapkalı, tek bacaklı. Ormanda durur, hiç yürümez. Bu ne? => mantar | yanlış: flamingo, horoz
+YAP: Önce sincaba, sonra cevize dokun. => sırayla ['sincap', 'ceviz'] + sırasız [] | ekrandaki resimler: sincap, ceviz, mantar, ağaç, kirpi, elma
+YAP: Yalnız böceklere dokun. => sırayla [] + sırasız ['arı', 'karınca', 'uğur böceği'] | ekrandaki resimler: arı, karınca, uğur böceği, ayı, mantar, yaprak
+YAP: Mantara dokunma, kelebeğe iki kere dokun. => sırayla ['kelebek', 'kelebek'] + sırasız [] | ekrandaki resimler: mantar, kelebek, papatya, elma
+YAP: Sepete dokunmadan önce ekmeğe, sonra peynire dokun. => sırayla ['ekmek', 'peynir', 'sepet'] + sırasız [] | ekrandaki resimler: ekmek, peynir, sepet, üzüm, su
+İSTEK KARTI: Ormanda koşacağım. Kıvır kıvır saçlarımı açık bırak. => kıvırcık saç | yanlış: iki örgü, tek topuz
+İSTEK KARTI: Ağaçlar gibi yeşil, yapraklı elbisemi giydir. => yapraklı yeşil elbise | yanlış: papatyalı sarı elbise, mor kadife elbise
+İSTEK KARTI: Güneşin rengi olsun. Sarı örtümü tak. => sarı örtü | yanlış: mavi örtü, mor örtü
+İSTEK KARTI: Güneş başıma geçmesin. Geniş kenarlı hasır şapkamı koy. => hasır şapka | yanlış: gümüş taç, ponponlu bere
+İSTEK KARTI: Yiyecekleri taşıyalım. Kareli örtüsü olan sepeti ver. => piknik sepeti | yanlış: pembe çanta, hediye kutusu
+
+## BÖLÜM 27 – Lila'nın Örtüsü (kat 4)
+Giriş: Bugün sana kendi hikâyemi anlatacağım. Okudukça beni süsleyeceksin.
+İSTEK KARTI: Hikâyede saçımı nasıl yapmıştım? Aynısını yap. => iki örgü | yanlış: tek topuz, kıvırcık saç, kısa saç
+İSTEK KARTI: Ninemin sandıktan çıkardığı örtüyü tak. => pembe örtü | yanlış: mavi örtü, sarı örtü, yeşil örtü
+İSTEK KARTI: Bahçeye çıkacağım. Güllü, çiçekli elbisemi ver. => güllü krem elbise | yanlış: beyaz kar elbisesi, beyaz doktor önlüğü, yeşil spor kıyafeti
+SAYFA 1: Lila bir sabah annesine baktı. Annesi aynanın önünde mor örtüsünü takıyordu. Lila, “Ben de senin gibi örtünmek istiyorum,” dedi.
+   SORU: Annesi ne yapıyordu? => Örtüsünü takıyordu | yanlış: Saçını kurutuyordu, Aynayı siliyordu
+SAYFA 2: Ninesi bunu duyunca çok sevindi. Eski sandığını açtı. İçinden pembe, yumuşacık bir örtü çıkardı. “Bunu senin için sakladım,” dedi.
+   SORU: Örtü nereden çıktı? => Sandıktan | yanlış: Dolaptan, Çantadan
+SAYFA 3: Lila önce saçını iki örgü yaptı. Sonra “Bismillah” deyip örtüsünü taktı. Ninesi yanına küçük bir inci iğne iliştirdi.
+   SORU: Lila önce ne yaptı? => Saçını ördü | yanlış: İğneyi taktı, Bahçeye çıktı
+SAYFA 4: Lila bahçeye çıkınca arkadaşı Nil'i gördü. Nil'in saçları açıktı. Nil gülümsedi: “Örtün sana çok yakışmış!” İkisi el ele oyun oynadı.
+   SORU: Nil örtüyü görünce ne yaptı? => Çok beğendi | yanlış: Hiç bakmadı, Ağlamaya başladı
+SAYFA 5: Akşam ninesi sordu: “Nasıl hissettin?” Lila, “Sanki başımda bir çiçek bahçesi vardı,” dedi. Ninesi onu alnından öptü.
+   SORU: Lila örtüsünü neye benzetti? => Çiçek bahçesine | yanlış: Pamuk şekere, Mavi denize
+SON SORU: Bu hikâyede Lila nasıl hissetti? => Mutlu | yanlış: Kızgın, Yorgun
+SON SORU: Örtüyü Lila'ya kim verdi? => Ninesi | yanlış: Annesi, Nil
+OLAY SIRASI: Lila annesini örtünürken gördü. > Ninesi sandıktan örtü çıkardı. > Lila Nil ile oyun oynadı.
+
+## BÖLÜM 28 – Yarım Simit (kat 4)
+Giriş: Okulda bugün ne oldu biliyor musun? Oku da öğren!
+İSTEK KARTI: Okula gidiyorum. Lacivert okul elbisemi giydir. => lacivert okul elbisesi | yanlış: aylı mavi pijama, incili altın elbise, beyaz kar elbisesi
+İSTEK KARTI: Okul gömleğim gibi beyaz bir örtü olsun. => beyaz örtü | yanlış: kırmızı örtü, mor örtü, yıldızlı örtü
+İSTEK KARTI: Beslenmemi ve kitaplarımı neyin içine koyarım? => kırmızı okul çantası | yanlış: üç balon, mor şemsiye, renkli uçurtma
+SAYFA 1: Teneffüs zili çaldı. Lila çantasından simidini çıkardı. Simit sıcacıktı ve çok güzel kokuyordu.
+   SORU: Lila çantasından ne çıkardı? => Simit | yanlış: Elma, Kitap
+SAYFA 2: Lila tam ısıracaktı ki Can'ı gördü. Can bir köşede tek başına oturuyordu. Yüzü asıktı.
+   SORU: Can nasıl görünüyordu? => Üzgün | yanlış: Neşeli, Uykulu
+SAYFA 3: Lila yanına gidip selam verdi. Can, “Beslenme çantamı evde unuttum,” dedi. Karnı gurulduyordu.
+   SORU: Can neyi unutmuştu? => Beslenme çantasını | yanlış: Ödev defterini, Kışlık montunu
+SAYFA 4: Lila simidini ortadan böldü. Büyük parçayı Can'a uzattı. “Paylaşınca bereketlenir,” dedi.
+   SORU: Lila hangi parçayı verdi? => Büyük parçayı | yanlış: Küçük parçayı, Yanık parçayı
+SAYFA 5: O sırada Ela da geldi. Üzümünü ortaya koydu. Üçü birlikte yedi. Yarım simit herkese yetti, artmıştı bile!
+   SORU: Ela ne getirdi? => Üzüm | yanlış: Peynir, Simit
+SON SORU: Bu hikâye bize neyi anlatıyor? => Paylaşmanın güzelliğini | yanlış: Simit yapmanın yolunu, Çanta taşımanın zorluğunu
+SON SORU: Can neden aç kalmıştı? => Beslenmesini unuttuğu için | yanlış: Simidi düşürdüğü için, Zil erken çaldığı için
+OLAY SIRASI: Lila simidini çıkardı. > Lila simidi Can ile paylaştı. > Ela üzüm getirdi.
+
+## BÖLÜM 29 – Kayıp Kedi (kat 4)
+Giriş: Yağmurlu bir günde bir ses duydum. Acaba kimin sesi? Birlikte okuyalım.
+İSTEK KARTI: Yağmur yağıyor. Islanmamak için ne giymeliyim? => sarı yağmurluk | yanlış: pembe tüllü elbise, aylı mavi pijama, papatyalı sarı elbise
+İSTEK KARTI: Başıma yağmur damlıyor. Bana ne lazım? => mor şemsiye | yanlış: renkli uçurtma, ışıklı fener, sulama kabı
+İSTEK KARTI: Hikâyedeki hayvanı yanıma getir. => yavru kedi | yanlış: beyaz tavşan, mavi muhabbet kuşu, minik kirpi
+SAYFA 1: Dışarıda yağmur yağıyordu. Lila eve dönerken incecik bir ses duydu: “Miyav!” Etrafına baktı ama kimseyi göremedi.
+   SORU: Lila ne duydu? => Kedi sesi | yanlış: Köpek sesi, Zil sesi
+SAYFA 2: Ses bir kovanın arkasından geliyordu. Orada turuncu bir yavru kedi vardı. Tüyleri sırılsıklamdı ve titriyordu.
+   SORU: Kedi neden titriyordu? => Islandığı için | yanlış: Oynadığı için, Doyduğu için
+SAYFA 3: Lila kediyi eve götürdü. Onu havluyla kuruladı. Bir kaba süt koydu. Kedi sütü şapır şupur içti.
+   SORU: Lila kediyi ne ile kuruladı? => Havluyla | yanlış: Örtüyle, Kâğıtla
+SAYFA 4: Ertesi gün kapıya bir kâğıt astı: “Turuncu bir kedi bulundu.” Akşam Ela koşarak geldi. “O benim kedim Tarçın!” dedi.
+   SORU: Kedinin adı neydi? => Tarçın | yanlış: Pamuk, Boncuk
+SAYFA 5: Lila kediden ayrılırken biraz üzüldü. Ama Ela'nın sevincini görünce o da gülümsedi. Ela, “Tarçın'ı her gün birlikte severiz,” dedi.
+   SORU: Lila neden gülümsedi? => Ela sevindiği için | yanlış: Yağmur dindiği için, Süt bittiği için
+SON SORU: Lila kedinin sahibini nasıl buldu? => Kapıya kâğıt astı | yanlış: Polise telefon etti, Sokakta bağırdı
+SON SORU: Lila nasıl bir çocuktur? => Merhametli | yanlış: Unutkan, Korkak
+OLAY SIRASI: Lila bir kedi sesi duydu. > Kediyi kurulayıp süt verdi. > Ela kedisine kavuştu.
+
+## BÖLÜM 30 – İlk İftar (kat 4)
+Giriş: Bugün yarım günlük tekne orucu tuttum! Bak neler oldu.
+İSTEK KARTI: Ramazan gecesine uygun, fenerli elbisemi giydir. => fenerli gece elbisesi | yanlış: yeşil spor kıyafeti, sarı yağmurluk, pembe önlüklü aşçı kıyafeti
+İSTEK KARTI: Gökyüzü gibi yıldızlı örtümü tak. => yıldızlı örtü | yanlış: turuncu örtü, pembe örtü, yeşil örtü
+İSTEK KARTI: Sofraya ışık versin. Elime ne almalıyım? => ışıklı fener | yanlış: gümüş düdük, kalpli şeker, sulama kabı
+SAYFA 1: Ramazan gelmişti. Lila sahurda annesiyle uyandı. “Ben de oruç tutacağım,” dedi. Annesi gülümsedi: “Sen öğlene kadar tutabilirsin.”
+   SORU: Lila ne zamana kadar oruç tutacaktı? => Öğlene kadar | yanlış: Akşama kadar, Sabaha kadar
+SAYFA 2: Kuşluk vakti Lila'nın karnı acıktı. Masada bir simit duruyordu. Elini uzattı, sonra geri çekti. “Sabredeceğim,” dedi.
+   SORU: Lila simidi neden yemedi? => Oruçlu olduğu için | yanlış: Simit bayat olduğu için, Karnı tok olduğu için
+SAYFA 3: Öğle ezanı okundu. Ninesi ona bir hurma verdi. Lila “Bismillah” deyip hurmayı yedi. Hiç bu kadar tatlı bir hurma yememişti!
+   SORU: Lila orucunu ne ile açtı? => Hurma ile | yanlış: Simit ile, Çorba ile
+SAYFA 4: Öğleden sonra annesiyle yemek yaptılar. Bir tabağı da yaşlı komşuları Hatice Teyze'ye götürdüler. Hatice Teyze onlara dua etti.
+   SORU: Yemeği kime götürdüler? => Hatice Teyze'ye | yanlış: Öğretmenine, Dedesine
+SAYFA 5: Akşam top patladı, fenerler yandı. Bütün aile sofradaydı. Dedesi, “Elhamdülillah,” dedi, “en güzel sofra, paylaşılan sofradır.”
+   SORU: Dedeye göre en güzel sofra hangisi? => Paylaşılan sofra | yanlış: En büyük sofra, Sessiz sofra
+SON SORU: Lila bu hikâyede neyi öğrendi? => Sabretmeyi ve paylaşmayı | yanlış: Hurma toplamayı, Fener yapmayı
+SON SORU: Karnı acıkınca Lila ne yaptı? => Sabretti | yanlış: Ağladı, Uyudu
+OLAY SIRASI: Lila sahurda uyandı. > Hurmayla orucunu açtı. > Akşam bütün aile iftar yaptı.
+
+## BÖLÜM 31 – Dedemin Fidanı (kat 4)
+Giriş: Dedemle toprağa bir sır gömdük. Ne olduğunu okuyunca anlayacaksın!
+İSTEK KARTI: Bahçede çalışacağım. Yapraklı elbisemi giydir. => yapraklı yeşil elbise | yanlış: incili altın elbise, uzay kıyafeti, beyaz kar elbisesi
+İSTEK KARTI: Fidanıma su vermek istiyorum. Bana ne lazım? => sulama kabı | yanlış: yıldızlı kitap, ışıklı fener, üç balon
+İSTEK KARTI: Güneş çok sıcak. Başımı güneşten ne korur? => hasır şapka | yanlış: altın taç, papatya tacı, gümüş taç
+SAYFA 1: Dedesi Lila'ya incecik bir dal gösterdi. “Bu bir elma fidanı,” dedi. Lila şaşırdı. “Ama bunun hiç elması yok ki!”
+   SORU: Lila neye şaşırdı? => Fidanda elma olmamasına | yanlış: Fidanın çok uzun olmasına, Dedesinin gülmesine
+SAYFA 2: Birlikte toprağı kazdılar. Fidanı çukura koydular, üstünü örttüler. Lila sulama kabıyla su verdi.
+   SORU: Lila fidana ne verdi? => Su | yanlış: Süt, Ekmek
+SAYFA 3: Lila her sabah fidana koştu. “Haydi, elma ver!” dedi. Günler geçti, haftalar geçti. Fidan hep aynı duruyordu.
+   SORU: Lila her sabah ne yapıyordu? => Fidana bakıyordu | yanlış: Elma topluyordu, Uyuyordu
+SAYFA 4: Lila üzülünce dedesi yanına oturdu. “Ağaç yetiştirmek sabır ister,” dedi. “Biz bu elmaları belki kuşlara, belki çocuklara bırakırız. Fidan dikmek iyiliktir.”
+   SORU: Dedeye göre ağaç yetiştirmek ne ister? => Sabır | yanlış: Para, Hız
+SAYFA 5: Bahar geldi. Bir sabah Lila fidanda küçücük, yeşil bir yaprak gördü. Sevinçten zıpladı. “Dede, fidanımız bana gülümsedi!” diye bağırdı.
+   SORU: Baharda ne oldu? => Fidan yaprak açtı | yanlış: Fidan kurudu, Elmalar düştü
+SON SORU: Fidan neden hemen elma vermedi? => Büyümesi zaman ister | yanlış: Toprağı sevmedi, Lila su vermedi
+SON SORU: Bu hikâyenin en uygun başlığı hangisi? => Sabırla Büyüyen Fidan | yanlış: Elma Yiyen Dede, Yağmurlu Bir Gün
+OLAY SIRASI: Fidanı toprağa diktiler. > Lila her sabah fidana baktı. > Fidan ilk yaprağını açtı.
+
+## BÖLÜM 32 – Kırık Vazo (kat 4)
+Giriş: Evde küçük bir kaza oldu. Sen olsan ne yapardın? Oku bakalım.
+İSTEK KARTI: Bugün evdeyim, kimse gelmeyecek. Uzun, dalgalı saçlarımı aç. => uzun dalgalı saç | yanlış: tek topuz, iki örgü, kısa saç
+İSTEK KARTI: Gece oldu, uyku vakti. Hangi kıyafetim uygun? => aylı mavi pijama | yanlış: kahverengi palto, sarı yağmurluk, lacivert okul elbisesi
+İSTEK KARTI: Annem bana beyaz çiçeklerden taç yaptı. Onu tak. => papatya tacı | yanlış: güllü taç, altın taç, hasır şapka
+SAYFA 1: Lila evin içinde top oynuyordu. Annesi ona evde top oynanmaz demişti. Ama Lila bunu unutmuştu.
+   SORU: Annesi ne demişti? => Evde top oynanmaz | yanlış: Topu bana getir, Dışarı çıkma
+SAYFA 2: Top zıpladı, zıpladı ve annesinin çiçekli vazosuna çarptı. Şangır! Vazo yere düşüp kırıldı.
+   SORU: Vazo neden kırıldı? => Top çarptığı için | yanlış: Kedi ittiği için, Rüzgâr estiği için
+SAYFA 3: Lila çok korktu. O sırada kedi odaya girdi. Lila, “Kedi kırdı desem kimse anlamaz,” diye düşündü. Kalbi hızla çarptı.
+   SORU: Lila suçu kime atmayı düşündü? => Kediye | yanlış: Can'a, Rüzgâra
+SAYFA 4: Annesi geldi. Lila derin bir nefes aldı. “Anne, vazoyu ben kırdım. Özür dilerim,” dedi. Gözleri dolmuştu.
+   SORU: Lila annesine ne söyledi? => Doğruyu | yanlış: Bir masal, Bir bilmece
+SAYFA 5: Annesi ona sarıldı. “Vazo kırılır, yenisi alınır. Ama doğru söz çok kıymetlidir,” dedi. Parçaları birlikte, dikkatle topladılar.
+   SORU: Anneye göre kıymetli olan ne? => Doğru söz | yanlış: Çiçekli vazo, Yeni top
+SON SORU: Lila neden önce yalan söylemeyi düşündü? => Korktuğu için | yanlış: Kediye kızdığı için, Uykusu geldiği için
+SON SORU: Bu hikâye bize ne öğretiyor? => Doğruyu söylemeyi | yanlış: Vazo yapmayı, Top almayı
+OLAY SIRASI: Lila evde top oynadı. > Vazo yere düşüp kırıldı. > Lila annesine doğruyu söyledi.
+
+## BÖLÜM 33 – Küçük Arının Yolu (kat 4)
+Giriş: Lale bahçesinde minicik bir arı tanıdım. Yolunu kaybetmişti!
+İSTEK KARTI: Hikâyedeki kovan hangi renk lalelerin arkasındaydı? O renk elbiseyi giydir. => papatyalı sarı elbise | yanlış: dantelli kırmızı elbise, mor kadife elbise, yıldızlı mavi elbise
+İSTEK KARTI: Yapraklar gibi yeşil örtümü tak. => yeşil örtü | yanlış: mavi örtü, kırmızı örtü, mor örtü
+İSTEK KARTI: Bahçeden topladığım çiçekleri elime ver. => lale demeti | yanlış: çilekli kek, altın kupa, ışıklı fener
+SAYFA 1: Lila lale bahçesinde gezerken minik bir arı gördü. Arı bir yaprağın üstünde oturuyordu. Kanatları yorgundu.
+   SORU: Arı nerede oturuyordu? => Yaprağın üstünde | yanlış: Taşın altında, Suyun içinde
+SAYFA 2: Arı, “Kovanımın yolunu kaybettim,” dedi. “Kovanım sarı lalelerin arkasında. Yanında da küçük bir köprü var.”
+   SORU: Kovanın yanında ne var? => Köprü | yanlış: Kale, Okul
+SAYFA 3: Lila önce kırmızı lalelerin yanına baktı. Orada köprü yoktu. Sonra mor lalelere gitti. Orada da köprü yoktu.
+   SORU: Lila önce nereye baktı? => Kırmızı lalelere | yanlış: Mor lalelere, Sarı lalelere
+SAYFA 4: Lila düşündü: “Arı bana ne demişti? Sarı laleler!” Koşup sarı laleleri buldu. Arkasında küçük, tahta bir köprü duruyordu.
+   SORU: Lila yolu nasıl buldu? => Arının sözünü hatırladı | yanlış: Haritaya baktı, Dedesine sordu
+SAYFA 5: Köprünün yanında kovan vardı. Bütün arılar vızıldadı. Minik arı Lila'ya bir damla bal ikram etti. “Dikkatle dinleyen, yolunu bulur,” dedi.
+   SORU: Arı, Lila'ya ne ikram etti? => Bir damla bal | yanlış: Bir demet lale, Bir bardak su
+SON SORU: Kovan hangi lalelerin arkasındaydı? => Sarı lalelerin | yanlış: Kırmızı lalelerin, Mor lalelerin
+SON SORU: “Dikkatle dinleyen, yolunu bulur” ne demek? => İyi dinleyen doğruyu bulur | yanlış: Arılar çok konuşur, Yol çok uzundur
+OLAY SIRASI: Lila yorgun bir arı gördü. > Kırmızı ve mor lalelere baktı. > Kovanı sarı lalelerin arkasında buldu.
+
+## BÖLÜM 34 – Denizdeki Şişe (kat 4)
+Giriş: Kumsalda bir şişe buldum. İçinde bir mektup vardı!
+İSTEK KARTI: Deniz ve gökyüzü renginde, yıldızlı elbisemi istiyorum. => yıldızlı mavi elbise | yanlış: yapraklı yeşil elbise, kahverengi palto, bordo bindallı
+İSTEK KARTI: Güneş gözümü alıyor. Pembe, kalpli gözlüğümü tak. => kalpli gözlük | yanlış: yuvarlak sarı gözlük
+İSTEK KARTI: Mektubu yazan hayvanı yanıma çağır. => yeşil kaplumbağa | yanlış: yavru penguen, sarı ördek yavrusu, yumuşak kuzu
+SAYFA 1: Lila kumsalda yürürken dalgaların arasında bir şişe gördü. Şişenin içinde katlanmış bir kâğıt vardı.
+   SORU: Şişenin içinde ne vardı? => Bir kâğıt | yanlış: Bir balık, Bir inci
+SAYFA 2: Kâğıtta şunlar yazıyordu: “Ben yaşlı bir kaplumbağayım. Denizim çöplerle doldu. Bana yardım eder misiniz?”
+   SORU: Mektubu kim yazmıştı? => Bir kaplumbağa | yanlış: Bir kaptan, Bir balıkçı
+SAYFA 3: Lila hemen Can ile Ela'yı çağırdı. Ellerine eldiven taktılar. Kumsaldaki poşetleri, şişeleri ve kutuları kovalara doldurdular.
+   SORU: Çocuklar kumsalda ne yaptı? => Çöp topladı | yanlış: Kale yaptı, Yarış yaptı
+SAYFA 4: Güneş batarken kumsal pırıl pırıl olmuştu. Çöpleri çöp kutusuna attılar. Yorulmuşlardı ama yüzleri gülüyordu.
+   SORU: Çocuklar neden mutluydu? => Kumsal temizlendiği için | yanlış: Kaplumbağa gittiği için, Eve geç kaldıkları için
+SAYFA 5: Ertesi sabah kumda büyük ayak izleri gördüler. İzler denize gidiyordu. Yanında kumla yazılmış tek bir kelime vardı: “Teşekkürler.”
+   SORU: Kumda ne yazıyordu? => Teşekkürler | yanlış: Hoş geldiniz, Yardım edin
+SON SORU: Ayak izleri sizce kimindi? => Kaplumbağanın | yanlış: Can'ın, Martının
+SON SORU: Denizi temiz tutmak için ne yapmalıyız? => Çöpleri çöp kutusuna atmalıyız | yanlış: Denize hiç bakmamalıyız, Çöpleri kuma gömmeliyiz
+OLAY SIRASI: Lila şişedeki mektubu buldu. > Çocuklar kumsalı temizledi. > Kumda bir teşekkür yazısı gördüler.
+
+## BÖLÜM 35 – Aya Mektup (kat 5)
+Giriş: Bu hikâye biraz daha uzun. Ama sen artık usta bir okuyucusun!
+İSTEK KARTI: Ayda hava yok, her yer de çok soğuk. Ne giymeliyim? => uzay kıyafeti | yanlış: fenerli gece elbisesi, yıldızlı mavi elbise, aylı mavi pijama
+İSTEK KARTI: Gece gökyüzünün renginde, yıldızlı örtüyü seç. => yıldızlı örtü | yanlış: mavi örtü, beyaz örtü, mor örtü
+İSTEK KARTI: Aya yazdığım mektubu saklayacağım mavi şeyi ver. => yıldızlı kitap | yanlış: renkli uçurtma, mor şemsiye, altın kupa
+SAYFA 1: Lila her gece penceresinden aya bakardı. Bir gece ay incecikti. Bir hafta sonra yarım oldu. Sonra kocaman, yusyuvarlak bir ekmek gibi parladı. Lila merak etti: “Ay neden hep değişiyor?”
+   SORU: Lila neyi merak etti? => Ayın neden değiştiğini | yanlış: Yıldızların kaç tane olduğunu, Gecenin neden soğuk olduğunu
+SAYFA 2: Lila bir mektup yazdı: “Sevgili ay, bazen küçülüyorsun, bazen büyüyorsun. Yoksa hasta mısın?” Mektubunu pencerenin önüne koydu ve uyudu. Rüyasında gümüş bir roket onu almaya geldi.
+   SORU: Lila mektubu nereye koydu? => Pencerenin önüne | yanlış: Yastığının altına, Posta kutusuna
+SAYFA 3: Rokete bindi, yıldızların arasından geçti ve aya indi. Ayda ne ağaç ne de su vardı. Her yer gri tozla kaplıydı. Lila zıpladı, tüy gibi havada süzüldü. Çünkü ayda her şey daha hafiftir.
+   SORU: Lila ayda neden süzüldü? => Ayda her şey hafif olduğu için | yanlış: Kanatları olduğu için, Rüzgâr çok sert estiği için
+SAYFA 4: Ay ona usulca konuştu: “Ben hasta değilim, küçülmüyorum da. Benim ışığım yoktur. Güneş beni aydınlatır. Dünyanın etrafında dönerken bazen bir parçamı, bazen bütün yüzümü görürsünüz.”
+   SORU: Ayı kim aydınlatır? => Güneş | yanlış: Dünya, Yıldızlar
+SAYFA 5: Sabah olunca Lila rüyasını dedesine anlattı. Dedesi, “Ay da güneş de Allah'ın kurduğu düzende döner,” dedi. “Biz de aylarımızı, Ramazan'ı ve bayramı ayın hâline bakarak biliriz.” Lila o gece aya el salladı.
+   SORU: Ayın hâline bakarak neyi biliriz? => Ramazan'ı ve bayramı | yanlış: Havanın sıcaklığını, Saatin kaç olduğunu
+SON SORU: Hikâyenin hangi bölümü rüyaydı? => Roketle aya gitmesi | yanlış: Mektup yazması, Dedesiyle konuşması
+SON SORU: Ay aslında küçülür mü? => Hayır, biz bir parçasını görürüz | yanlış: Evet, her gece biraz erir, Evet, güneş onu yer
+SON SORU: “Tüy gibi süzülmek” ne demek? => Hafifçe havada kalmak | yanlış: Hızla yere düşmek, Kuş tüyü toplamak
+OLAY SIRASI: Lila aya bir mektup yazdı. > Rüyasında roketle aya gitti. > Rüyasını dedesine anlattı.
+
+## BÖLÜM 36 – Fırtınadaki Gemi (kat 5)
+Giriş: Kara bulutlar geliyor! Kaptana birlikte yardım edelim.
+İSTEK KARTI: Fırtınada feneri bulmak için parlak bir renk seçelim. Turuncu örtümü tak. => turuncu örtü | yanlış: krem örtü, yıldızlı örtü, beyaz örtü
+İSTEK KARTI: Yağmur ve dalgalar beni ıslatmasın. Uygun olanı giydir. => sarı yağmurluk | yanlış: incili altın elbise, pembe tüllü elbise, gökkuşağı renkli elbise
+İSTEK KARTI: Karanlıkta gemilere yol gösteren şeyi elime ver. => ışıklı fener | yanlış: kalpli şeker, oyuncak ayı, pembe çanta
+SAYFA 1: Yaz tatilinin ilk günüydü. Lila, Can ve Ela küçük bir yelkenliyle gezmeye çıktı. Geminin kaptanı Yusuf Amca'ydı. Deniz çarşaf gibi dümdüzdü. Can, “Kaptanlık ne kolaymış!” diye güldü.
+   SORU: Sabah deniz nasıldı? => Dümdüz ve sakin | yanlış: Dalgalı ve köpüklü, Buz tutmuş
+SAYFA 2: Öğleden sonra ufukta kara bulutlar göründü. Rüzgâr uğuldadı, dalgalar gemiyi beşik gibi salladı. Can'ın yüzü bembeyaz oldu. Yusuf Amca sakince, “Korkmayın,” dedi, “herkesin bir görevi olacak.”
+   SORU: Can'ın yüzü neden bembeyaz oldu? => Korktuğu için | yanlış: Üşüdüğü için, Un döküldüğü için
+SAYFA 3: Ela ipleri sıkıca tuttu. Can kovayla içeri giren suyu boşalttı. Lila haritaya baktı ve feneri buldu: “Kaptan, ışık sağ tarafta!” Kaptan dümeni hemen ışığa doğru çevirdi.
+   SORU: Lila'nın görevi neydi? => Haritaya bakmak | yanlış: Su boşaltmak, İpleri tutmak
+SAYFA 4: Yağmur yüzlerine çarpıyordu ama kimse görevini bırakmadı. Lila içinden dua etti. Az sonra fenerin ışığı iyice büyüdü. Gemi limana girince dalgalar da yoruldu, deniz sustu.
+   SORU: Gemi nereye girdi? => Limana | yanlış: Mağaraya, Irmağa
+SAYFA 5: Herkes derin bir nefes aldı. Can utanarak, “Kaptanlık hiç de kolay değilmiş,” dedi. Yusuf Amca başını okşadı: “Fırtınayı ben yenmedim. Hepimiz el ele verdik, Allah'a güvendik, biz yendik.”
+   SORU: Kaptana göre fırtınayı kim yendi? => Hepsi birlikte | yanlış: Yalnız kaptan, Yalnız Can
+SON SORU: Can'ın düşüncesi nasıl değişti? => Kaptanlığın zor olduğunu anladı | yanlış: Denizi hiç sevmediğini söyledi, Geminin küçük olduğunu gördü
+SON SORU: “Deniz çarşaf gibiydi” ne demek? => Deniz çok sakindi | yanlış: Denizde çarşaf yüzüyordu, Deniz bembeyazdı
+SON SORU: Bu hikâyenin ana fikri hangisi? => Birlik olunca zorluklar aşılır | yanlış: Yaz tatili çok kısadır, Gemiler limanda durmalıdır
+OLAY SIRASI: Çocuklar sakin denizde yola çıktı. > Fırtına çıktı, herkes görev aldı. > Gemi sağ salim limana girdi.
+
+## BÖLÜM 37 – Çilekli Pasta (kat 5)
+Giriş: Bugün hem tarif okuyacağız hem de bir karar vereceğiz.
+İSTEK KARTI: Pastaya saç düşmesin. Tepemde tek topuz olsun. => tek topuz | yanlış: uzun dalgalı saç, kıvırcık saç, iki kuyruk
+İSTEK KARTI: Mutfakta giyilen, cebinde tahta kaşık olan kıyafeti seç. => pembe önlüklü aşçı kıyafeti | yanlış: beyaz doktor önlüğü, lacivert okul elbisesi, güllü krem elbise
+İSTEK KARTI: Hikâyede jürinin verdiği ödülü değil, bizim yaptığımız şeyi ver. => çilekli kek | yanlış: altın kupa, kalpli şeker, hediye kutusu
+SAYFA 1: Mahallede pasta yarışması vardı. Birinci gelene altın bir kupa verilecekti. Lila ile Ela aynı takımdaydı. Kapıdaki kâğıtta tek bir kural yazıyordu: “Pastayı yalnız çocuklar yapacak.”
+   SORU: Yarışmanın kuralı neydi? => Pastayı yalnız çocuklar yapacak | yanlış: Pasta mutlaka çilekli olacak, Pasta bir saatte bitecek
+SAYFA 2: Tarifi dikkatle okudular: “Önce üç yumurtayı şekerle çırpın. Sonra unu ve sütü ekleyin. Fırından çıkınca soğumasını bekleyin. En son çilekleri dizin.” Her adımı sırasıyla yaptılar.
+   SORU: Çilekler ne zaman dizilecekti? => Pasta soğuyunca | yanlış: Un eklenince, Yumurta çırpılınca
+SAYFA 3: Ama pastanın bir kenarı çöktü. Ela'nın gözleri doldu. O sırada fırıncı abla geldi: “İsterseniz ben düzelteyim, kimse bilmez.” Lila bir pastaya, bir Ela'ya baktı.
+   SORU: Fırıncı abla ne önerdi? => Pastayı kendisi düzeltmeyi | yanlış: Pastayı çöpe atmayı, Yeni çilek almayı
+SAYFA 4: Lila, “Teşekkür ederiz,” dedi, “ama kural böyle değil. Biz bilsek yeter.” Çöken yere fazladan çilek koydular. Pasta biraz eğriydi ama çok neşeli görünüyordu.
+   SORU: Lila yardımı neden kabul etmedi? => Kurala uymadığı için | yanlış: Fırıncıyı sevmediği için, Çilekleri bittiği için
+SAYFA 5: Kupayı başka bir takım aldı. Yine de jüri onları sahneye çağırdı. “Fırıncı abla bize her şeyi anlattı,” dediler. “Bugünün en tatlı pastası, dürüst pastadır.” Herkes ayağa kalkıp alkışladı.
+   SORU: Jüri onları neden sahneye çağırdı? => Dürüst davrandıkları için | yanlış: Pastaları en büyük olduğu için, İlk onlar bitirdiği için
+SON SORU: Yarışmada kupayı kim aldı? => Başka bir takım | yanlış: Lila ile Ela, Fırıncı abla
+SON SORU: “Biz bilsek yeter” sözü ne anlatıyor? => Kimse görmese de doğru olmayı | yanlış: Tarifi ezbere bilmeyi, Sırrı herkese söylemeyi
+SON SORU: Tarifte unla sütten önce ne yapılıyor? => Yumurta şekerle çırpılıyor | yanlış: Çilekler diziliyor, Pasta soğutuluyor
+OLAY SIRASI: Lila ile Ela tarifi okudu. > Pastanın kenarı çöktü. > Jüri onları dürüstlükleri için alkışlattı.
+
+## BÖLÜM 38 – Kuşların Kışı (kat 5)
+Giriş: Kar her yeri örttü. Peki kuşlar ne yiyecek? Birlikte öğrenelim.
+İSTEK KARTI: Dışarısı buz gibi. Kar tanesi işlemeli, tüylü elbisemi giydir. => beyaz kar elbisesi | yanlış: papatyalı sarı elbise, yeşil spor kıyafeti, yıldızlı mavi elbise
+İSTEK KARTI: Kulaklarım üşümesin. Örtümün üstüne ponponlu bereyi tak. => ponponlu bere | yanlış: güllü taç, hasır şapka, gümüş taç
+İSTEK KARTI: Kış hikâyemizdeki gibi kanatlı bir arkadaş getir. => mavi muhabbet kuşu | yanlış: beyaz tavşan, yavru kedi, minik kirpi
+SAYFA 1: O kış çok kar yağdı. Ağaçlar, damlar, yollar bembeyaz oldu. Lila pencereden bakarken küçük bir serçe gördü. Serçe karı eşeliyor ama yiyecek hiçbir şey bulamıyordu.
+   SORU: Serçe neden yiyecek bulamıyordu? => Her yer karla kaplı olduğu için | yanlış: Gözleri görmediği için, Pencere kapalı olduğu için
+SAYFA 2: Lila ninesine koştu. Ninesi ona eski günleri anlattı: “Büyüklerimiz binaların duvarına minicik köşkler yapardı. Adı kuş eviydi. Kuşlar kışın orada barınırdı.” Lila'nın gözleri parladı.
+   SORU: Büyükler duvarlara ne yapardı? => Kuş evleri | yanlış: Çiçek resimleri, Küçük pencereler
+SAYFA 3: Lila, Can ve dedesi tahtadan bir kuş evi yaptı. Dedesi tahtaları kesti, Can çivileri tuttu, Lila çatıyı kırmızıya boyadı. İçine de buğday, ekmek kırıntısı ve su koydular.
+   SORU: Çatıyı kim boyadı? => Lila | yanlış: Can, Dedesi
+SAYFA 4: Kuş evini bahçedeki ağaca astılar. İlk gün hiç kuş gelmedi. İkinci gün de gelmedi. Can, “Boşuna uğraştık,” dedi. Lila, “Biraz sabredelim,” dedi ve suyu tazeledi.
+   SORU: Kuşlar gelmeyince Lila ne yaptı? => Sabretti ve suyu tazeledi | yanlış: Kuş evini söktü, Can'a kızdı
+SAYFA 5: Üçüncü sabah bir cıvıltıyla uyandılar. Kuş evinde tam yedi serçe vardı! Ninesi, “Peygamber Efendimiz hayvanlara merhameti öğretti,” dedi. O kış bahçeleri hiç sessiz kalmadı.
+   SORU: Üçüncü gün kaç serçe geldi? => Yedi | yanlış: Üç, İki
+SON SORU: Kuş evi fikri nereden çıktı? => Ninesinin anlattıklarından | yanlış: Okuldaki bir kitaptan, Can'ın rüyasından
+SON SORU: “Bahçeleri hiç sessiz kalmadı” ne demek? => Kuşlar hep geldi ve öttü | yanlış: Çocuklar hep bağırdı, Kar hiç durmadı
+SON SORU: Lila'nın hangi özelliği işe yaradı? => Sabırlı olması | yanlış: Hızlı koşması, Çok uyuması
+OLAY SIRASI: Lila aç bir serçe gördü. > Birlikte kuş evi yaptılar. > Yedi serçe kuş evine geldi.
+
+## BÖLÜM 39 – Sadaka Taşı (kat 5)
+Giriş: Dedem bana çok eski bir sır anlattı. Bu sır bir taşın içinde saklı!
+İSTEK KARTI: Hava serin. Büyük düğmeli, kahverengi paltomu giydir. => kahverengi palto | yanlış: uzay kıyafeti, aylı mavi pijama, yeşil spor kıyafeti
+İSTEK KARTI: Sade ve açık renk olsun. Krem örtümü tak. => krem örtü | yanlış: kırmızı örtü, mor örtü, turuncu örtü
+İSTEK KARTI: İhtiyacı olan birine vereceğim, kurdeleli paketi getir. => hediye kutusu | yanlış: gümüş düdük, renkli uçurtma, kırmızı büyüteç
+SAYFA 1: Lila ile dedesi eski bir caminin avlusunda dinleniyordu. Lila köşede uzun, taştan bir direk gördü. Tepesi çukurdu. “Dede, bu direk neyi tutuyor?” diye sordu. Dedesi gülümsedi: “İyilikleri tutuyor.”
+   SORU: Direğin tepesi nasıldı? => Çukurdu | yanlış: Sivriydi, Boyalıydı
+SAYFA 2: “Bu bir sadaka taşı,” dedi dedesi. “Eskiden durumu iyi olanlar gece buraya gelir, taşın çukuruna para bırakırdı. Kimin bıraktığını kimse bilmezdi.”
+   SORU: Parayı bırakanlar ne zaman gelirdi? => Gece | yanlış: Öğlen, Sabah
+SAYFA 3: “Sonra ihtiyacı olan biri gelirdi. Yalnız ihtiyacı kadar alır, kalanını başkasına bırakırdı. Böylece ne veren övünürdü ne de alan utanırdı.” Lila bunu çok sevdi.
+   SORU: İhtiyacı olan kişi ne kadar alırdı? => İhtiyacı kadar | yanlış: Hepsini, Hiçbirini
+SAYFA 4: Lila eve dönünce kumbarasını açtı. Sınıfında kışlık botu olmayan bir arkadaşı vardı. Parasını öğretmenine götürdü ve fısıldadı: “Lütfen benim verdiğimi söylemeyin.”
+   SORU: Lila parayı kime götürdü? => Öğretmenine | yanlış: Dedesine, Arkadaşına
+SAYFA 5: Birkaç gün sonra arkadaşı sınıfa yeni, sıcacık botlarla geldi. Çok mutluydu. Lila hiçbir şey söylemedi, yalnız gülümsedi. Akşam dedesine sarıldı: “Dede, bugün ben de bir sadaka taşı oldum.”
+   SORU: Lila arkadaşını yeni botlarla görünce ne yaptı? => Yalnız gülümsedi | yanlış: Herkese anlattı, Botları istedi
+SON SORU: Lila neden adının söylenmesini istemedi? => Arkadaşı utanmasın diye | yanlış: Öğretmeni kızmasın diye, Parası az olduğu için
+SON SORU: “Ben de bir sadaka taşı oldum” ne demek? => Gizlice iyilik yaptım | yanlış: Taş gibi hiç kımıldamadım, Avluda uzun süre bekledim
+SON SORU: Sadaka taşı ne işe yarardı? => Gizlice yardım etmeye | yanlış: Caminin damını tutmaya, Yağmur suyu biriktirmeye
+OLAY SIRASI: Dedesi sadaka taşını anlattı. > Lila kumbarasını öğretmenine verdi. > Arkadaşı yeni botlarıyla geldi.
+
+## BÖLÜM 40 – Büyük Gala (kat 5)
+Giriş: Perdeler açılıyor! Bu gece sahnede kitap okuyacağım. Senin sayende!
+İSTEK KARTI: Gala gecesinin yıldızı ol! İncili, altın renkli elbiseyi seç. => incili altın elbise | yanlış: yeşil spor kıyafeti, pembe önlüklü aşçı kıyafeti, kahverengi palto
+İSTEK KARTI: Elbiseme uysun, bembeyaz parlasın. => beyaz örtü | yanlış: yeşil örtü, turuncu örtü, mor örtü
+İSTEK KARTI: Örtümün üstüne altın taç yakışır. => altın taç | yanlış: ponponlu bere, hasır şapka, papatya tacı
+İSTEK KARTI: Sahnede bembeyaz kanatlarım olsun. => beyaz kanatlar | yanlış: kelebek kanatları, kırmızı pelerin
+İSTEK KARTI: Hikâyenin sonunda kaldırdığım şeyi elime ver. => altın kupa | yanlış: sulama kabı, mor şemsiye, oyuncak ayı
+SAYFA 1: Şehrin en büyük salonunda okuma gecesi vardı. Koltuklar doluydu. Ninesi, dedesi ve annesi en önde oturuyordu. Lila perdenin arkasında bekliyordu. Elleri soğumuş, dizleri titriyordu.
+   SORU: Lila'nın dizleri neden titriyordu? => Heyecanlandığı için | yanlış: Üşüttüğü için, Çok koştuğu için
+SAYFA 2: Birden aklına ilk günler geldi. O zaman yalnız üç harf biliyordu. “Anne” kelimesini okuyunca sevinçten zıplamıştı. Sonra harfler heceye, heceler kelimeye, kelimeler masala dönüşmüştü.
+   SORU: Lila başlangıçta kaç harf biliyordu? => Üç | yanlış: On, Yirmi dokuz
+SAYFA 3: Ela perdenin arasından fısıldadı: “Yanlış okursan ne olur ki? Durur, heceler, yeniden okursun.” Can da başparmağını kaldırdı. Lila derin bir nefes aldı ve “Bismillah” dedi.
+   SORU: Ela, yanlış okursa ne yapmasını söyledi? => Hecelemesini ve yeniden okumasını | yanlış: Sahneden hemen inmesini, Kitabı Can'a vermesini
+SAYFA 4: Sahneye çıktı, mavi kitabını açtı ve okumaya başladı. İlk cümlede sesi titredi. İkinci cümlede güçlendi. Üçüncü cümlede salonu unuttu, masalın içine girdi. Herkes onu nefesini tutarak dinledi.
+   SORU: Lila'nın sesi ne zaman güçlendi? => İkinci cümlede | yanlış: Birinci cümlede, Kitap bitince
+SAYFA 5: Son kelimeyi okuyunca salon alkıştan yıkıldı. Lila kupasını kaldırdı ve dedi ki: “Bu kupa yalnız benim değil. Bana her gün sabırla okuyan arkadaşımın da!” O arkadaş kim, biliyor musun? Sensin!
+   SORU: Lila kupayı kiminle paylaştı? => Onu okuyan çocukla | yanlış: Salonun sahibiyle, Kitabın yazarıyla
+SON SORU: “Salon alkıştan yıkıldı” ne demek? => Çok güçlü alkışladılar | yanlış: Salonun damı çöktü, Kimse alkışlamadı
+SON SORU: “Harfler masala dönüştü” ne anlatıyor? => Okumayı öğrendiğini | yanlış: Harfleri unuttuğunu, Masal uydurduğunu
+SON SORU: Bu hikâyenin ana fikri hangisi? => Çalışan ve sabreden başarır | yanlış: Kupalar altından yapılır, Sahneye çıkmak kolaydır
+OLAY SIRASI: Lila perdenin arkasında heyecanlandı. > Sahnede kitabını okudu. > Kupasını arkadaşıyla paylaştı.
