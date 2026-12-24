@@ -145,7 +145,6 @@ for k,t in U.items(): ses(t,'0')
 for h,(w,r) in HARFS.items(): ses(w,'0')
 for b in out:
     p=str(b['n']); ses(b['giris'],p)
-    for w in b.get('hece',[]): ses(w,p)
     for w in b.get('kel',[])+b.get('eylem',[]): ses(w,p)
     for t,q,h,y in b.get('cum',[]): ses(t,p); ses(q,p)
     for w,y in b.get('benzer',[]): [ses(x,p) for x in [w]+y]

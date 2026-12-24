@@ -17,7 +17,7 @@ def toplu(L):
     return r,d
 def kaydet(): json.dump(K,open('kontrol.json','w'),ensure_ascii=False,indent=0)
 if __name__=='__main__':
-    T=[t for t in P if t not in K and os.path.exists('wav/'+ad(t)+'.wav')]; T.sort(key=len); t0=time.time(); g=[];s=0; G=[]
+    T=[t for t in P if t not in K and len(t)>2 and os.path.exists('wav/'+ad(t)+'.wav')]; T.sort(key=len); t0=time.time(); g=[];s=0; G=[]
     for t in T:
         d=sf.info('wav/'+ad(t)+'.wav').duration+.55
         if g and (s+d>27 or (len(t)>25 and len(g)>=1 and s+d>20)): G.append(g); g=[];s=0
@@ -28,11 +28,11 @@ if __name__=='__main__':
         r,d=toplu(g)
         for t,q in zip(g,r): K[t]=[round(q,2),'',0]
         if i%10==0: kaydet(); print(i,len(G),round(time.time()-t0),'dusuk',sum(v[0]<.93 for v in K.values()),flush=True)
-    kaydet(); D=[t for t in P if t in K and K[t][0]<.93 and not K[t][1]]; print('tek tek',len(D),flush=True)
+    kaydet(); D=[t for t in P if len(t)>2 and t in K and K[t][0]<.93 and not K[t][1]]; print('tek tek',len(D),flush=True)
     for i,t in enumerate(D):
         d=dinle(yukle(t),sr); K[t]=[round(oran(t,d),2),d,0]
         if i%10==0: kaydet(); print(i,len(D),round(time.time()-t0),flush=True)
-    kaydet(); D=[t for t in P if t in K and K[t][0]<.93]; print('yeniden',len(D),flush=True)
+    kaydet(); D=[t for t in P if len(t)>2 and t in K and K[t][0]<.93]; print('yeniden',len(D),flush=True)
     for i,t in enumerate(D):
         kisa=len(t)<=14; m=t if t[-1] in ".!?'" else t+'.'; en=K[t][0]
         for dn,(ses,hz,st) in enumerate([('F2',.85,14),('F2',.78,12),('F2',.95,16),('F2',.8,20)],1):

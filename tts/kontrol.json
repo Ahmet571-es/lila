@@ -840,9 +840,9 @@
 0
 ],
 "Nil": [
-0.67,
-"",
-0
+1.0,
+"Nil.",
+1
 ],
 "ile": [
 1.0,
@@ -1045,9 +1045,9 @@
 0
 ],
 "bir": [
-0.67,
-"",
-0
+1.0,
+"Bir.",
+1
 ],
 "can": [
 1.0,
@@ -2581,7 +2581,7 @@
 ],
 "hindi": [
 0.8,
-"",
+"Hinde.",
 0
 ],
 "geçti": [
@@ -2620,8 +2620,8 @@
 0
 ],
 "kaydı": [
-0.8,
-"",
+1.0,
+"kaydı.",
 0
 ],
 "kavun": [
@@ -3145,8 +3145,8 @@
 0
 ],
 "tespih": [
-0.83,
-"",
+1.0,
+"Tespih.",
 0
 ],
 "ıspanak": [
@@ -3215,8 +3215,8 @@
 0
 ],
 "penguen": [
-0.71,
-"",
+0.92,
+"PENGUN",
 0
 ],
 "karınca": [
@@ -3260,8 +3260,8 @@
 0
 ],
 "seccade": [
-0.71,
-"",
+0.77,
+"Sekade.",
 0
 ],
 "traktör": [
@@ -3615,8 +3615,8 @@
 0
 ],
 "Düşen ne?": [
-0.86,
-"",
+1.0,
+"Düşen ne?",
 0
 ],
 "gökkuşağı": [
@@ -3875,8 +3875,8 @@
 0
 ],
 "havai fişek": [
-0.9,
-"",
+1.0,
+"Havai fişek.",
 0
 ],
 "hasır şapka": [
@@ -4076,7 +4076,7 @@
 ],
 "ponponlu bere": [
 0.92,
-"",
+"Pomponlu bere",
 0
 ],
 "kalpli gözlük": [
@@ -4100,8 +4100,8 @@
 0
 ],
 "yavru penguen": [
-0.83,
-"",
+1.0,
+"Yavru penguen.",
 0
 ],
 "Harika okudun!": [
@@ -4115,9 +4115,9 @@
 0
 ],
 "Lila, lale al.": [
-0.9,
-"",
-0
+1.0,
+"Lila'la leal.",
+1
 ],
 "Kutu koltukta.": [
 1.0,
@@ -4525,8 +4525,8 @@
 0
 ],
 "Bu kişi itfaiyeci.": [
-0.87,
-"",
+0.93,
+"Bu kişi itfaiye.",
 0
 ],
 "Nil'in nesi vardı?": [
@@ -4935,8 +4935,8 @@
 0
 ],
 "Dolapta kim saklandı?": [
-0.89,
-"",
+1.0,
+"Dolapta kim saklandı?",
 0
 ],
 "Kızak ağacın yanında.": [
@@ -5275,8 +5275,8 @@
 0
 ],
 "Bir gece ay incecikti.": [
-0.89,
-"",
+0.94,
+"Bir gece incecikti.",
 0
 ],
 "Lila'nın görevi neydi?": [
@@ -5510,9 +5510,9 @@
 0
 ],
 "Seccade halının üstünde.": [
-0.86,
-"",
-0
+0.93,
+"Sekade halının üstünde.",
+1
 ],
 "Harita sandığın üstünde.": [
 1.0,
@@ -5570,8 +5570,8 @@
 0
 ],
 "Vazo yere düşüp kırıldı.": [
-0.85,
-"",
+0.9,
+"Bazı yere düşüp kırıldı.",
 0
 ],
 "Ama Lila bunu unutmuştu.": [
@@ -5880,8 +5880,8 @@
 0
 ],
 "Yelekler ne zaman giyildi?": [
-0.86,
-"",
+1.0,
+"Yelekler ne zaman giyildi?",
 0
 ],
 "Piknikten sonra ne yaptık?": [
@@ -6160,6 +6160,3151 @@
 0
 ],
 "Aynada kendimi çok beğendim!": [
+1.0,
+"",
+0
+],
+"Kutudan ne çıktı? Adını oku!": [
+1.0,
+"",
+0
+],
+"Gülümse, fotoğraf çekiyoruz!": [
+1.0,
+"",
+0
+],
+"Bunlar benim güzel anılarım.": [
+1.0,
+"",
+0
+],
+"Örümcek sandalyenin altında.": [
+1.0,
+"",
+0
+],
+"Tek ayak üstünde uyuyan kim?": [
+1.0,
+"",
+0
+],
+"İnek ot yedi, kuzu süt içti.": [
+1.0,
+"",
+0
+],
+"Yarıştan önce iyice ısındık.": [
+1.0,
+"",
+0
+],
+"Bayram sabahı dedeme gittik.": [
+1.0,
+"",
+0
+],
+"Okuduğum kitabı rafa koydum.": [
+1.0,
+"",
+0
+],
+"Kedi caminin yanında uyuyor.": [
+1.0,
+"",
+0
+],
+"Caminin minaresi çok yüksek.": [
+1.0,
+"",
+0
+],
+"Güvercinler avluda yem yedi.": [
+1.0,
+"",
+0
+],
+"Lila ellerini açıp dua etti.": [
+1.0,
+"",
+0
+],
+"Doktor Can'ın ateşini ölçtü.": [
+1.0,
+"",
+0
+],
+"Üç yumurta ve bir süt lazım.": [
+1.0,
+"",
+0
+],
+"Annem keki fırından çıkardı.": [
+1.0,
+"",
+0
+],
+"Annem fırından keki çıkardı.": [
+1.0,
+"",
+0
+],
+"Nil örtüyü görünce ne yaptı?": [
+1.0,
+"",
+0
+],
+"Lila örtüsünü neye benzetti?": [
+1.0,
+"",
+0
+],
+"Lila çantasından ne çıkardı?": [
+1.0,
+"",
+0
+],
+"Kediyi kurulayıp mama verdi.": [
+1.0,
+"",
+0
+],
+"Lila kediyi ne ile kuruladı?": [
+0.96,
+"",
+0
+],
+"Lila her sabah fidana baktı.": [
+1.0,
+"",
+0
+],
+"Lila her sabah ne yapıyordu?": [
+1.0,
+"",
+0
+],
+"Lila her sabah fidana koştu.": [
+1.0,
+"",
+0
+],
+"Bu hikâye bize ne öğretiyor?": [
+1.0,
+"",
+0
+],
+"Lila şişedeki mektubu buldu.": [
+0.96,
+"",
+0
+],
+"Rüyasında roketle aya gitti.": [
+0.96,
+"",
+0
+],
+"Ayda ne ağaç ne de su vardı.": [
+1.0,
+"",
+0
+],
+"Gemi sağ salim limana girdi.": [
+1.0,
+"",
+0
+],
+"Herkes derin bir nefes aldı.": [
+1.0,
+"",
+0
+],
+"Kupayı başka bir takım aldı.": [
+1.0,
+"",
+0
+],
+"Kuş evi fikri nereden çıktı?": [
+1.0,
+"",
+0
+],
+"Maşallah, çok iyi gidiyorsun!": [
+1.0,
+"",
+0
+],
+"Olmadı. Birlikte heceleyelim.": [
+0.96,
+"",
+0
+],
+"Acele etme, sonuna kadar oku.": [
+1.0,
+"",
+0
+],
+"Yağmur yağıyor, şemsiyeni al.": [
+1.0,
+"",
+0
+],
+"Öğretmen Lila'ya kitap verdi.": [
+1.0,
+"",
+0
+],
+"Hayvanlara iyi davranmalıyız.": [
+1.0,
+"",
+0
+],
+"Çok eğlendik, teşekkür ettik.": [
+1.0,
+"",
+0
+],
+"Düdük çalınca hepimiz koştuk.": [
+1.0,
+"",
+0
+],
+"Üç kitap ve bir defter aldım.": [
+1.0,
+"",
+0
+],
+"Lila kitabı neden yine okudu?": [
+1.0,
+"",
+0
+],
+"Uçurtma ağacın üstünde kaldı.": [
+1.0,
+"",
+0
+],
+"Rüzgâr esmezse uçurtma uçmaz.": [
+0.96,
+"",
+0
+],
+"Can uçurtmayı tepeye çıkardı.": [
+1.0,
+"",
+0
+],
+"Can tepeye uçurtmayı çıkardı.": [
+1.0,
+"",
+0
+],
+"Hepimiz tepede piknik yaptık.": [
+1.0,
+"",
+0
+],
+"Hastaya 'Geçmiş olsun' deriz.": [
+1.0,
+"",
+0
+],
+"Lila haritayı dikkatle okudu.": [
+1.0,
+"",
+0
+],
+"Lila dikkatle haritayı okudu.": [
+1.0,
+"",
+0
+],
+"Kek fırında yarım saat pişti.": [
+1.0,
+"",
+0
+],
+"Yedi yıldız ve bir ay gördüm.": [
+1.0,
+"",
+0
+],
+"Roketimiz aya yumuşakça indi.": [
+1.0,
+"",
+0
+],
+"Karınca ekmeğin üstüne çıktı.": [
+1.0,
+"",
+0
+],
+"Biz sofrayı çimenlere kurduk.": [
+1.0,
+"",
+0
+],
+"Biz çimenlere sofrayı kurduk.": [
+1.0,
+"",
+0
+],
+"Lila simidi Can ile paylaştı.": [
+1.0,
+"",
+0
+],
+"Akşam bütün aile iftar yaptı.": [
+1.0,
+"",
+0
+],
+"Karnı acıkınca Lila ne yaptı?": [
+1.0,
+"",
+0
+],
+"Hatice teyze onlara dua etti.": [
+1.0,
+"",
+0
+],
+"Lila sulama kabıyla su verdi.": [
+1.0,
+"",
+0
+],
+"Günler geçti, haftalar geçti.": [
+1.0,
+"",
+0
+],
+"Anneye göre kıymetli olan ne?": [
+1.0,
+"",
+0
+],
+"Köprünün yanında kovan vardı.": [
+1.0,
+"",
+0
+],
+"Çöpleri çöp kutusuna attılar.": [
+1.0,
+"",
+0
+],
+"'Tüy gibi süzülmek' ne demek?": [
+1.0,
+"",
+0
+],
+"Lila ile Ela aynı takımdaydı.": [
+1.0,
+"",
+0
+],
+"Kuşlar kışın orada barınırdı.": [
+1.0,
+"",
+0
+],
+"Dedesi sadaka taşını anlattı.": [
+1.0,
+"",
+0
+],
+"Lila kupayı kiminle paylaştı?": [
+1.0,
+"",
+0
+],
+"Bakalım neler okuyabiliyorsun?": [
+1.0,
+"",
+0
+],
+"Lila çilek aldı, biber almadı.": [
+1.0,
+"",
+0
+],
+"Telefon çaldı, defterim düştü.": [
+1.0,
+"",
+0
+],
+"Can şiir okudu, Ela alkışladı.": [
+0.94,
+"Canşir Okudu ele alkışladı.",
+0
+],
+"Dönme dolap yavaş yavaş döndü.": [
+1.0,
+"",
+0
+],
+"Lila kitabını çantasına koydu.": [
+1.0,
+"",
+0
+],
+"Lila çantasına kitabını koydu.": [
+1.0,
+"",
+0
+],
+"Kaleme dokunma, deftere dokun.": [
+1.0,
+"",
+0
+],
+"Çiçek vazonun yanında duruyor.": [
+1.0,
+"",
+0
+],
+"Ayıcığa dokunma, çiçeğe dokun.": [
+0.96,
+"",
+0
+],
+"Yunus geminin yanında yüzüyor.": [
+1.0,
+"",
+0
+],
+"Lila yumurtaları kâseye kırdı.": [
+1.0,
+"",
+0
+],
+"Lila kâseye yumurtaları kırdı.": [
+1.0,
+"",
+0
+],
+"Ceylan mantarın yanında durdu.": [
+1.0,
+"",
+0
+],
+"Kelebek Lila'nın omzuna kondu.": [
+1.0,
+"",
+0
+],
+"Ninesi sandıktan örtü çıkardı.": [
+1.0,
+"",
+0
+],
+"Lila bir sabah annesine baktı.": [
+1.0,
+"",
+0
+],
+"Bu hikâye bize neyi anlatıyor?": [
+1.0,
+"",
+0
+],
+"Lila yanına gidip selam verdi.": [
+1.0,
+"",
+0
+],
+"Lila bu hikâyede neyi öğrendi?": [
+1.0,
+"",
+0
+],
+"Lila sahurda annesiyle uyandı.": [
+1.0,
+"",
+0
+],
+"Lila annesine doğruyu söyledi.": [
+1.0,
+"",
+0
+],
+"Lila suçu kime atmayı düşündü?": [
+1.0,
+"",
+0
+],
+"Kırmızı ve mor lalelere baktı.": [
+1.0,
+"",
+0
+],
+"Geminin kaptanı Yusuf amcaydı.": [
+1.0,
+"",
+0
+],
+"Önce can yeleklerini giydiler.": [
+1.0,
+"",
+0
+],
+"Çilekler ne zaman dizilecekti?": [
+1.0,
+"",
+0
+],
+"Ama pastanın bir kenarı çöktü.": [
+1.0,
+"",
+0
+],
+"Büyükler duvarlara ne yapardı?": [
+1.0,
+"",
+0
+],
+"Kupasını arkadaşıyla paylaştı.": [
+1.0,
+"",
+0
+],
+"Hikâyedeki cümleyi yeniden kur.": [
+1.0,
+"",
+0
+],
+"Başörtüm bana ne kadar yakıştı!": [
+1.0,
+"",
+0
+],
+"Cevap bu sayfada. Bir daha oku.": [
+1.0,
+"",
+0
+],
+"Altı portakal, bir ekmek lazım.": [
+1.0,
+"",
+0
+],
+"Can topu attı ama Nil tutamadı.": [
+1.0,
+"",
+0
+],
+"Baykuş kitaplığın üstüne kondu.": [
+1.0,
+"",
+0
+],
+"Kütüphanede sessizce konuşuruz.": [
+1.0,
+"",
+0
+],
+"İki uçurtma ve üç balon uçuyor.": [
+1.0,
+"",
+0
+],
+"Köpek çadırın yanında bekliyor.": [
+1.0,
+"",
+0
+],
+"Gökyüzü gibi mavi bir örtü tak.": [
+1.0,
+"",
+0
+],
+"Dedem 'Allah kabul etsin' dedi.": [
+1.0,
+"",
+0
+],
+"Doktor bize gülümseyerek baktı.": [
+1.0,
+"",
+0
+],
+"Doktor gülümseyerek bize baktı.": [
+1.0,
+"",
+0
+],
+"Kaptan gemiyi adaya yanaştırdı.": [
+1.0,
+"",
+0
+],
+"Kaptan adaya gemiyi yanaştırdı.": [
+1.0,
+"",
+0
+],
+"Gemiye dokunma, balinaya dokun.": [
+0.92,
+"Gemiye dokunma, balineye dokun.",
+0
+],
+"Çilekler kekin yanında duruyor.": [
+1.0,
+"",
+0
+],
+"Ela pastayı çileklerle süsledi.": [
+1.0,
+"",
+0
+],
+"Ela çileklerle pastayı süsledi.": [
+1.0,
+"",
+0
+],
+"Yalnız tatlı yiyeceklere dokun.": [
+1.0,
+"",
+0
+],
+"Gökyüzünde binlerce yıldız var.": [
+1.0,
+"",
+0
+],
+"Roket gökyüzüne doğru yükseldi.": [
+1.0,
+"",
+0
+],
+"Yalnız gökte görünenlere dokun.": [
+1.0,
+"",
+0
+],
+"Ela karıncalara dikkatle baktı.": [
+1.0,
+"",
+0
+],
+"Ela dikkatle karıncalara baktı.": [
+1.0,
+"",
+0
+],
+"Lila annesini örtünürken gördü.": [
+1.0,
+"",
+0
+],
+"Kedi mamasını şapır şupur yedi.": [
+1.0,
+"",
+0
+],
+"Elini uzattı, sonra geri çekti.": [
+1.0,
+"",
+0
+],
+"Fidan neden hemen elma vermedi?": [
+1.0,
+"",
+0
+],
+"Lila evin içinde top oynuyordu.": [
+1.0,
+"",
+0
+],
+"Yanında da küçük bir köprü var.": [
+1.0,
+"",
+0
+],
+"Hikâyenin hangi bölümü rüyaydı?": [
+1.0,
+"",
+0
+],
+"Can'ın düşüncesi nasıl değişti?": [
+1.0,
+"",
+0
+],
+"Bu hikâyenin ana fikri hangisi?": [
+1.0,
+"",
+0
+],
+"Arkadaşı yeni botlarıyla geldi.": [
+1.0,
+"",
+0
+],
+"Birden aklına ilk günler geldi.": [
+1.0,
+"",
+0
+],
+"Bu sesle başlayan resim hangisi?": [
+1.0,
+"",
+0
+],
+"Yaklaştın! Harflere tek tek bak.": [
+1.0,
+"",
+0
+],
+"Önce açık olan bölümü bitirelim.": [
+1.0,
+"",
+0
+],
+"Flamingo tek ayak üstünde uyudu.": [
+1.0,
+"",
+0
+],
+"Yaşlı teyzenin poşetini taşıdım.": [
+1.0,
+"",
+0
+],
+"Doktor kapının yanında bekliyor.": [
+1.0,
+"",
+0
+],
+"Can iyileşince hepimiz sevindik.": [
+1.0,
+"",
+0
+],
+"Dört balık ve bir yengeç gördük.": [
+1.0,
+"",
+0
+],
+"Rüzgâr beyaz yelkenleri şişirdi.": [
+1.0,
+"",
+0
+],
+"Biz mutfağı birlikte temizledik.": [
+1.0,
+"",
+0
+],
+"Biz birlikte mutfağı temizledik.": [
+1.0,
+"",
+0
+],
+"Astronot kaskını dikkatle taktı.": [
+1.0,
+"",
+0
+],
+"Astronot dikkatle kaskını taktı.": [
+1.0,
+"",
+0
+],
+"Roket yükselmeden önce ne yaptı?": [
+1.0,
+"",
+0
+],
+"Kirpi korkunca top gibi büzüldü.": [
+1.0,
+"",
+0
+],
+"Bu hikâyede Lila nasıl hissetti?": [
+1.0,
+"",
+0
+],
+"Ninesi bunu duyunca çok sevindi.": [
+1.0,
+"",
+0
+],
+"Lila önce saçını iki örgü yaptı.": [
+1.0,
+"",
+0
+],
+"Hikâyedeki hayvanı yanıma getir.": [
+1.0,
+"",
+0
+],
+"Yapraklar gibi yeşil örtümü tak.": [
+1.0,
+"",
+0
+],
+"Can'ın yüzü neden bembeyaz oldu?": [
+1.0,
+"",
+0
+],
+"'Deniz çarşaf gibiydi' ne demek?": [
+1.0,
+"",
+0
+],
+"Lila yardımı neden kabul etmedi?": [
+1.0,
+"",
+0
+],
+"Mahallede pasta yarışması vardı.": [
+1.0,
+"",
+0
+],
+"Serçe neden yiyecek bulamıyordu?": [
+1.0,
+"",
+0
+],
+"Kuşlar gelmeyince Lila ne yaptı?": [
+1.0,
+"",
+0
+],
+"Kuş evinde tam yedi serçe vardı!": [
+1.0,
+"",
+0
+],
+"Lila'nın sesi ne zaman güçlendi?": [
+1.0,
+"",
+0
+],
+"Durur, heceler, yeniden okursun.": [
+1.0,
+"",
+0
+],
+"Cümleyi oku, anlattığı resmi bul.": [
+1.0,
+"",
+0
+],
+"Kelimeleri resimleriyle eşleştir.": [
+1.0,
+"",
+0
+],
+"Bu başka bir kelime. Yeniden oku.": [
+1.0,
+"",
+0
+],
+"İftar sofrasında hurma ve su var.": [
+1.0,
+"",
+0
+],
+"Lila bere taktı, eldiven takmadı.": [
+1.0,
+"",
+0
+],
+"Kiraz tatlıydı ama limon ekşiydi.": [
+1.0,
+"",
+0
+],
+"Dede hakem oldu, nine su dağıttı.": [
+1.0,
+"",
+0
+],
+"Bayramda büyüklerin elini öperiz.": [
+1.0,
+"",
+0
+],
+"Önce kitaba, sonra gözlüğe dokun.": [
+1.0,
+"",
+0
+],
+"Rüzgâr uçurtmayı yukarı kaldırdı.": [
+1.0,
+"",
+0
+],
+"Lila ipi bırakmadı, sıkıca tuttu.": [
+1.0,
+"",
+0
+],
+"Önce camiye, sonra tespihe dokun.": [
+0.89,
+"Önce Kami'ye sonra tesbiye dokun.",
+0
+],
+"Terliğe dokunma, seccadeye dokun.": [
+0.96,
+"",
+0
+],
+"İlaçları zamanında içmek gerekir.": [
+1.0,
+"",
+0
+],
+"Kaptan dürbün ile uzaklara baktı.": [
+1.0,
+"",
+0
+],
+"Gemi dalgaların üstünde sallandı.": [
+1.0,
+"",
+0
+],
+"Fenerin ışığı bize yolu gösterdi.": [
+1.0,
+"",
+0
+],
+"Yunuslar geminin yanında zıpladı.": [
+1.0,
+"",
+0
+],
+"Yalnız denizde yaşayanlara dokun.": [
+1.0,
+"",
+0
+],
+"Astronot dünyanın yanında uçuyor.": [
+1.0,
+"",
+0
+],
+"Önce sincaba, sonra cevize dokun.": [
+1.0,
+"",
+0
+],
+"Bir kaba su, bir kaba mama koydu.": [
+1.0,
+"",
+0
+],
+"Gökyüzü gibi yıldızlı örtümü tak.": [
+1.0,
+"",
+0
+],
+"Çünkü ayda her şey daha hafiftir.": [
+1.0,
+"",
+0
+],
+"Fırtına çıktı, herkes görev aldı.": [
+1.0,
+"",
+0
+],
+"Kaptana göre fırtınayı kim yendi?": [
+1.0,
+"",
+0
+],
+"Kimin bıraktığını kimse bilmezdi.": [
+1.0,
+"",
+0
+],
+"Örtümün üstüne altın taç yakışır.": [
+1.0,
+"",
+0
+],
+"O zaman yalnız üç harf biliyordu.": [
+1.0,
+"",
+0
+],
+"Yeni bir harf geldi! Bak ve dinle.": [
+1.0,
+"",
+0
+],
+"Bu resmin adı hangisi? Oku ve bul.": [
+1.0,
+"",
+0
+],
+"Cümleyi oku, sonra soruyu cevapla.": [
+1.0,
+"",
+0
+],
+"Bir daha bakalım. Yavaş yavaş oku.": [
+1.0,
+"",
+0
+],
+"Fil fıstık yedi, fare peynir yedi.": [
+1.0,
+"",
+0
+],
+"Kaybeden arkadaşımı teselli ettim.": [
+1.0,
+"",
+0
+],
+"Bu masalın sonunu çok merak ettim.": [
+1.0,
+"",
+0
+],
+"Örtümün üstüne papatyalı tacı koy.": [
+1.0,
+"",
+0
+],
+"Lila arkadaşına geçmiş olsun dedi.": [
+1.0,
+"",
+0
+],
+"Arılar çiçeklerden bal özü toplar.": [
+1.0,
+"",
+0
+],
+"Lila çantasından simidini çıkardı.": [
+1.0,
+"",
+0
+],
+"Lila kedinin sahibini nasıl buldu?": [
+1.0,
+"",
+0
+],
+"Ay'ın hâline bakarak neyi biliriz?": [
+1.0,
+"",
+0
+],
+"Çocuklar sakin denizde yola çıktı.": [
+1.0,
+"",
+0
+],
+"Jüri onları neden sahneye çağırdı?": [
+1.0,
+"",
+0
+],
+"Kuş evini bahçedeki ağaca astılar.": [
+1.0,
+"",
+0
+],
+"Lila parasını öğretmenine götürdü.": [
+1.0,
+"",
+0
+],
+"Lila eve dönünce kumbarasını açtı.": [
+1.0,
+"",
+0
+],
+"Elbiseme uysun, bembeyaz parlasın.": [
+0.97,
+"",
+0
+],
+"Sahnede bembeyaz kanatlarım olsun.": [
+1.0,
+"",
+0
+],
+"Lila'nın dizleri neden titriyordu?": [
+1.0,
+"",
+0
+],
+"'Salon alkıştan yıkıldı' ne demek?": [
+1.0,
+"",
+0
+],
+"Kelimeleri sıraya diz, cümleyi kur.": [
+1.0,
+"",
+0
+],
+"İstek kartımı oku, doğru olanı seç.": [
+1.0,
+"",
+0
+],
+"Elhamdülillah, çok güzel bir gündü!": [
+1.0,
+"",
+0
+],
+"Dondurmam eridi ama balonum uçmadı.": [
+1.0,
+"",
+0
+],
+"Tepsideki mumlar ışıl ışıl parladı.": [
+1.0,
+"",
+0
+],
+"Muma dokunma, saate iki kere dokun.": [
+1.0,
+"",
+0
+],
+"Uçurtmam gökyüzünde süzülerek uçtu.": [
+1.0,
+"",
+0
+],
+"Önce uçurtmaya, sonra güneşe dokun.": [
+1.0,
+"",
+0
+],
+"Bir çorba ve iki portakal getirdik.": [
+1.0,
+"",
+0
+],
+"Sofraya oturunca 'Bismillah' deriz.": [
+1.0,
+"",
+0
+],
+"Dünya uzaktan mavi bir top gibiydi.": [
+1.0,
+"",
+0
+],
+"Orada turuncu bir yavru kedi vardı.": [
+1.0,
+"",
+0
+],
+"Dedeye göre en güzel sofra hangisi?": [
+1.0,
+"",
+0
+],
+"Lila üzülünce dedesi yanına oturdu.": [
+1.0,
+"",
+0
+],
+"Kovan hangi lalelerin arkasındaydı?": [
+1.0,
+"",
+0
+],
+"Kumda bir teşekkür yazısı gördüler.": [
+1.0,
+"",
+0
+],
+"Mektubu yazan hayvanı yanıma çağır.": [
+1.0,
+"",
+0
+],
+"Lila'nın hangi özelliği işe yaradı?": [
+1.0,
+"",
+0
+],
+"O kış bahçeleri hiç sessiz kalmadı.": [
+1.0,
+"",
+0
+],
+"Parayı bırakanlar ne zaman gelirdi?": [
+1.0,
+"",
+0
+],
+"İhtiyacı olan kişi ne kadar alırdı?": [
+1.0,
+"",
+0
+],
+"Lila perdenin arkasında bekliyordu.": [
+1.0,
+"",
+0
+],
+"Dışarı çıkıyoruz. Başörtümü takalım.": [
+1.0,
+"",
+0
+],
+"Kaydırağın yanında bir bisiklet var.": [
+1.0,
+"",
+0
+],
+"Merdiven kitaplığın yanında duruyor.": [
+1.0,
+"",
+0
+],
+"Lila hasta arkadaşına çorba götürdü.": [
+1.0,
+"",
+0
+],
+"Önce çorbaya, sonra portakala dokun.": [
+1.0,
+"",
+0
+],
+"Uzayda astronotlar tüy gibi süzülür.": [
+1.0,
+"",
+0
+],
+"Sofrada kalan ekmeği kuşlara verdik.": [
+1.0,
+"",
+0
+],
+"Tüyleri sırılsıklamdı ve titriyordu.": [
+0.97,
+"",
+0
+],
+"Lila ne zamana kadar oruç tutacaktı?": [
+1.0,
+"",
+0
+],
+"Arı bir yaprağın üstünde oturuyordu.": [
+1.0,
+"",
+0
+],
+"Yorulmuşlardı ama yüzleri gülüyordu.": [
+1.0,
+"",
+0
+],
+"Az sonra fenerin ışığı iyice büyüdü.": [
+1.0,
+"",
+0
+],
+"Yine de jüri onları sahneye çağırdı.": [
+1.0,
+"",
+0
+],
+"Lila başlangıçta kaç harf biliyordu?": [
+1.0,
+"",
+0
+],
+"Herkes onu nefesini tutarak dinledi.": [
+1.0,
+"",
+0
+],
+"Boncukları sırayla diz, kelimeyi yaz.": [
+1.0,
+"",
+0
+],
+"Keçi çitten atladı, koyun atlayamadı.": [
+1.0,
+"",
+0
+],
+"Nine kavun seçti, dede karpuz taşıdı.": [
+1.0,
+"",
+0
+],
+"Nine kına yaktı, anne şerbet dağıttı.": [
+1.0,
+"",
+0
+],
+"Mum tepsinin üstünde ışıl ışıl yandı.": [
+1.0,
+"",
+0
+],
+"Elime ipli ve renkli bir uçurtma ver.": [
+1.0,
+"",
+0
+],
+"Kuşa iki kere, halıya bir kere dokun.": [
+1.0,
+"",
+0
+],
+"Allah bu gökyüzünü ne güzel yaratmış!": [
+1.0,
+"",
+0
+],
+"Astronotlar neden özel kıyafet giyer?": [
+1.0,
+"",
+0
+],
+"Robota üç kere dokun, rokete dokunma.": [
+1.0,
+"",
+0
+],
+"Karıncalar çok çalışkan hayvanlardır.": [
+1.0,
+"",
+0
+],
+"Güneşin rengi olsun. Sarı örtümü tak.": [
+1.0,
+"",
+0
+],
+"Can bir köşede tek başına oturuyordu.": [
+1.0,
+"",
+0
+],
+"Lila kediden ayrılırken biraz üzüldü.": [
+1.0,
+"",
+0
+],
+"'Biz bilsek yeter' sözü ne anlatıyor?": [
+0.97,
+"",
+0
+],
+"Lila perdenin arkasında heyecanlandı.": [
+1.0,
+"",
+0
+],
+"Önce eski kelimelerimizi hatırlayalım.": [
+1.0,
+"",
+0
+],
+"Hata yaparak öğreniriz. Bir daha dene.": [
+1.0,
+"",
+0
+],
+"Penguen karda yaşar, deve çölde yaşar.": [
+0.97,
+"",
+0
+],
+"Dede Can'a şeker, Lila'ya kitap verdi.": [
+1.0,
+"",
+0
+],
+"Dede tespihini masanın üstüne bıraktı.": [
+1.0,
+"",
+0
+],
+"Kaşığa dokunma, tabağa iki kere dokun.": [
+0.94,
+"",
+0
+],
+"Başıma yağmur damlıyor. Bana ne lazım?": [
+1.0,
+"",
+0
+],
+"Ses bir saksının arkasından geliyordu.": [
+1.0,
+"",
+0
+],
+"Dedeye göre ağaç yetiştirmek ne ister?": [
+1.0,
+"",
+0
+],
+"Bu hikâyenin en uygun başlığı hangisi?": [
+1.0,
+"",
+0
+],
+"Kovanı sarı lalelerin arkasında buldu.": [
+1.0,
+"",
+0
+],
+"Can kovayla içeri giren suyu boşalttı.": [
+1.0,
+"",
+0
+],
+"Tarifte unla sütten önce ne yapılıyor?": [
+1.0,
+"",
+0
+],
+"Üçüncü sabah bir cıvıltıyla uyandılar.": [
+1.0,
+"",
+0
+],
+"'Harfler masala dönüştü' ne anlatıyor?": [
+0.97,
+"",
+0
+],
+"Saçım karışmış! Fırçayı saçımda gezdir.": [
+1.0,
+"",
+0
+],
+"Satıcı bize bir avuç fındık ikram etti.": [
+1.0,
+"",
+0
+],
+"Ağaca takılan uçurtmayı babam kurtardı.": [
+1.0,
+"",
+0
+],
+"Pastaya da dokun ama önce sabuna dokun.": [
+1.0,
+"",
+0
+],
+"Ninemin sandıktan çıkardığı örtüyü tak.": [
+1.0,
+"",
+0
+],
+"Simit sıcacıktı ve çok güzel kokuyordu.": [
+1.0,
+"",
+0
+],
+"Hiç bu kadar tatlı bir hurma yememişti!": [
+1.0,
+"",
+0
+],
+"Öğleden sonra annesiyle yemek yaptılar.": [
+1.0,
+"",
+0
+],
+"Denizi temiz tutmak için ne yapmalıyız?": [
+1.0,
+"",
+0
+],
+"Lila zıpladı, tüy gibi yavaşça süzüldü.": [
+1.0,
+"",
+0
+],
+"Ağaçlar, çatılar, yollar bembeyaz oldu.": [
+1.0,
+"",
+0
+],
+"Sesi dinle. O harfin balonlarını patlat.": [
+1.0,
+"",
+0
+],
+"Resme bak. Bu cümle doğru mu, yanlış mı?": [
+1.0,
+"",
+0
+],
+"Pamuk şeker pembe bir buluta benziyordu.": [
+1.0,
+"",
+0
+],
+"Üç kilo domates, iki kilo patates aldık.": [
+1.0,
+"",
+0
+],
+"Ninesi yanına küçük bir inci iğne taktı.": [
+1.0,
+"",
+0
+],
+"Okul gömleğim gibi beyaz bir örtü olsun.": [
+1.0,
+"",
+0
+],
+"Sofraya ışık versin. Elime ne almalıyım?": [
+1.0,
+"",
+0
+],
+"Akşam iftar topu atıldı, fenerler yandı.": [
+1.0,
+"",
+0
+],
+"Lila neden önce yalan söylemeyi düşündü?": [
+1.0,
+"",
+0
+],
+"Kırık parçaları annesi dikkatle topladı.": [
+1.0,
+"",
+0
+],
+"Bahçeden topladığım çiçekleri elime ver.": [
+1.0,
+"",
+0
+],
+"Lila her gece penceresinden aya bakardı.": [
+1.0,
+"",
+0
+],
+"'Bahçeleri hiç sessiz kalmadı' ne demek?": [
+0.97,
+"",
+0
+],
+"Lila neden adının söylenmesini istemedi?": [
+1.0,
+"",
+0
+],
+"'Ben de bir sadaka taşı oldum' ne demek?": [
+1.0,
+"",
+0
+],
+"Ela, yanlış okursa ne yapmasını söyledi?": [
+1.0,
+"",
+0
+],
+"Dikkat! Kelime bir an görünüp kaybolacak.": [
+1.0,
+"",
+0
+],
+"Beş şeker aldım, birini kardeşime verdim.": [
+1.0,
+"",
+0
+],
+"Kapağında yıldız olan mavi kitabı alayım.": [
+1.0,
+"",
+0
+],
+"Uçurtmamın kuyruğunda renkli kurdele var.": [
+1.0,
+"",
+0
+],
+"Halıya basarken ayaklarımız temiz olmalı.": [
+1.0,
+"",
+0
+],
+"Gemiye binince herkes can yeleğini giydi.": [
+1.0,
+"",
+0
+],
+"Rokete de dokun ama önce astronota dokun.": [
+1.0,
+"",
+0
+],
+"Mantara dokunma, kelebeğe iki kere dokun.": [
+1.0,
+"",
+0
+],
+"Lila önce kırmızı lalelerin yanına baktı.": [
+1.0,
+"",
+0
+],
+"Şişenin içinde katlanmış bir kâğıt vardı.": [
+1.0,
+"",
+0
+],
+"Sade ve açık renk olsun. Krem örtümü tak.": [
+1.0,
+"",
+0
+],
+"Lila köşede uzun, taştan bir direk gördü.": [
+1.0,
+"",
+0
+],
+"Sayfayı kendin oku. Bitince düğmeye dokun.": [
+1.0,
+"",
+0
+],
+"Çok hızlı dokundun! Önce oku, sonra dokun.": [
+1.0,
+"",
+0
+],
+"Tebrikler! Artık sen bir okuma yıldızısın!": [
+1.0,
+"",
+0
+],
+"Yırtılmasın diye sayfayı yavaşça çevirdim.": [
+1.0,
+"",
+0
+],
+"Can'ın ateşi vardı. Doktor ona ilaç verdi.": [
+1.0,
+"",
+0
+],
+"Can'ı güldürmek için kalpli gözlüğümü tak.": [
+1.0,
+"",
+0
+],
+"Anahtara iki kere, sandığa bir kere dokun.": [
+1.0,
+"",
+0
+],
+"İçinden pembe, yumuşacık bir örtü çıkardı.": [
+1.0,
+"",
+0
+],
+"Güneş çok sıcak. Başımı güneşten ne korur?": [
+1.0,
+"",
+0
+],
+"Güneş batarken kumsal pırıl pırıl olmuştu.": [
+1.0,
+"",
+0
+],
+"Birinci gelene altın bir kupa verilecekti.": [
+1.0,
+"",
+0
+],
+"Hoş geldin! Kaldığımız yerden devam edelim.": [
+1.0,
+"",
+0
+],
+"Top kutunun yanında, düdük kutunun üstünde.": [
+1.0,
+"",
+0
+],
+"Doktora bir kere, ambulansa iki kere dokun.": [
+1.0,
+"",
+0
+],
+"Roket önce gürledi, sonra yavaşça yükseldi.": [
+1.0,
+"",
+0
+],
+"Uzay karanlık. Bana ışık veren bir şey ver.": [
+1.0,
+"",
+0
+],
+"'Dikkatle dinleyen, yolunu bulur' ne demek?": [
+1.0,
+"",
+0
+],
+"Rüyasında gümüş bir roket onu almaya geldi.": [
+1.0,
+"",
+0
+],
+"Öğleden sonra ufukta kara bulutlar göründü.": [
+1.0,
+"",
+0
+],
+"Herkes onları dürüstlükleri için alkışladı.": [
+1.0,
+"",
+0
+],
+"Bana her gün sabırla okuyan arkadaşımın da!": [
+1.0,
+"",
+0
+],
+"Okulda resim sergimiz var. Rengârenk olalım!": [
+1.0,
+"",
+0
+],
+"Kedi masanın altında, ördek masanın üstünde.": [
+1.0,
+"",
+0
+],
+"Kaplumbağa evin yanında, horoz evin üstünde.": [
+1.0,
+"",
+0
+],
+"Kapıyı çalan komşumuzdu, elinde çiçek vardı.": [
+1.0,
+"",
+0
+],
+"Can sessizce oturdu ve iki saat kitap okudu.": [
+1.0,
+"",
+0
+],
+"Uçurtmam önce yükseldi, sonra ağaca takıldı.": [
+1.0,
+"",
+0
+],
+"Lila camiye girerken ayakkabılarını çıkardı.": [
+1.0,
+"",
+0
+],
+"Can portakalı yedi ama ilacı içmek istemedi.": [
+1.0,
+"",
+0
+],
+"Saçım kısacık olsun, önü de alnıma dökülsün.": [
+1.0,
+"",
+0
+],
+"Kek fırından çıktı, masanın üstünde soğuyor.": [
+1.0,
+"",
+0
+],
+"Sincap ağacın üstünde, kirpi ağacın yanında.": [
+1.0,
+"",
+0
+],
+"Fidanıma su vermek istiyorum. Bana ne lazım?": [
+1.0,
+"",
+0
+],
+"Sabah olunca Lila rüyasını dedesine anlattı.": [
+1.0,
+"",
+0
+],
+"Hamuru fırında pişirin, soğumasını bekleyin.": [
+1.0,
+"",
+0
+],
+"Lila hiçbir şey söylemedi, yalnız gülümsedi.": [
+1.0,
+"",
+0
+],
+"Ninesi, dedesi ve annesi en önde oturuyordu.": [
+1.0,
+"",
+0
+],
+"Elleri buz gibi olmuştu, dizleri titriyordu.": [
+1.0,
+"",
+0
+],
+"Pasta masanın üstünde, şeker masanın altında.": [
+1.0,
+"",
+0
+],
+"Sincap yaprak topladı, karınca şeker topladı.": [
+1.0,
+"",
+0
+],
+"Civciv sepetin yanında, kedi sepetin üstünde.": [
+1.0,
+"",
+0
+],
+"Ekmek sepetin üstünde, soğan sepetin altında.": [
+1.0,
+"",
+0
+],
+"Satıcıya selam verdik ve hayırlı işler dedik.": [
+1.0,
+"",
+0
+],
+"Yarışı kaplumbağa kazandı, tavşan uyuyakaldı.": [
+1.0,
+"",
+0
+],
+"Kuş bulutun üstünde, uçurtma bulutun altında.": [
+1.0,
+"",
+0
+],
+"Can uçurtmasını kırmızıya, Ela sarıya boyadı.": [
+1.0,
+"",
+0
+],
+"Dede çeşmede abdest aldı, sonra namaza durdu.": [
+1.0,
+"",
+0
+],
+"Bugün sade olayım. Yalnız beyaz inci taç tak.": [
+1.0,
+"",
+0
+],
+"Yumurta sepetin üstünde, süt sepetin yanında.": [
+1.0,
+"",
+0
+],
+"Ağaçlar gibi yeşil, yapraklı elbisemi giydir.": [
+1.0,
+"",
+0
+],
+"Örtümü takmadan önce saçımı iki örgü yapalım.": [
+1.0,
+"",
+0
+],
+"Annesi aynanın önünde mor örtüsünü takıyordu.": [
+1.0,
+"",
+0
+],
+"Gece oldu, uyku vakti. Hangi kıyafetim uygun?": [
+1.0,
+"",
+0
+],
+"Arkalarında küçük, tahta bir köprü duruyordu.": [
+1.0,
+"",
+0
+],
+"Hikâyenin sonunda kaldırdığım şeyi elime ver.": [
+1.0,
+"",
+0
+],
+"Şehrin en büyük salonunda okuma gecesi vardı.": [
+1.0,
+"",
+0
+],
+"Son kelimeyi okuyunca salon alkıştan yıkıldı.": [
+1.0,
+"",
+0
+],
+"Okumayı biliyor musun? Büyüğünle birlikte seç.": [
+1.0,
+"",
+0
+],
+"Dışarıda yağmur yağıyor. Islanmadan dolaşalım!": [
+0.95,
+"",
+0
+],
+"Fener masanın üstünde, defter masanın altında.": [
+1.0,
+"",
+0
+],
+"Baklava masanın üstünde, kedi masanın altında.": [
+1.0,
+"",
+0
+],
+"Kitap masanın üstünde, gözlük masanın yanında.": [
+1.0,
+"",
+0
+],
+"Rüzgâr saçımı dağıtmasın. Saçımı iki örgü yap.": [
+1.0,
+"",
+0
+],
+"Nil denizi çok sevdi ama biraz midesi bulandı.": [
+1.0,
+"",
+0
+],
+"Kaptan gibi görüneyim. Kırmızı pelerinimi tak.": [
+1.0,
+"",
+0
+],
+"Robot kutunun üstünde, yıldız kutunun altında.": [
+1.0,
+"",
+0
+],
+"Önce dünyaya, sonra aya, en son yıldıza dokun.": [
+1.0,
+"",
+0
+],
+"Gece gibi lacivert, yıldızlı örtümü istiyorum.": [
+1.0,
+"",
+0
+],
+"Can sallanmak istedi. Lila sırasını ona verdi.": [
+1.0,
+"",
+0
+],
+"Beslenmemi ve kitaplarımı neyin içine koyarım?": [
+1.0,
+"",
+0
+],
+"Yağmur yağıyor. Islanmamak için ne giymeliyim?": [
+0.95,
+"",
+0
+],
+"Bahçede çalışacağım. Yapraklı elbisemi giydir.": [
+1.0,
+"",
+0
+],
+"Ertesi sabah kumda büyük ayak izleri gördüler.": [
+1.0,
+"",
+0
+],
+"Gece gökyüzünün renginde, yıldızlı örtüyü seç.": [
+1.0,
+"",
+0
+],
+"Pastaya saç düşmesin. Tepemde tek topuz olsun.": [
+1.0,
+"",
+0
+],
+"Böylece ne veren övünürdü ne de alan utanırdı.": [
+1.0,
+"",
+0
+],
+"Sıra sende! Adını oku, beğendiğini bana giydir.": [
+1.0,
+"",
+0
+],
+"Bugün pasta yapacağız. Aşçı olmaya hazır mısın?": [
+1.0,
+"",
+0
+],
+"Ayıcık yatağın üstünde, terlik yatağın altında.": [
+1.0,
+"",
+0
+],
+"Kedi sandığın üstünde, pusula sandığın yanında.": [
+1.0,
+"",
+0
+],
+"Harita masanın üstünde, dürbün masanın altında.": [
+1.0,
+"",
+0
+],
+"Deniz gibi mavi ve yıldızlı elbisemi istiyorum.": [
+1.0,
+"",
+0
+],
+"Bir kelebek gibi uçayım. Pembe kanatlarımı tak.": [
+1.0,
+"",
+0
+],
+"Bahçeye çıkacağım. Güllü, çiçekli elbisemi ver.": [
+1.0,
+"",
+0
+],
+"Okula gidiyorum. Lacivert okul elbisemi giydir.": [
+1.0,
+"",
+0
+],
+"Pasta biraz eğriydi ama çok neşeli görünüyordu.": [
+1.0,
+"",
+0
+],
+"Lila pencereden bakarken küçük bir serçe gördü.": [
+1.0,
+"",
+0
+],
+"Lila arkadaşını yeni botlarla görünce ne yaptı?": [
+1.0,
+"",
+0
+],
+"Ela'nın doğum günü var! Hediyemizi alıp gidelim.": [
+1.0,
+"",
+0
+],
+"Lila kitabı çok sevdi. Bu yüzden bir daha okudu.": [
+1.0,
+"",
+0
+],
+"Güvercinlere yem götüreyim. Piknik sepetimi ver.": [
+1.0,
+"",
+0
+],
+"Lila fırına yaklaşmadı, çünkü fırın çok sıcaktı.": [
+1.0,
+"",
+0
+],
+"Önce yumurtaya, sonra süte, en son çileğe dokun.": [
+0.97,
+"",
+0
+],
+"Yemeğe saç düşmesin. Saçımı iki küçük topuz yap.": [
+1.0,
+"",
+0
+],
+"Önlüğümün rengiyle aynı olsun. Pembe örtümü tak.": [
+1.0,
+"",
+0
+],
+"Uzayda hava yok. Beni koruyacak kıyafeti giydir.": [
+1.0,
+"",
+0
+],
+"Önce ekmeğe, sonra peynire, en son sepete dokun.": [
+1.0,
+"",
+0
+],
+"Ramazan gecesine uygun, fenerli elbisemi giydir.": [
+1.0,
+"",
+0
+],
+"Annem bana beyaz çiçeklerden taç yaptı. Onu tak.": [
+1.0,
+"",
+0
+],
+"Aya yazdığım mektubu saklayacağım mavi şeyi ver.": [
+1.0,
+"",
+0
+],
+"Karanlıkta gemilere yol gösteren şeyi elime ver.": [
+1.0,
+"",
+0
+],
+"İçine de buğday, ekmek kırıntısı ve su koydular.": [
+1.0,
+"",
+0
+],
+"Denize gidiyoruz! Yıldızlı kabuklar toplayacağız.": [
+1.0,
+"",
+0
+],
+"Lila atlıkarıncaya bindi, Can dönme dolaba bindi.": [
+1.0,
+"",
+0
+],
+"Beyaz önlük giyer, hastaları iyileştirir. Bu kim?": [
+1.0,
+"",
+0
+],
+"Kaptan önce haritaya baktı, sonra dümeni çevirdi.": [
+1.0,
+"",
+0
+],
+"Okulda bugün ne oldu biliyor musun? Oku da öğren!": [
+1.0,
+"",
+0
+],
+"Güneş gözümü alıyor. Pembe, kalpli gözlüğümü tak.": [
+1.0,
+"",
+0
+],
+"Kış hikâyemizdeki gibi kanatlı bir arkadaş getir.": [
+1.0,
+"",
+0
+],
+"Sınıfında kışlık botu olmayan bir arkadaşı vardı.": [
+1.0,
+"",
+0
+],
+"Bir bölümü daha bitirdin. Seninle gurur duyuyorum!": [
+1.0,
+"",
+0
+],
+"Bugün okula gidiyoruz. Okul kıyafetimi bulalım mı?": [
+1.0,
+"",
+0
+],
+"Ormanda arılar bizi bekliyor. Yeşillere bürünelim!": [
+1.0,
+"",
+0
+],
+"Lila mor elbiseyi istedi, bordo elbiseyi istemedi.": [
+1.0,
+"",
+0
+],
+"Lila lale bahçesinde gezerken minik bir arı gördü.": [
+1.0,
+"",
+0
+],
+"Kumsalda bir şişe buldum. İçinde bir mektup vardı!": [
+1.0,
+"",
+0
+],
+"Sonra kocaman, yusyuvarlak bir ekmek gibi parladı.": [
+0.95,
+"",
+0
+],
+"Üçüncü cümlede salonu unuttu, masalın içine girdi.": [
+1.0,
+"",
+0
+],
+"Nil bizi lale bahçesine çağırdı. Hadi hazırlanalım!": [
+1.0,
+"",
+0
+],
+"Saçım toplu olsun istiyorum. Tepemde tek topuz yap.": [
+1.0,
+"",
+0
+],
+"Yazıları iyi göreyim. Yuvarlak, sarı gözlüğümü tak.": [
+1.0,
+"",
+0
+],
+"Lila sessizce konuştu, çünkü hastalar dinleniyordu.": [
+1.0,
+"",
+0
+],
+"Arı yapar, kaşıkla yenir. Tatlıdır, sarıdır. Bu ne?": [
+1.0,
+"",
+0
+],
+"Ay kendi ışığını yapmaz. Güneş'in ışığını yansıtır.": [
+1.0,
+"",
+0
+],
+"Şimdi yüksek sesle oku. Okuduğun her kelimeye dokun.": [
+1.0,
+"",
+0
+],
+"Son sınav! Perdenin açılması için hepsini doğru bil.": [
+1.0,
+"",
+0
+],
+"Gözlerin yorulduysa biraz dinlen. Ben seni beklerim.": [
+1.0,
+"",
+0
+],
+"Burası benim dolabım. Adını oku, beğendiğini giydir.": [
+1.0,
+"",
+0
+],
+"Isınma hareketleri başlasın! Bakalım kim ne yapıyor?": [
+0.98,
+"",
+0
+],
+"Kütüphaneci bize masal kitaplarının yerini gösterdi.": [
+1.0,
+"",
+0
+],
+"Kitap okurken rahat edeyim. Mor kadife elbisemi ver.": [
+1.0,
+"",
+0
+],
+"Rüzgâr çok sert esti. Nil'in uçurtmasının ipi koptu.": [
+1.0,
+"",
+0
+],
+"Eteğinde beyaz papatyalar olan sarı elbisemi giydir.": [
+1.0,
+"",
+0
+],
+"Önce saçımı güzelce tara. Saçıma papatyalı örgü yap.": [
+1.0,
+"",
+0
+],
+"Camiye giderken tertemiz, bembeyaz bir örtü takayım.": [
+1.0,
+"",
+0
+],
+"Önce haritaya, sonra pusulaya, en son sandığa dokun.": [
+1.0,
+"",
+0
+],
+"Ormanda koşacağım. Kıvır kıvır saçlarımı açık bırak.": [
+1.0,
+"",
+0
+],
+"Fidanı çukura diktiler, köklerini toprakla örttüler.": [
+1.0,
+"",
+0
+],
+"Rüzgâr uğuldadı, dalgalar gemiyi beşik gibi salladı.": [
+1.0,
+"",
+0
+],
+"Kitap sandalyenin üstünde, çanta sandalyenin altında.": [
+1.0,
+"",
+0
+],
+"Bugün küçük bir doktor olayım. Beyaz önlüğümü giydir.": [
+1.0,
+"",
+0
+],
+"Yiyecekleri taşıyalım. Kareli örtüsü olan sepeti ver.": [
+1.0,
+"",
+0
+],
+"Gemi limana girince dalgalar da yoruldu, deniz sustu.": [
+1.0,
+"",
+0
+],
+"Hava serin. Büyük düğmeli, kahverengi paltomu giydir.": [
+1.0,
+"",
+0
+],
+"Sahneye çıktı, mavi kitabını açtı ve okumaya başladı.": [
+1.0,
+"",
+0
+],
+"Kuyruğu var, kedi değil. Uçar gider, kuş değil. Bu ne?": [
+1.0,
+"",
+0
+],
+"Ziyaret kısa sürdü. Can yorulmasın diye erken kalktık.": [
+1.0,
+"",
+0
+],
+"Bugün yarım günlük tekne orucu tuttum! Bak neler oldu.": [
+1.0,
+"",
+0
+],
+"Rokete bindi, yıldızların arasından geçti ve aya indi.": [
+1.0,
+"",
+0
+],
+"Kara bulutlar geliyor! Kaptana birlikte yardım edelim.": [
+1.0,
+"",
+0
+],
+"Bugün hem tarif okuyacağız hem de bir karar vereceğiz.": [
+1.0,
+"",
+0
+],
+"Üşütmesin, süslü de olmasın. Düz krem rengi örtü yeter.": [
+1.0,
+"",
+0
+],
+"Ela şeker yerine yanlışlıkla tuz koydu. Kek tuzlu oldu.": [
+1.0,
+"",
+0
+],
+"Yarışmayı kaybettik ama pastamızı komşularla paylaştık.": [
+1.0,
+"",
+0
+],
+"Tavuk yapar, biz yeriz. Kabuğu var, ceviz değil. Bu ne?": [
+1.0,
+"",
+0
+],
+"Dünyamız uzaydan mavi görünür, çünkü çok denizi vardır.": [
+1.0,
+"",
+0
+],
+"Güneş başıma geçmesin. Geniş kenarlı hasır şapkamı koy.": [
+1.0,
+"",
+0
+],
+"Deniz ve gökyüzü renginde, yıldızlı elbisemi istiyorum.": [
+1.0,
+"",
+0
+],
+"Yağmur ve dalgalar beni ıslatmasın. Uygun olanı giydir.": [
+1.0,
+"",
+0
+],
+"Serçe karı eşeliyor ama yiyecek hiçbir şey bulamıyordu.": [
+1.0,
+"",
+0
+],
+"İhtiyacı olan birine vereceğim, kurdeleli paketi getir.": [
+1.0,
+"",
+0
+],
+"İçi altın dolu, ağzı kilitli. Korsanlar onu arar. Bu ne?": [
+1.0,
+"",
+0
+],
+"Bir tabağı da yaşlı komşuları Hatice teyzeye götürdüler.": [
+0.98,
+"",
+0
+],
+"Mutfakta giyilen, cebinde tahta kaşık olan kıyafeti seç.": [
+1.0,
+"",
+0
+],
+"Kulaklarım üşümesin. Örtümün üstüne ponponlu bereyi tak.": [
+0.98,
+"",
+0
+],
+"Lila ile dedesi eski bir caminin avlusunda dinleniyordu.": [
+1.0,
+"",
+0
+],
+"Yaprağı var, ağaç değil. Dikişi var, gömlek değil. Bu ne?": [
+1.0,
+"",
+0
+],
+"Lila güvercinlere buğday attı. Kuşlar hemen yanına geldi.": [
+1.0,
+"",
+0
+],
+"Can'a neşe versin diye üzerinde çiçekler olan örtümü tak.": [
+1.0,
+"",
+0
+],
+"Adaya varınca demir attık ve kıyıya küçük kayıkla çıktık.": [
+1.0,
+"",
+0
+],
+"Pasta yaparken üstüm kirlenmesin. Önlüklü kıyafetimi ver.": [
+1.0,
+"",
+0
+],
+"Yağmur yüzlerine çarpıyordu ama kimse görevini bırakmadı.": [
+1.0,
+"",
+0
+],
+"Yalnız ihtiyacı kadar alır, kalanını başkasına bırakırdı.": [
+1.0,
+"",
+0
+],
+"Yeni gün, yeni inciler! Önce eski kelimeleri hatırlayalım.": [
+1.0,
+"",
+0
+],
+"Ramazan gecesi fenerler yandı. Bütün harfleri bitiriyoruz!": [
+1.0,
+"",
+0
+],
+"Minaresi göğe uzanır, içinde namaz kılınır. Burası neresi?": [
+1.0,
+"",
+0
+],
+"Deniz rüzgârlı. Saçımı iki yandan topla, uçları sallansın.": [
+0.96,
+"",
+0
+],
+"Top zıpladı, zıpladı ve annesinin çiçekli vazosuna çarptı.": [
+1.0,
+"",
+0
+],
+"Lila kumsalda yürürken dalgaların arasında bir şişe gördü.": [
+1.0,
+"",
+0
+],
+"Yarışmaya götüreceğim tatlıyı elime ver. Üstünde çilek var.": [
+1.0,
+"",
+0
+],
+"Ateş püskürtür, ejderha değil. Göğe uçar, kuş değil. Bu ne?": [
+1.0,
+"",
+0
+],
+"Piknik sepeti hazır mı? Bugün bilmece günü, gözünü dört aç!": [
+1.0,
+"",
+0
+],
+"Dedemin çiftliğine gidiyoruz. Hayvanları birlikte doyuralım!": [
+1.0,
+"",
+0
+],
+"Üzerinde aylar ve fenerler olan lacivert elbisemi istiyorum.": [
+1.0,
+"",
+0
+],
+"Piknikten sonra çöplerimizi topladık, ormanı temiz bıraktık.": [
+1.0,
+"",
+0
+],
+"Bugün evdeyim, kimse gelmeyecek. Uzun, dalgalı saçlarımı aç.": [
+1.0,
+"",
+0
+],
+"Lale bahçesinde minicik bir arı tanıdım. Yolunu kaybetmişti!": [
+1.0,
+"",
+0
+],
+"Her yer bembeyaz oldu! Sıkı giyinelim, kardan adam yapacağız.": [
+1.0,
+"",
+0
+],
+"Pamuk gibi bembeyaz, gökte gezer, yere yağmur bırakır. Bu ne?": [
+1.0,
+"",
+0
+],
+"Kaptan uzağı görsün ama ben küçük şeyleri büyütmek istiyorum.": [
+1.0,
+"",
+0
+],
+"Önce unu eledik. Sonra yumurtayı kırdık. En son sütü ekledik.": [
+1.0,
+"",
+0
+],
+"Uzayda hava yoktur. Astronotlar bu yüzden özel kıyafet giyer.": [
+1.0,
+"",
+0
+],
+"Evde küçük bir kaza oldu. Sen olsan ne yapardın? Oku bakalım.": [
+1.0,
+"",
+0
+],
+"Bu hikâye biraz daha uzun. Ama sen artık usta bir okuyucusun!": [
+1.0,
+"",
+0
+],
+"Fırtınada bizi kolayca görsünler. Parlak, turuncu örtümü tak.": [
+1.0,
+"",
+0
+],
+"Gala gecesinin yıldızı ol! İncili, altın renkli elbiseyi seç.": [
+1.0,
+"",
+0
+],
+"Annemle pazara çıkıyoruz. Alışveriş listesini sen okuyacaksın!": [
+1.0,
+"",
+0
+],
+"Ela kitabını evde unuttu. Lila kendi kitabını onunla paylaştı.": [
+1.0,
+"",
+0
+],
+"Elbisemin rengine yakın olsun. Dantelli lila şalımı istiyorum.": [
+1.0,
+"",
+0
+],
+"Yelkenler açıldı! Kaptanın talimatlarını sırasıyla yapmalıyız.": [
+1.0,
+"",
+0
+],
+"Kaskım rahat otursun. Saçımı tek örgü yap, yanına papatya tak.": [
+1.0,
+"",
+0
+],
+"Dışarısı buz gibi. Kar tanesi işlemeli, tüylü elbisemi giydir.": [
+1.0,
+"",
+0
+],
+"Kar her yeri örttü. Peki kuşlar ne yiyecek? Birlikte öğrenelim.": [
+1.0,
+"",
+0
+],
+"Bayramımız mübarek olsun! Büyüklerimizin elini öpmeye gidiyoruz.": [
+1.0,
+"",
+0
+],
+"Gece uyumaz, gözleri kocaman. Kanatları var, dala konar. Bu kim?": [
+1.0,
+"",
+0
+],
+"Yaşlı bir amca Lila'ya selam verdi. Lila da 'Aleykümselam' dedi.": [
+1.0,
+"",
+0
+],
+"Ellerimizi yıkadık, Bismillah dedik. Şimdi tarifi adım adım oku!": [
+0.98,
+"",
+0
+],
+"Yağmur başlayınca büyük ağacın altında değil, kulübede bekledik.": [
+1.0,
+"",
+0
+],
+"Kırmızı şapkalı, tek bacaklı. Ormanda durur, hiç yürümez. Bu ne?": [
+1.0,
+"",
+0
+],
+"Kumsaldaki poşetleri, şişeleri ve kutuları kovalara doldurdular.": [
+1.0,
+"",
+0
+],
+"Hikâyede jürinin verdiği ödülü değil, bizim yaptığımız şeyi ver.": [
+1.0,
+"",
+0
+],
+"Rüzgâr esiyor, uçurtmalar göğe yükseldi! Kartlarımı dikkatli oku.": [
+1.0,
+"",
+0
+],
+"Can'a yumuşacık bir oyuncak götürelim. Pembe fiyonklu ayıcığı ver.": [
+1.0,
+"",
+0
+],
+"Denizde yaşar, balık değil. Sekiz kolu var, örümcek değil. Bu kim?": [
+1.0,
+"",
+0
+],
+"Dedemle toprağa bir sır gömdük. Ne olduğunu okuyunca anlayacaksın!": [
+1.0,
+"",
+0
+],
+"Ayda hava yok. Gündüzü çok sıcak, gecesi çok soğuk. Ne giymeliyim?": [
+1.0,
+"",
+0
+],
+"Bugün sana kendi hikâyemi anlatacağım. Okudukça beni süsleyeceksin.": [
+1.0,
+"",
+0
+],
+"Dedem bana çok eski bir sır anlattı. Bu sır bir taşın içinde saklı!": [
+1.0,
+"",
+0
+],
+"Perdeler açılıyor! Bu gece sahnede kitap okuyacağım. Senin sayende!": [
+1.0,
+"",
+0
+],
+"Sonra harfler heceye, heceler kelimeye, kelimeler masala dönüşmüştü.": [
+1.0,
+"",
+0
+],
+"Otuz üç tane inci, bir ipe dizili. Dedemin elinde döner durur. Bu ne?": [
+1.0,
+"",
+0
+],
+"Üç, iki, bir, ateş! Uzayda kaybolmamak için cümleleri doğru kurmalısın.": [
+1.0,
+"",
+0
+],
+"Gündüz kaybolur, gece görünür. Bazen top gibi, bazen dilim gibi. Bu ne?": [
+1.0,
+"",
+0
+],
+"Yağmurlu bir günde bir ses duydum. Acaba kimin sesi? Birlikte okuyalım.": [
+1.0,
+"",
+0
+],
+"Can hastalanmış. Hasta ziyareti güzel bir iştir, haydi onu sevindirelim!": [
+1.0,
+"",
+0
+],
+"Sırtında evi, yolu yavaş yavaş gider. Kabuğu sert, kalbi yumuşak. Bu kim?": [
+1.0,
+"",
+0
+],
+"Hikâyedeki kovan hangi renk lalelerin arkasındaydı? O renk elbiseyi giydir.": [
+1.0,
+"",
+0
+],
+"Bütün harfleri öğrendin! Kırmızı kurdeleni hak ettin. Haydi, okuma bayramına!": [
+1.0,
+"",
+0
+],
+"Dönme dolap ışıl ışıl! Uzun kelimeler seni korkutmasın, heceleye heceleye oku.": [
+1.0,
+"",
+0
+],
+"Kütüphanede fısıldayarak konuşulur. Bugün istek kartlarımı kendin okuyacaksın.": [
+1.0,
+"",
+0
+],
+"Selamünaleyküm! Bugün dedemle camiye gidiyoruz. Güvercinlere yem de vereceğiz.": [
+1.0,
+"",
+0
+],
+"Bugün annemle kahvaltı hazırlayacağız. Önce beni süsle, sonra sofraya oturalım!": [
+1.0,
+"",
+0
+],
+"Tekerlekleri var, hastaları taşır. Kırmızı ışığı döner, sesi uzaktan duyulur. Bu ne?": [
+1.0,
+"",
+0
+],
+"Selamünaleyküm! Ben Lila. Süslenmeyi de okumayı da çok seviyorum. Benimle okur musun?": [
+1.0,
+"",
+0
+],
+"Lila tam ısıracaktı ki Can'ı gördü. Can bir köşede tek başına oturuyordu. Yüzü asıktı.": [
+1.0,
+"",
+0
+],
+"Lila simidini ikiye böldü. Büyük parçayı Can'a uzattı. 'Paylaşınca bereketlenir,' dedi.": [
+1.0,
+"",
+0
+],
+"Top zıpladı, zıpladı ve annesinin çiçekli vazosuna çarptı. Şangır! Vazo yere düşüp kırıldı.": [
+1.0,
+"",
+0
+],
+"Lila yanına gidip selam verdi. Can, 'Beslenme çantamı evde unuttum,' dedi. Karnı gurulduyordu.": [
+1.0,
+"",
+0
+],
+"Teneffüs zili çaldı. Lila çantasından simidini çıkardı. Simit sıcacıktı ve çok güzel kokuyordu.": [
+1.0,
+"",
+0
+],
+"Lila evin içinde top oynuyordu. Annesi ona, 'Evde top oynanmaz,' demişti. Ama Lila bunu unutmuştu.": [
+1.0,
+"",
+0
+],
+"Lila kumsalda yürürken dalgaların arasında bir şişe gördü. Şişenin içinde katlanmış bir kâğıt vardı.": [
+1.0,
+"",
+0
+],
+"Annesi geldi. Lila derin bir nefes aldı. 'Anne, vazoyu ben kırdım. Özür dilerim,' dedi. Gözleri dolmuştu.": [
+1.0,
+"",
+0
+],
+"Kâğıtta şunlar yazıyordu: 'Ben yaşlı bir kaplumbağayım. Denizim çöplerle doldu. Bana yardım eder misiniz?'": [
+1.0,
+"",
+0
+],
+"Lila lale bahçesinde gezerken minik bir arı gördü. Arı bir yaprağın üstünde oturuyordu. Kanatları yorgundu.": [
+1.0,
+"",
+0
+],
+"Arı, 'Kovanımın yolunu kaybettim,' dedi. 'Kovanım sarı lalelerin arkasında. Yanında da küçük bir köprü var.'": [
+1.0,
+"",
+0
+],
+"Lila önce kırmızı lalelerin yanına baktı. Orada köprü yoktu. Sonra mor lalelere gitti. Orada da köprü yoktu.": [
+1.0,
+"",
+0
+],
+"Birlikte toprağı kazdılar. Fidanı çukura diktiler, köklerini toprakla örttüler. Lila sulama kabıyla su verdi.": [
+1.0,
+"",
+0
+],
+"Lila her sabah fidana koştu. 'Haydi, elma ver!' dedi. Günler geçti, haftalar geçti. Fidan hep aynı duruyordu.": [
+1.0,
+"",
+0
+],
+"Güneş batarken kumsal pırıl pırıl olmuştu. Çöpleri çöp kutusuna attılar. Yorulmuşlardı ama yüzleri gülüyordu.": [
+1.0,
+"",
+0
+],
+"Ses bir saksının arkasından geliyordu. Orada turuncu bir yavru kedi vardı. Tüyleri sırılsıklamdı ve titriyordu.": [
+1.0,
+"",
+0
+],
+"Lila önce saçını iki örgü yaptı. Sonra 'Bismillah' deyip örtüsünü taktı. Ninesi yanına küçük bir inci iğne taktı.": [
+0.99,
+"",
+0
+],
+"Dışarıda yağmur yağıyordu. Lila eve dönerken incecik bir ses duydu: 'Miyav!' Etrafına baktı ama kimseyi göremedi.": [
+1.0,
+"",
+0
+],
+"Lila kediyi eve götürdü. Onu havluyla kuruladı. Bir kaba su, bir kaba mama koydu. Kedi mamasını şapır şupur yedi.": [
+1.0,
+"",
+0
+],
+"Dedesi Lila'ya incecik bir dal gösterdi. 'Bu bir elma fidanı,' dedi. Lila şaşırdı. 'Ama bunun hiç elması yok ki!'": [
+1.0,
+"",
+0
+],
+"O sırada Ela da geldi. Üzümünü ortaya koydu. Üçü birlikte yedi. Bir simitle biraz üzüm üçüne de yetti, arttı bile!": [
+1.0,
+"",
+0
+],
+"Ertesi gün kapıya bir kâğıt astı: 'Turuncu bir kedi bulundu.' Akşam Ela koşarak geldi. 'O benim kedim Tarçın!' dedi.": [
+1.0,
+"",
+0
+],
+"Akşam ninesi sordu: 'Nasıl hissettin?' Lila, 'Sanki başımda bir çiçek bahçesi vardı,' dedi. Ninesi onu alnından öptü.": [
+1.0,
+"",
+0
+],
+"Öğleye doğru Lila'nın karnı acıktı. Masada bir simit duruyordu. Elini uzattı, sonra geri çekti. 'Sabredeceğim,' dedi.": [
+1.0,
+"",
+0
+],
+"Lila çok korktu. O sırada kedi odaya girdi. Lila, 'Kedi kırdı desem kimse anlamaz,' diye düşündü. Kalbi hızla çarptı.": [
+1.0,
+"",
+0
+],
+"Öğle ezanı okundu. Ninesi ona bir hurma verdi. Lila 'Bismillah' deyip hurmayı yedi. Hiç bu kadar tatlı bir hurma yememişti!": [
+0.99,
+"",
+0
+],
+"Lila düşündü: 'Arı bana ne demişti? Sarı laleler!' Koşup sarı laleleri buldu. Arkalarında küçük, tahta bir köprü duruyordu.": [
+1.0,
+"",
+0
+],
+"Öğleden sonra annesiyle yemek yaptılar. Bir tabağı da yaşlı komşuları Hatice teyzeye götürdüler. Hatice teyze onlara dua etti.": [
+0.99,
+"",
+0
+],
+"Lila hemen Can ile Ela'yı çağırdı. Ellerine eldiven taktılar. Kumsaldaki poşetleri, şişeleri ve kutuları kovalara doldurdular.": [
+1.0,
+"",
+0
+],
+"Lila bir sabah annesine baktı. Annesi aynanın önünde mor örtüsünü takıyordu. Lila, 'Ben de senin gibi örtünmek istiyorum,' dedi.": [
+1.0,
+"",
+0
+],
+"Ninesi bunu duyunca çok sevindi. Eski sandığını açtı. İçinden pembe, yumuşacık bir örtü çıkardı. 'Bunu senin için sakladım,' dedi.": [
+1.0,
+"",
+0
+],
+"Ramazan gelmişti. Lila sahurda annesiyle uyandı. 'Ben de oruç tutacağım,' dedi. Annesi gülümsedi: 'Sen öğlene kadar tutabilirsin.'": [
+1.0,
+"",
+0
+],
+"Lila kediden ayrılırken biraz üzüldü. Ama Ela'nın sevincini görünce o da gülümsedi. Ela, 'Tarçın'ı her gün birlikte severiz,' dedi.": [
+1.0,
+"",
+0
+],
+"Ablamızın kına gecesi! Bindallı, kına gecesinde giyilen işlemeli elbisedir. Bu gece yalnız hanımlar var, saçımızı da gösterebiliriz.": [
+1.0,
+"",
+0
+],
+"Ertesi sabah kumda büyük ayak izleri gördüler. İzler denize gidiyordu. Yanlarında kuma yazılmış tek bir kelime vardı: 'Teşekkürler.'": [
+1.0,
+"",
+0
+],
+"Lila bahçeye çıkınca arkadaşı Nil'i gördü. Nil'in saçları açıktı. Nil gülümsedi: 'Örtün sana çok yakışmış!' İkisi el ele oyun oynadı.": [
+1.0,
+"",
+0
+],
+"Akşam iftar topu atıldı, fenerler yandı. Bütün aile sofradaydı. Dedesi, 'Elhamdülillah,' dedi, 'en güzel sofra, paylaşılan sofradır.'": [
+1.0,
+"",
+0
+],
+"Bahar geldi. Bir sabah Lila fidanda küçücük, yeşil bir yaprak gördü. Sevinçten zıpladı. 'Dede, fidanımız bana gülümsedi!' diye bağırdı.": [
+1.0,
+"",
+0
+],
+"Köprünün yanında kovan vardı. Bütün arılar vızıldadı. Minik arı Lila'ya bir damla bal ikram etti. 'Dikkatle dinleyen, yolunu bulur,' dedi.": [
+1.0,
+"",
+0
+],
+"'Bu bir sadaka taşı,' dedi dedesi. 'Eskiden durumu iyi olanlar gece buraya gelir, taşın çukuruna para bırakırdı. Kimin bıraktığını kimse bilmezdi.'": [
+1.0,
+"",
+0
+],
+"Annesi ona sarıldı. 'Vazo kırılır, yenisi alınır. Ama doğru söz çok kıymetlidir,' dedi. Kırık parçaları annesi dikkatle topladı. Lila da süpürgeyi getirdi.": [
+1.0,
+"",
+0
+],
+"Lila üzülünce dedesi yanına oturdu. 'Ağaç yetiştirmek sabır ister,' dedi. 'Biz bu elmaları belki kuşlara, belki çocuklara bırakırız. Fidan dikmek iyiliktir.'": [
+1.0,
+"",
+0
+],
+"Lila, 'Teşekkür ederiz,' dedi, 'ama kural böyle değil. Biz bilsek yeter.' Çöken yere fazladan çilek koydular. Pasta biraz eğriydi ama çok neşeli görünüyordu.": [
+1.0,
+"",
+0
+],
+"Ama pastanın bir kenarı çöktü. Ela'nın gözleri doldu. O sırada fırıncı abla geldi: 'İsterseniz ben düzelteyim, kimse bilmez.' Lila bir pastaya, bir Ela'ya baktı.": [
+1.0,
+"",
+0
+],
+"Kuş evini bahçedeki ağaca astılar. İlk gün hiç kuş gelmedi. İkinci gün de gelmedi. Can, 'Boşuna uğraştık,' dedi. Lila, 'Biraz sabredelim,' dedi ve suyu tazeledi.": [
+1.0,
+"",
+0
+],
+"'Sonra ihtiyacı olan biri gelirdi. Yalnız ihtiyacı kadar alır, kalanını başkasına bırakırdı. Böylece ne veren övünürdü ne de alan utanırdı.' Lila bunu çok sevdi.": [
+1.0,
+"",
+0
+],
+"O kış çok kar yağdı. Ağaçlar, çatılar, yollar bembeyaz oldu. Lila pencereden bakarken küçük bir serçe gördü. Serçe karı eşeliyor ama yiyecek hiçbir şey bulamıyordu.": [
+1.0,
+"",
+0
+],
+"Lila eve dönünce kumbarasını açtı. Sınıfında kışlık botu olmayan bir arkadaşı vardı. Parasını öğretmenine götürdü ve fısıldadı: 'Lütfen benim verdiğimi söylemeyin.'": [
+0.99,
+"",
+0
+],
+"Ela ipleri sıkıca tuttu. Can kovayla içeri giren suyu boşalttı. Lila haritaya baktı ve feneri buldu: 'Kaptan, ışık sağ tarafta!' Kaptan dümeni hemen ışığa doğru çevirdi.": [
+1.0,
+"",
+0
+],
+"Lila, Can ve dedesi tahtadan bir kuş evi yaptı. Dedesi tahtaları kesti, Can çivileri tuttu, Lila çatıyı kırmızıya boyadı. İçine de buğday, ekmek kırıntısı ve su koydular.": [
+1.0,
+"",
+0
+],
+"Yağmur yüzlerine çarpıyordu ama kimse görevini bırakmadı. Lila içinden dua etti. Az sonra fenerin ışığı iyice büyüdü. Gemi limana girince dalgalar da yoruldu, deniz sustu.": [
+1.0,
+"",
+0
+],
+"Ela perdenin arasından fısıldadı: 'Yanlış okursan ne olur ki? Durur, heceler, yeniden okursun.' Can da başparmağını kaldırdı. Lila derin bir nefes aldı ve 'Bismillah' dedi.": [
+1.0,
+"",
+0
+],
+"Üçüncü sabah bir cıvıltıyla uyandılar. Kuş evinde tam yedi serçe vardı! Ninesi, 'Peygamber Efendimiz hayvanlara merhameti öğretti,' dedi. O kış bahçeleri hiç sessiz kalmadı.": [
+1.0,
+"",
+0
+],
+"Lila bir mektup yazdı: 'Sevgili ay, bazen küçülüyorsun, bazen büyüyorsun. Yoksa hasta mısın?' Mektubunu pencerenin önüne koydu ve uyudu. Rüyasında gümüş bir roket onu almaya geldi.": [
+1.0,
+"",
+0
+],
+"Mahallede pasta yarışması vardı. Birinci gelene altın bir kupa verilecekti. Lila ile Ela aynı takımdaydı. Kapıdaki kâğıtta tek bir kural yazıyordu: 'Pastayı yalnız çocuklar yapacak.'": [
+1.0,
+"",
+0
+],
+"Birden aklına ilk günler geldi. O zaman yalnız üç harf biliyordu. 'Anne' kelimesini okuyunca sevinçten zıplamıştı. Sonra harfler heceye, heceler kelimeye, kelimeler masala dönüşmüştü.": [
+1.0,
+"",
+0
+],
+"Lila ninesine koştu. Ninesi ona eski günleri anlattı: 'Büyüklerimiz binaların duvarına minicik köşkler yapardı. Adı kuş eviydi. Kuşlar kışın orada barınırdı.' Lila'nın gözleri parladı.": [
+1.0,
+"",
+0
+],
+"Lila her gece penceresinden aya bakardı. Bir gece ay incecikti. Bir hafta sonra yarım oldu. Sonra kocaman, yusyuvarlak bir ekmek gibi parladı. Lila merak etti: 'Ay neden hep değişiyor?'": [
+0.99,
+"",
+0
+],
+"Rokete bindi, yıldızların arasından geçti ve aya indi. Ayda ne ağaç ne de su vardı. Her yer gri tozla kaplıydı. Lila zıpladı, tüy gibi yavaşça süzüldü. Çünkü ayda her şey daha hafiftir.": [
+0.99,
+"",
+0
+],
+"Tarifi dikkatle okudular: 'Önce üç yumurtayı şekerle çırpın. Sonra unu ve sütü ekleyin. Hamuru fırında pişirin, soğumasını bekleyin. En son çilekleri dizin.' Her adımı sırasıyla yaptılar.": [
+1.0,
+"",
+0
+],
+"Herkes derin bir nefes aldı. Can utanarak, 'Kaptanlık hiç de kolay değilmiş,' dedi. Yusuf amca başını okşadı: 'Fırtınayı ben yenmedim. Hepimiz el ele verdik, Allah'a güvendik, biz yendik.'": [
+1.0,
+"",
+0
+],
+"Kupayı başka bir takım aldı. Yine de jüri onları sahneye çağırdı. 'Fırıncı abla bize her şeyi anlattı,' dediler. 'Bugünün en tatlı pastası, dürüst pastadır.' Herkes ayağa kalkıp alkışladı.": [
+1.0,
+"",
+0
+],
+"Birkaç gün sonra arkadaşı sınıfa yeni, sıcacık botlarla geldi. Çok mutluydu. Lila hiçbir şey söylemedi, yalnız gülümsedi. Akşam dedesine sarıldı: 'Dede, bugün ben de bir sadaka taşı oldum.'": [
+1.0,
+"",
+0
+],
+"Şehrin en büyük salonunda okuma gecesi vardı. Koltuklar doluydu. Ninesi, dedesi ve annesi en önde oturuyordu. Lila perdenin arkasında bekliyordu. Elleri buz gibi olmuştu, dizleri titriyordu.": [
+1.0,
+"",
+0
+],
+"Ay ona usulca konuştu: 'Ben hasta değilim, küçülmüyorum da. Benim ışığım yoktur. Güneş beni aydınlatır. Ben Dünya'nın etrafında döndükçe siz bazen bir parçamı, bazen bütün yüzümü görürsünüz.'": [
+1.0,
+"",
+0
+],
+"Öğleden sonra ufukta kara bulutlar göründü. Rüzgâr uğuldadı, dalgalar gemiyi beşik gibi salladı. Can'ın yüzü bembeyaz oldu. Yusuf amca sakince, 'Korkmayın,' dedi, 'herkesin bir görevi olacak.'": [
+1.0,
+"",
+0
+],
+"Sahneye çıktı, mavi kitabını açtı ve okumaya başladı. İlk cümlede sesi titredi. İkinci cümlede güçlendi. Üçüncü cümlede salonu unuttu, masalın içine girdi. Herkes onu nefesini tutarak dinledi.": [
+1.0,
+"",
+0
+],
+"Son kelimeyi okuyunca salon alkıştan yıkıldı. Lila kupasını kaldırdı ve dedi ki: 'Bu kupa yalnız benim değil. Bana her gün sabırla okuyan arkadaşımın da!' O arkadaş kim, biliyor musun? Sensin!": [
+1.0,
+"",
+0
+],
+"Lila ile dedesi eski bir caminin avlusunda dinleniyordu. Lila köşede uzun, taştan bir direk gördü. Tepesi çukurdu. 'Dede, bu direk neyi tutuyor?' diye sordu. Dedesi gülümsedi: 'İyilikleri tutuyor.'": [
+1.0,
+"",
+0
+],
+"Sabah olunca Lila rüyasını dedesine anlattı. Dedesi, 'Ay da Güneş de Allah'ın kurduğu düzende döner,' dedi. 'Biz de aylarımızı, Ramazan'ı ve bayramı Ay'ın hâline bakarak biliriz.' Lila o gece aya el salladı.": [
+1.0,
+"",
+0
+],
+"Yaz tatilinin ilk günüydü. Lila, Can ve Ela küçük bir yelkenliyle gezmeye çıktı. Geminin kaptanı Yusuf amcaydı. Önce can yeleklerini giydiler. Deniz çarşaf gibi dümdüzdü. Can, 'Kaptanlık ne kolaymış!' diye güldü.": [
 1.0,
 "",
 0
