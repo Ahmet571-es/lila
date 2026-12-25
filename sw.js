@@ -1,6 +1,6 @@
 // Lila: çevrimdışı çalışma. Kabuk dosyaları sürümlü, resim ve sesler kalıcı ambarda.
-const K='lila-kabuk-3',M='lila-ambar-2';
-const KABUK=["./", "index.html", "stil.css?s=3", "manifest.json", "simge/192.png", "veri.js?s=3", "arac.js?s=3", "ses.js?s=3", "bebek.js?s=3", "gorev.js?s=3", "oyun.js?s=3", "buyuk.js?s=3"];
+const K='lila-kabuk-4',M='lila-ambar-3';
+const KABUK=["./", "index.html", "stil.css?s=4", "manifest.json", "simge/192.png", "veri.js?s=4", "arac.js?s=4", "ses.js?s=4", "bebek.js?s=4", "gorev.js?s=4", "oyun.js?s=4", "kasaba.js?s=4", "buyuk.js?s=4"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(K).then(c=>c.addAll(KABUK.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(l=>Promise.all(l.filter(x=>x.startsWith('lila-')&&x!==K&&x!==M).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const q=e.request;if(q.method!=='GET')return;const u=new URL(q.url);if(u.origin!==location.origin)return;

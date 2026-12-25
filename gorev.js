@@ -50,7 +50,7 @@ class Oturum{
       const gir=(async()=>{if(den===0)await this.yonSoyle(y);if(giris)await giris(den);})();
       await this.bek(bek);kutu.classList.remove('kapali');ac=true;const [q,b]=await sv;await this.yasa();
       const hizli=performance.now()-t0<bek+450;
-      if(q.ok){b.classList.add('dogru');s.forEach(x=>x!==q&&x.b.classList.add('sonuk'));this.dogru(b);await this.bek(380);if(sonra)await this.say(sonra);await this.ovgu(den?0:sonra?.18:.4);await this.bek(180);return{ilk:den===0,den};}
+      if(q.ok){b.classList.add('dogru');s.forEach(x=>x!==q&&x.b.classList.add('sonuk'));this.dogru(b);await this.bek(380);if(sonra&&sonra[0]!=='~'&&this.b.n!==0)kelEkle(sonra);if(sonra)await this.say(sonra);await this.ovgu(den?0:sonra?.18:.4);await this.bek(180);return{ilk:den===0,den};}
       den++;Ses.sus();await this.yanlis(b);if(hizli&&this.hiziYanlis>1)await this.say(VERI.arayuz.hizli);if(yardim)await yardim(den,q);}}
   // --- yanlıştan sonra: heceleme durağı
   async heceDuragi(w,den){const h=heceler(w),k=el('div.hd');this.koy(el('div.gov',{},this.yon('hecele'),k,el('div.bosluk')));await this.say(VERI.arayuz.hecele);
@@ -80,7 +80,7 @@ class Oturum{
     const kart=()=>{const m=el('div.kart.flas'),p=el('div.perde',{},'?');m.append(metinDugum(w),p);const ac=async()=>{p.classList.add('ac');Ses.efekt('parilti');await bekle(ms);p.classList.remove('ac');};const tk=el('button.kisa',{onclick:()=>{if(bak++<3)ac();}},'Bir daha göster');setTimeout(ac,500);return el('div',{},m,tk);};
     const r=await this.sor({y:'flas',sinif:'yazi',bek:ms+900,ust:kart,secenek:()=>[{d:metinDugum(w),ok:1},...yakinlar(w,hv,3,5).map(x=>({d:metinDugum(x),t:x}))],yardim:d=>this.heceDuragi(w,d),sonra:w});return{...r,k:w};}
   async duy(set){const w=sec(set);const r=await this.sor({y:'duy',sinif:'yazi',bek:300,ust:()=>this.dinleDugme(w),giris:()=>this.say(w),secenek:()=>set.map(x=>({d:metinDugum(x),ok:x===w,t:x})),yardim:async(d,q)=>{await this.say(q.t);await this.heceDuragi(w,2);},sonra:w});return{...r,k:w};}
-  async cumle([t,q,h,y]){const hv=kelimeler(this.b.n,true);const ek=()=>{const l=[...y];if(l.length<2&&R()[h])l.push(...ayrik(h,yakinlar(h,hv.filter(x=>!l.includes(x)&&!kucuk(t).includes(kucuk(x))),3),1));return l.slice(0,3);};const E=ek();
+  async cumle([t,q,h,y]){const hv=kelimeler(this.b.n,true);const ek=()=>{const l=[...y];if(l.length<3&&R()[h])l.push(...ayrik(h,yakinlar(h,hv.filter(x=>!l.includes(x)&&!kucuk(t).includes(kucuk(x))),4),3-l.length));return l.slice(0,3);};const E=ek();
     const r=await this.sor({y:q?'soru':'cumle',sinif:'res',bek:this.sure(t),ust:()=>el('div',{},this.oku(t,'.cum'),q&&el('div.soru',{},q)),secenek:()=>[{d:sahneResmi(h),ok:1},...E.map(x=>({d:sahneResmi(x)}))],yardim:d=>this.cumleDuragi(t,d),sonra:t});return{...r,k:R()[h]&&h};}
   async bosluk([t,d,y]){const tam=t.replace('___',d),[a,b]=t.split('___');const r=await this.sor({y:'bosluk',sinif:'yazi',bek:this.sure(t),ust:()=>el('div.kart.cum',{},el('span.met',{},a,el('i.bos',{},'      '),b)),secenek:()=>[{d:metinDugum(d),ok:1},...y.map(x=>({d:metinDugum(x),t:x}))],yardim:async(n,q)=>{if(q.t)await this.cumleDuragi(t.replace('___',d),n);},sonra:tam});return r;}
   // t: cümle ya da [cümle, öbür doğru dizilişler…]. İlk kelime büyük harfle, son kelime noktayla görünür.
@@ -124,7 +124,7 @@ class Oturum{
       let tekrarla=false;const s=kar([{t:d,ok:1},...y.map(x=>({t:x}))]);const kutu=el('div.sec.satir');const sonuc=new Promise(ok=>s.forEach(o=>{const b=el('button.se',{onclick:()=>{if(kutu.classList.contains('kapali'))return;kutu.classList.add('kapali');ok([o,b]);}},metinDugum(o.t));b._ok=!!o.ok;kutu.append(b);}));
       this.koy(el('div.gov',{},this.hsahne(r,sy),el('div.soru.b',{},q),kutu,el('button.kisa',{onclick:()=>{tekrarla=true;don();}},'Sayfayı yeniden oku')));let don;const geri=new Promise(ok=>don=()=>ok(null));kutu.classList.add('kapali');await this.bek(this.sure(q));kutu.classList.remove('kapali');
       const c=await Promise.race([sonuc,geri]);await this.yasa();if(!c){gor=1;continue;}const [o,b]=c;
-      if(o.ok){b.classList.add('dogru');this.dogru(b,1);if(den===0&&!gor&&sn>2){S.hiz.push([this.b.n,Math.round(ks/sn*60)]);S.hiz=S.hiz.slice(-60);}await this.bek(500);if(S.ayar.oku!==false)await this.say(t);return{ilk:den===0};}
+      if(o.ok){b.classList.add('dogru');this.dogru(b,1);if(den===0&&!gor&&sn>2){S.hiz.push([this.b.n,Math.round(ks/sn*60)]);S.hiz=S.hiz.slice(-60);}await this.bek(500);kelEkle(t);if(S.ayar.oku!==false)await this.say(t);return{ilk:den===0};}
       den++;await this.yanlis(b);await this.say(VERI.arayuz.sayfada);}}
   async sonSoru([q,d,y]){return this.sor({y:'soru',sinif:'satir',bek:this.sure(q),ust:()=>el('div.soru.b',{},q),secenek:()=>[{d:metinDugum(d),ok:1},...y.map(x=>({d:metinDugum(x)}))],yardim:async()=>{const say=this.b.say;let i=0;await new Promise(ok=>{const ciz=()=>{const s=say[i];this.koy(el('div.gov.say',{},this.hsahne(s[0],s[5]),el('div.kart.sayfa',{},el('p',{},s[1])),el('div.alt',{},el('span.sno',{},(i+1)+' / '+say.length),el('button.buyuk',{onclick:()=>{Ses.efekt('sayfa');i++;i<say.length?ciz():ok();}},i<say.length-1?'Sonraki sayfa':'Soruya dön'))));};ciz();});}});}
   // --- harf tanıtımı
