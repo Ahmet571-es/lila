@@ -19,7 +19,8 @@ class Bebek{
     else g.style.cssText=`left:${(s[3]-w*s[1])/BW*100}%;top:${(s[4]-h*s[2])/BH*100}%;width:${w/BW*100}%`+(s[5]?`;height:${h/BH*100}%`:'');return g;}
   giy(d){const y=Object.assign({},this.d,d);this.d=y;const koy=(k,...e)=>k.replaceChildren(...e.filter(Boolean));
     koy(this.govde,y.elb&&this.katman(y.elb));const sac=y.sac?y.sac+(y.renk&&y.renk!=='kahve'?'_'+y.renk:''):'s_topuz';
-    koy(this.basR,this.katman(y.ort||sac));koy(this.ust,y.goz&&this.sus(y.goz),y.bas&&this.sus(y.bas));koy(this.arka,y.omz&&this.sus(y.omz));koy(this.on,y.el&&this.sus(y.el));koy(this.yan,y.hay&&this.sus(y.hay));return this;}
+    koy(this.basR,this.katman(y.ort||sac),y.yuz&&this.katman(y.yuz));koy(this.ust,y.taki&&y.taki.length&&this.takiKat(y.taki),y.goz&&this.sus(y.goz),y.bas&&this.sus(y.bas));koy(this.arka,y.omz&&this.sus(y.omz));koy(this.on,y.el&&this.sus(y.el));koy(this.yan,y.hay&&this.sus(y.hay));return this;}
+  takiKat(l){const k=kolyeCiz(l,'.tk');return k;}
   goz(){const k=()=>{if(!this.kok.isConnected){if(this.bitti)return;return setTimeout(k,3000);}if(!this.guluyor){this.f_kapali.classList.remove('gizli');setTimeout(()=>this.f_kapali.classList.add('gizli'),130);}setTimeout(k,2200+Math.random()*3200);};setTimeout(k,1500);}
   agiz(){let on=false,son=0;const k=t=>{if(this.bitti)return;if(t-son>70){son=t;const s=this.kok.isConnected?Ses.seviye():0,y=s>2.2&&!this.guluyor&&(!on||Math.random()<.72);if(y!==on){on=y;this.f_a.classList.toggle('gizli',!y);}}requestAnimationFrame(k);};requestAnimationFrame(k);}
   gul(ms=1300){if(!this.canli)return;this.guluyor=true;this.f_a.classList.add('gizli');this.f_gul.classList.remove('gizli');this.kok.classList.add('sevin');clearTimeout(this._g);this._g=setTimeout(()=>{this.guluyor=false;this.f_gul.classList.add('gizli');this.kok.classList.remove('sevin');},ms);}
@@ -35,4 +36,4 @@ async function bebekCiz(d,yer,W=900,H=1400){const c=el('canvas',{width:W,height:
   const z=await yk(yer);if(z){const o=Math.max(W/z.width,H/z.height);x.drawImage(z,(W-z.width*o)/2,(H-z.height*o)*.85,z.width*o,z.height*o);}
   const bh=H*.86,q=bh/BH,ox=(W-BW*q)/2,oy=H*.115;const kat=async k=>{if(!k)return;const i=await yk(k),y=VERI.kat_.yer[k];if(i)x.drawImage(i,ox+y[0]*q,oy+y[1]*q,y[2]*q,y[2]*q*i.height/i.width);};
   const sus=async k=>{if(!k)return;const i=await yk(k),s=SUS[k];if(!i)return;const w=s[0],h=w*i.height/i.width*(s[5]||1);if(k[0]==='p')x.drawImage(i,ox+(-36+(230-w)/2)*q,oy+(1236-h)*q,w*q,h*q);else x.drawImage(i,ox+(s[3]-w*s[1])*q,oy+(s[4]-h*s[2])*q,w*q,h*q);};
-  await sus(d.omz);await kat(d.elb);await kat(d.ort||(d.sac||'s_topuz')+(d.renk&&d.renk!=='kahve'?'_'+d.renk:''));await kat('f_gul');await sus(d.goz);await sus(d.bas);await sus(d.el);await sus(d.hay);return c;}
+  await sus(d.omz);await kat(d.elb);await kat(d.ort||(d.sac||'s_topuz')+(d.renk&&d.renk!=='kahve'?'_'+d.renk:''));await kat(d.yuz||'f_gul');await sus(d.goz);await sus(d.bas);await sus(d.el);await sus(d.hay);return c;}

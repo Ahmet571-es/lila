@@ -18,6 +18,8 @@ def liste():
     for w in list(V['resim'])+list(V['esya'].values())+[w for w,_ in V['harf'].values()]:
         for q in w.split():
             for h in hecele(q): H.setdefault(h,'x')
+    for q in json.load(open('/home/claude/lila/tts/kbkelime.json')):
+        for h in hecele(q): H.setdefault(h,'x')
     return H
 def metin(h): return (h[1:] if h[0]=='ğ' and len(h)>1 else h)+'.'
 if __name__=='__main__':

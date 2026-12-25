@@ -4,7 +4,7 @@ import sys,re
 n=int(sys.argv[1]); w,h=(int(x) for x in (sys.argv[2] if len(sys.argv)>2 else '390x844').split('x')); hata=float(sys.argv[3]) if len(sys.argv)>3 else 0; cek=len(sys.argv)>4
 sunucu(8100+n)
 with sync_playwright() as p:
-    k=dict(v=1,bol=n,adim=0,basladi=True,d={},us={},ayar=dict(ses=True)); 
+    k=dict(v=1,mod='bol',bol=n,adim=0,basladi=True,d={},us={},ayar=dict(ses=True)); 
     b,pg=ac(p,w,h,1,'http://127.0.0.1:%d/index.html'%(8100+n),k); pg.click('.dev'); pg.wait_for_timeout(400); pg.evaluate("Ses.acik=false"); pg.add_script_tag(path='bot.js'); pg.click('.oyna'); pg.evaluate("BOT({hata:%s,hiz:25,sonrakiyok:true,fotoBekle:%s})"%(hata,'true' if cek else 'false'))
     t0=time.time(); gor={}; 
     while time.time()-t0<420:

@@ -161,6 +161,85 @@ for b in out:
     for l in b.get('cl',[]): [ses(c,p) for c in l]
 for w in R: ses(w,'x')
 for k,w in ITEM.items(): ses(w,'x')
+# ---- Lila'nın Kasabası
+import kasaba as KB
+for k in KB.B:
+    if k not in ITEM: hata.append('kasaba esya '+k)
+CK=[x.split() for x in KB.CAK]
+for a,b in CK:
+    for q in (a,b):
+        if q not in ITEM: hata.append('cak '+q)
+YV={'e':'elb','o':'ort','s':'sac','t':'bas','g':'goz','k':'omz','h':'el','p':'hay'}
+bh=[]
+for y,t,c in KB.BH:
+    d={}
+    for x in c.split():
+        if x.endswith(':'): d[x[:-1]]=''
+        else:
+            if x not in ITEM: hata.append('bh '+x)
+            d[YV[x[0]]]=x
+    bh.append([y,t,d])
+TI=KB.tiyatro()
+def gr(w,nr):
+    if w not in R: hata.append('kasaba resim yok %s [%s]'%(w,nr))
+kisi={'yıldız','top','kardan_adam'}
+mac=[]
+for ad,yer,dug in KB.MACERA:
+    L=[]
+    for sy,r,t,q1,q2 in dug:
+        ks=[]
+        for x in r.split():
+            x=x.replace('_',' ') if x[:2]!='c_' else x
+            if x[:2]!='c_': gr(x,ad); x=R.get(x,x)
+            ks.append(x)
+        if not os.path.exists('/home/claude/lila/ham/%s.png'%sy): hata.append('yer yok '+sy)
+        for q in (q1,q2):
+            if len(q[2])!=3 or q[1] in q[2]: hata.append('macera soru '+q[0])
+        L.append([sy,ks,t,[list(q1),list(q2)]])
+    mac.append([ad,yer,L])
+for ad,k,l in KB.MESAJ:
+    for x in l:
+        if x[0]=='r': [gr(w,ad) for w in [x[2]]+x[3]]
+        if x[0]=='c' and (len(x[2])!=3 or x[1] in x[2]): hata.append('mesaj '+x[1])
+for b,l in KB.TUR:
+    pass
+for t,w in KB.IPUCU: gr(w,'ipucu')
+for ad,rk,ad_ in KB.ODA:
+    for t,a,e,y in ad_:
+        if not os.path.exists(C+e.split('_')[0]+'_'+e.split('_')[1]+'.png'): hata.append('oda esya '+e)
+V['kb']=dict(durum=KB.DURUM,disari=KB.DISARI,okuldisi=KB.OKULDISI,evde=KB.EVDE,tuzak={str(k):v.split() for k,v in KB.TUZAK.items()},b=KB.B,bos=KB.BOS,cak=CK,ad=KB.AD,selam=KB.SELAM,sohbet=KB.SOHBET,bh=bh,tamam=KB.TAMAM,olmadi=KB.OLMADI,yeniden=KB.YENIDEN,vazgec=KB.VAZGEC,
+ p=dict(alt=KB.P_ALT,ust=KB.P_UST,sos=KB.P_SOS,krema=KB.P_KREMA,sus=KB.P_SUSC,mum=KB.P_MUM,giris=KB.P_GIRIS,yas=KB.P_YAS,h=PH_ if False else [list(x) for x in KB.PH],olmadi=KB.P_OLMADI,tamam=KB.P_TAMAM),
+ t=dict(renk=KB.T_RENK,uc=KB.T_UC,bag=KB.T_BAG,sayi=KB.SAYI,giris=KB.T_GIRIS,h=[[a,b.split()] for a,b in KB.TH],olmadi=KB.T_OLMADI,tamam=KB.T_TAMAM),
+ oda=[list(x) for x in KB.ODA],odatamam=KB.ODA_TAMAM,mesaj=[list(x) for x in KB.MESAJ],myanlis=KB.M_YANLIS,macera=mac,
+ ti=TI,oyuncu=KB.OYUNCU,sahneyer=list(KB.SAHNEYER),titamam=KB.TI_TAMAM,tiolmadi=KB.TI_OLMADI,
+ tur=[[a,b.split()] for a,b in KB.TUR],notr=KB.NOTR,ipucu=[list(x) for x in KB.IPUCU],blresim=KB.BL_RESIM,yerad=KB.YERAD,yolnot=KB.YOLNOT,u=KB.KU)
+def topla(o):
+    if isinstance(o,str): return [o]
+    if isinstance(o,(list,tuple)): return [z for x in o for z in topla(x)]
+    if isinstance(o,dict): return [z for x in o.values() for z in topla(x)]
+    return []
+for t in KB.SELAM+KB.SOHBET+KB.EVDE+KB.TAMAM+[KB.VAZGEC]: ses(t,'k1')
+for l in KB.B.values(): [ses(t,'k1') for t in l]
+for l in KB.BOS.values(): [ses(t,'k1') for t in l]
+for y,t,c in KB.BH: ses(t,'k1')
+for d in (KB.P_ALT,KB.P_UST,KB.P_SOS,KB.P_KREMA,KB.P_SUSC,KB.P_MUM,KB.P_GIRIS,[KB.P_YAS],KB.P_TAMAM): [ses(t,'k2') for t in topla(d)]
+for t,c in KB.PH: ses(t,'k2')
+for t in KB.T_GIRIS+KB.T_TAMAM+[t for t,_ in KB.TH]: ses(t,'k3')
+for g in KB.T_BAG:
+    for k in KB.T_RENK: [ses(KB.t_cumle(g,k,n),'k3') for n in (1,2,3)]
+    for k in KB.T_UC: [ses(KB.t_cumle(g,k,n),'k3') for n in (1,2)]
+for a,r,l in KB.ODA: [(ses(x[0],'k4'),ses(x[1],'k4')) for x in l]
+for t in KB.ODA_TAMAM: ses(t,'k4')
+for ad,k,l in KB.MESAJ: [ses(x[1],'k5') for x in l]
+for ad,y,l in KB.MACERA: [ses(x[2],'k6') for x in l]
+for l in TI: [ses(x[0],'k7') for x in l]
+for t in KB.TI_TAMAM+[t for t,_ in KB.IPUCU]+[t for t,_ in KB.TUR]+[KB.BL_RESIM]: ses(t,'k7')
+for t in topla(KB.KU)+topla(KB.YOLNOT): ses(t,'k0')
+kw=set()
+KBM=[x for x in topla({k:v for k,v in V['kb'].items() if k not in('cak','sahneyer','durum','disari')})]+[KB.t_cumle(g,k,n) for g in KB.T_BAG for k in list(KB.T_RENK)+list(KB.T_UC) for n in (1,2)]+list(ITEM.values())
+for t in KBM:
+    if ' ' in t or t.isalpha(): [kw.add(low(w)) for w in re.findall(r"[a-zçğıöşüâîûA-ZÇĞİÖŞÜ]+(?:'[a-zçğıöşü]+)?",t)]
+json.dump(sorted(w.replace("'",'') for w in kw if not re.search(r'^[bcdefghjkmoprstuy]$|_',w)),open('/home/claude/lila/tts/kbkelime.json','w'),ensure_ascii=False)
 json.dump(P,open('/home/claude/lila/tts/metinler.json','w'),ensure_ascii=False,indent=0)
 V['arayuz']=U; V['hafiza']=0
 import collections; print('ses',len(P),collections.Counter(P.values()).most_common(5),'harf',sum(map(len,P)))

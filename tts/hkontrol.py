@@ -3,7 +3,7 @@ import json,os,re,random,difflib,time,numpy as np,soundfile as sf
 from asrlib import dinle
 from hece import metin
 from uret import soyle,tts
-sr=tts.sample_rate; H=list(json.load(open('heceler.json'))); random.seed(7); t0=time.time()
+sr=tts.sample_rate; H=[h for h in json.load(open('heceler.json')) if os.path.getmtime(f'hece/{h}.wav')>time.time()-20*3600]; random.seed(7); t0=time.time()
 TR=str.maketrans('IİÂâ','ıiaa'); sade=lambda t:re.sub(r'[^a-zçğıöşü ]',' ',t.translate(TR).lower()).split()
 bek=lambda h:sade(metin(h))[0]
 def tur(L):
